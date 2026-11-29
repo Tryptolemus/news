@@ -1,0 +1,101 @@
+{
+  "id": "sweden-tlv-compounded-thc-cbd-high-cost-protection-1-december",
+  "edition": "2026-11-29-am",
+  "rank": 4,
+  "published": "2026-11-29T06:13:00+02:00",
+  "cat": "Europe",
+  "headline": "Sweden ends subsidy for compounded THC and CBD oils on 1 December",
+  "dek": "Sweden's drug pricing agency TLV drops compounded dronabinol and cannabidiol solutions from high-cost protection, leaving about 2,000 patients facing full prices.",
+  "key_points": [
+    "From 1 December 2026, compounded oral solutions containing dronabinol (THC) or cannabidiol (CBD) are no longer covered by Sweden's high-cost protection scheme.",
+    "TLV says sales of these preparations rose sharply and most patients had never tried the approved cannabinoid medicines first, so compounding was being used to reach a subsidy.",
+    "About 2,000 patients could face costs of up to SEK 10,000 a month, about €900, according to MMJDaily, and an administrative court rejected an appeal against the decision.",
+    "Sativex remains outside the scheme and Epidyolex is covered only for a small epilepsy group, leaving few subsidised cannabinoid options in Sweden."
+  ],
+  "body": [
+    "Sweden is closing the route most of its medical cannabis patients used to get treatment paid for. From Tuesday 1 December 2026, compounded oral solutions containing dronabinol, which is THC, or cannabidiol, which is CBD, will no longer be part of the country's high-cost protection scheme, the state cap on what patients pay for prescription medicines. The Dental and Pharmaceutical Benefits Agency (TLV) announced the decision on 24 August and gave a three-month transition period that ends on Monday.",
+    "TLV's argument is about the rules, not about whether cannabis medicines work. Compounded medicines, made by a pharmacy for one patient, are meant for cases where no approved or licensed product will do. The agency found that most patients receiving these preparations had never used the approved cannabinoid medicines, which suggested compounding was being used to get a subsidy that the approved products do not have.",
+    "## What TLV decided",
+    "In its press release, TLV said its review found a sharp rise in sales of compounded dronabinol and cannabidiol in recent years. The review began after Region Stockholm and the Swedish National Audit Office drew attention to some care providers prescribing these substances as compounded medicines to large numbers of patients, while the regions that pay the bill found the medical reasons for choosing compounding unclear.",
+    "Therese Gennevall, a unit head at TLV, said in the release that it should not be possible to get around the agency's decisions by prescribing the same substances as compounded medicines instead. Until now, all compounded medicines priced under TLV's formula were covered automatically. They are not assessed for cost against benefit, unlike approved medicines, and that gap is what TLV has now closed for these two substances.",
+    "> Sweden did not rule on whether cannabis medicine works. It ruled on who pays, and the answer for most patients is now the patient.",
+    "## Who is affected",
+    "MMJDaily reported that around 2,000 patients could face monthly treatment costs of up to SEK 10,000, roughly €900, once coverage ends. Citing Läkemedelsvärlden, it put the number of Swedish patients receiving cannabinoid-based treatment at 1,618 in 2024 and 2,229 in 2025. It also reported that patients and a pain clinic appealed TLV's decision and that an administrative court rejected the challenge.",
+    "Gennevall told the outlet that TLV had not examined medical efficacy and was only checking whether compounded prescriptions were being used within the rules.",
+    "## What is left",
+    "The approved alternatives are narrow. Sativex, a mouth spray combining dronabinol and cannabidiol, is approved for spasticity in adults with multiple sclerosis and is not in the high-cost scheme. Epidyolex, a cannabidiol oral solution for certain forms of epilepsy, has been in the scheme since 1 June 2026 with restricted subsidy for a small patient group, according to TLV. For chronic pain and most other uses, Swedish patients will now pay full price for compounded products or go without.",
+    "The decision also shows how Sweden's tiers of medicine work. A compounded medicine is made by a compounding or community pharmacy for one patient to the prescriber's formula, for example when no product exists in the right strength or form, and it is the prescriber who decides there is a medical need. A licensed medicine is one not approved in Sweden that the Medical Products Agency allows to be sold case by case; those stay in the high-cost scheme without a TLV price. TLV has not touched that licence route, only the compounded oral solutions of these two substances.",
+    "## How it fits the European picture",
+    "Sweden is moving the opposite way from several of its neighbours. The UK, for example, has widened access through private prescriptions, including the first high-street pharmacy service, as we reported on 16 November. Sweden's decision shows the other path: a small, tightly controlled programme where reimbursement, not legality, decides who gets treatment. For suppliers to Swedish compounding pharmacies, it removes the subsidy that supported most of that demand.",
+    "## What to watch",
+    "Watch prescription volumes in Sweden's December and January data for how many patients keep paying out of pocket. Watch for any new application to bring Sativex or another approved cannabinoid product into the high-cost scheme, which would be the formal route back to subsidy. And watch whether other public payers that cover compounded cannabinoids cite TLV's reasoning in their own reviews."
+  ],
+  "sources": [
+    {
+      "name": "TLV: Compounded medicines containing dronabinol and cannabidiol excluded from high-cost protection (24 August 2026)",
+      "url": "https://www.tlv.se/press/nyheter/arkiv/2026-08-24-extemporelakemedel-som-innehaller-dronabinol-och-cannabidiol-utesluts-ur-hogkostnadsskyddet.html"
+    },
+    {
+      "name": "MMJDaily: Sweden's TLV removes compounded THC and CBD products from reimbursement system",
+      "url": "https://www.mmjdaily.com/article/9897112/sweden-s-tlv-removes-compounded-thc-and-cbd-products-from-reimbursement-system/"
+    },
+    {
+      "name": "Läkartidningen: Compounded cannabidiol medicines excluded from drug benefits",
+      "url": "https://lakartidningen.se/nyheter/notiser/extemporelakemedel-med-cannabidiol-utesluts-ur-lakemedelsformanerna/"
+    },
+    {
+      "name": "MetaFlora News: Boots launches medical cannabis service in the UK",
+      "url": "https://news.metaflora.xyz/2026/11/16/boots-sureleaf-medical-cannabis-uk/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "TLV",
+    "sub": "EXCLUDED",
+    "big": "SEK 10K",
+    "label": "possible monthly cost per patient without subsidy"
+  },
+  "banner": {
+    "title": "Sweden Cuts Cannabis Oil Subsidy",
+    "highlight": [
+      "SUBSIDY"
+    ],
+    "sub": "TLV ends cover for compounded THC and CBD on 1 December",
+    "divider": "Europe desk",
+    "points": [
+      {
+        "icon": "drop",
+        "text": "Oral THC, CBD solutions"
+      },
+      {
+        "icon": "coin",
+        "text": "Up to SEK 10,000 a month"
+      },
+      {
+        "icon": "doc",
+        "text": "Court rejected appeal"
+      }
+    ],
+    "corner": [
+      "SWEDEN",
+      "MEDICAL",
+      "CBD",
+      "PRICING"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-01",
+      "text": "Sweden stops covering compounded THC and CBD oral solutions under high-cost protection"
+    }
+  ],
+  "tags": [
+    "Sweden",
+    "Europe",
+    "Medical cannabis",
+    "CBD"
+  ],
+  "image_prompt": "Premium product-commercial still life: two amber glass pharmacy bottles with droppers and no labels, a small sprig of lingonberry with red berries as a Nordic signal, pale birch-wood surface fading into darkness, soft studio light from the right, faint violet edge light, subject in the right half, dark space on the left, no text, no logos, no people",
+  "image_alt": "Two amber dropper bottles beside a sprig of lingonberries on a birch surface",
+  "breaking": false
+}

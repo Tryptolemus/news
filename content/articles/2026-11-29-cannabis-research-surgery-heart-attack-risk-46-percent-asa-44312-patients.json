@@ -1,0 +1,89 @@
+{
+  "id": "cannabis-research-surgery-heart-attack-risk-46-percent-asa-44312-patients",
+  "edition": "2026-11-29-am",
+  "rank": 5,
+  "published": "2026-11-29T06:13:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: users had 46% higher heart attack risk in surgery",
+  "dek": "A pooled analysis of 44,312 surgical patients linked cannabis use to more heart attacks around surgery but fewer vein clots, with no rise in deaths or strokes.",
+  "key_points": [
+    "Researchers at the University at Buffalo pooled five studies covering 44,312 surgical patients and found cannabis use tied to a 46% higher risk of heart attack during or shortly after surgery.",
+    "They found no significant link with stroke, respiratory failure, acute kidney injury or death.",
+    "Cannabis users had a 22% lower risk of venous blood clots, a finding the authors say does not show a protective effect and needs more study.",
+    "The work was presented at the ANESTHESIOLOGY 2026 meeting, not yet published as a peer-reviewed paper, and it shows association rather than cause."
+  ],
+  "body": [
+    "People who use cannabis may face a higher risk of heart attack around the time of surgery, according to a pooled analysis presented at the American Society of Anesthesiologists' annual meeting, ANESTHESIOLOGY 2026, in San Diego. Reviewing five studies with data on 44,312 surgical patients, the authors found cannabis use was associated with a 46% higher risk of myocardial infarction during or shortly after an operation compared with non-users.",
+    "The same analysis found no significant link between cannabis use and stroke, respiratory failure, acute kidney injury or death, and an unexpected 22% lower risk of venous thromboembolism, blood clots in the veins. The society first released the findings on 18 October; they are drawing renewed attention as more surgical patients report regular cannabis use.",
+    "## What the study found",
+    "The lead author is Nader D. Nader, professor of anesthesiology and surgery at the University at Buffalo's Jacobs School of Medicine and Biomedical Sciences, with co-author Rose Berkun, an associate professor there. According to the society's release, they combined five existing studies rather than running a new trial, a method that adds statistical power but inherits the limits of the studies it pools.",
+    "The headline result is the 46% increase in heart attack risk around surgery. The release explains the likely mechanism: THC can raise heart rate, blood pressure and the heart's demand for oxygen, and may trigger spasms in the arteries that supply the heart. Those effects can matter most under the physical stress of anaesthesia and surgery.",
+    "A 46% increase is a relative figure. The release does not give the underlying rate of heart attacks around surgery in either group, so it does not tell a patient how large the absolute risk is. A large relative rise on a small baseline can still mean few extra events; the full paper should settle that. It is also notable what the analysis did not find: no significant rise in deaths, strokes, respiratory failure or kidney injury, the other serious complications it checked.",
+    "The blood clot finding runs the other way. Cannabis users had a 22% lower risk of venous thromboembolism. The authors were explicit that this does not show cannabis protects against clots; they said cannabinoid receptors may affect inflammation and clotting in different ways and that more research is needed.",
+    "> The useful takeaway for patients is not fear but disclosure: the surgical team can only plan around what it is told.",
+    "## The limits",
+    "Three caveats matter. First, this is a conference presentation. The society notes that its meeting releases may contain data updated after abstracts were submitted, and we found no peer-reviewed paper yet. Second, pooled observational data can show association, not cause: cannabis users may differ from non-users in other ways, such as tobacco use, that the underlying studies may or may not have adjusted for. Third, the release does not break results down by dose, frequency, product type or route, such as smoking versus edibles, which is the detail clinicians would need to act on a single patient.",
+    "The release also says cannabis use among surgical patients nearly tripled over the past decade, while many patients still do not tell their surgeon or anesthesiologist. Nader framed the message as safety rather than judgment.",
+    "## Why it matters to the industry",
+    "As legal access widens, more patients arrive for surgery as regular cannabis users, including medical patients using cannabis for pain. Anaesthesiology groups are responding with disclosure advice rather than bans: the authors say patients should tell their team how often they use cannabis, in what form and when they last used it, because that can change cardiac monitoring, the anaesthetic plan, blood-thinner decisions or whether an elective operation should wait.",
+    "For medical cannabis programmes and dispensaries, the finding is a reason to add pre-surgery disclosure to patient guidance. Berkun also pointed to rising THC potency in modern products, a theme regulators raise in labelling and potency-cap debates.",
+    "## What to watch",
+    "Watch for the full paper, which should give the pooled confidence intervals and show how each of the five source studies handled tobacco and other risk factors. Watch whether specialty societies update pre-operative guidance on cannabis. And watch for studies that separate THC-dominant from CBD-dominant use, since the cardiovascular mechanisms described here are driven by THC."
+  ],
+  "sources": [
+    {
+      "name": "American Society of Anesthesiologists via EurekAlert: Cannabis use linked to higher heart attack risk during and after surgery",
+      "url": "https://www.eurekalert.org/news-releases/1146716"
+    },
+    {
+      "name": "Newswise: ASA release, 18 October 2026",
+      "url": "https://www.newswise.com/articles/cannabis-use-linked-to-higher-heart-attack-risk-during-and-after-surgery-but-fewer-blood-clots"
+    },
+    {
+      "name": "News-Medical: Cannabis users face increased heart attack risk around surgery",
+      "url": "https://www.news-medical.net/news/20261019/Cannabis-users-face-increased-heart-attack-risk-around-surgery.aspx"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "+46%",
+    "label": "heart attack risk around surgery in users"
+  },
+  "banner": {
+    "title": "Cannabis, Surgery and the Heart",
+    "highlight": [
+      "HEART"
+    ],
+    "sub": "Pooled data on 44,312 patients from University at Buffalo team",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "46% higher heart attack risk"
+      },
+      {
+        "icon": "drop",
+        "text": "22% fewer vein clots"
+      },
+      {
+        "icon": "flask",
+        "text": "No rise in deaths"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "SURGERY",
+      "HEART",
+      "SAFETY"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Medical cannabis",
+    "Product safety"
+  ],
+  "image_prompt": "Premium product-commercial still life: a stainless steel stethoscope coiled around a small glass jar of cannabis flower, on a clean white surgical tray, dark background, soft studio light from the right, faint violet edge light, subject in the right half, dark space on the left, no text, no logos, no people",
+  "image_alt": "A stethoscope coiled around a small jar of cannabis flower on a surgical tray",
+  "breaking": false
+}
