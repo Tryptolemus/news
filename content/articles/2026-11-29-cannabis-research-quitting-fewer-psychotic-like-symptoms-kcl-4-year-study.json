@@ -1,0 +1,93 @@
+{
+  "id": "cannabis-research-quitting-fewer-psychotic-like-symptoms-kcl-4-year-study",
+  "edition": "2026-11-29-pm",
+  "rank": 5,
+  "published": "2026-11-29T18:11:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: quitting tied to fewer psychotic-like symptoms",
+  "dek": "A four-year King's College London study of 274 people found heavier use tracked worse symptoms, and stopping tracked improvement in teens and adults alike.",
+  "key_points": [
+    "A 4-year study in Psychological Medicine followed 274 people recruited at 16–17 or 26–29, led from King's College London with Bath, Imperial and UCL.",
+    "More frequent cannabis use was associated with more psychotic-like symptoms and worse spatial working memory.",
+    "Stopping was associated with fewer psychotic-like and depressive symptoms.",
+    "Teenagers had a persistently higher risk of problematic use, but most other harms were not stronger in teens than in adults."
+  ],
+  "body": [
+    "A four-year study from King's College London has found that people who used cannabis more often had more psychotic-like symptoms and weaker spatial working memory, and that those who stopped saw those symptoms ease. The study, published in Psychological Medicine, followed 274 people who were recruited either as mid-adolescents aged 16 to 17 or as young adults aged 26 to 29. The research team, led by Layla Sadek at the Institute of Psychiatry, Psychology and Neuroscience, included researchers from the University of Bath, Imperial College London and University College London.",
+    "Its most useful finding for public-health messaging is a mixed one. Teenagers were more likely than adults to develop problematic cannabis use, and that higher risk persisted over time. But on most other mental-health measures, the study found no strong evidence that teens were more vulnerable than adults to the effects linked with cannabis.",
+    "## How the study worked",
+    "At the start, each participant either used cannabis at least one day a week or did not use it. The team measured drug use, mental health and cognitive function every three months for a year, then again about four years after the start. They used linear mixed models to link changes in how often people used cannabis with changes in their outcomes, and adjusted for sociodemographic and environmental factors and for polygenic risk, a genetic score.",
+    "Tracking the same people over years, rather than comparing different groups at one moment, lets researchers see whether symptoms rise and fall with use. It does not prove cause, but it is stronger than a single snapshot.",
+    "## What they found",
+    "Adolescents were more likely than adults to have symptoms of problematic cannabis use, a finding the authors describe as a persistently enhanced risk. Across both age groups, more frequent use was associated with more severe problematic use, more psychotic-like symptoms and worse spatial working memory.",
+    "Stopping cannabis was associated with reductions in psychotic-like symptoms and in depressive symptoms. Most of the tests for whether these links differed by age group came back null, meaning the study found no clear sign that teenagers were hit harder on those measures.",
+    "> The message for regulators is two-sided: teens are more likely to get hooked, and stopping appears to help at any age.",
+    "## How it fits recent research",
+    "The finding sits alongside a larger meta-analysis we covered on 28 November, published in Biological Psychiatry, which found psychosis began on average 2.5 years earlier in cannabis users than non-users across 149 studies, with the gap widest in people over 30. That work looked at diagnosed psychosis; the King's study looks at psychotic-like symptoms in a general sample, a milder measure. Together they suggest the link between heavy use and psychosis-spectrum symptoms is not limited to teenagers.",
+    "The study also comes in the same week as a debate at a London medical cannabis symposium, which we covered on 28 November, where King's College London psychiatrist Edward Chesney argued UK prescribing ran ahead of trial evidence. The new paper is about recreational use, not prescribed medical cannabis, and should not be read as a verdict on clinical products.",
+    "## Limits",
+    "The sample of 274 is modest, and participants were recruited as weekly users or non-users in two narrow age bands, so the results may not apply to occasional users or older adults. Psychotic-like symptoms are not the same as a psychotic disorder. And while the analysis adjusted for many factors, an observational study cannot rule out that something else drives both cannabis use and symptoms.",
+    "## What it means and what to watch",
+    "For operators and regulators, the study supports age limits and messaging aimed at frequency of use rather than at use alone. It also strengthens the evidence base for harm-reduction advice about cutting back. Watch for full results on the cognitive measures, and for whether UK and European health agencies cite the findings as they review youth prevention campaigns."
+  ],
+  "sources": [
+    {
+      "name": "Psychological Medicine: Cannabis use and mental health symptoms in adolescents and adults (DOI)",
+      "url": "https://doi.org/10.1017/S0033291726106722"
+    },
+    {
+      "name": "PubMed record 43100028",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100028/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/28/cannabis-research-psychosis-onset-meta-analysis-thclv-aged-cannabis/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/28/uk-medical-cannabis-psychiatry-evidence-debate-london-symposium-chesney-nutt-barnes/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "274",
+    "label": "teens and adults followed for four years"
+  },
+  "banner": {
+    "title": "Quitting Eased Psychotic Symptoms",
+    "highlight": [
+      "Quitting"
+    ],
+    "sub": "King's College London four-year study of 274 people",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Teens and adults compared"
+      },
+      {
+        "icon": "chart",
+        "text": "More use, more symptoms"
+      },
+      {
+        "icon": "shield",
+        "text": "Stopping tied to gains"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "MENTAL",
+      "HEALTH",
+      "STUDY"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Mental health",
+    "United Kingdom"
+  ],
+  "image_prompt": "Premium still life: a white porcelain lab dish holding a single dried cannabis bud beside a small hourglass with falling sand, on a dark matte surface, soft studio key light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A cannabis bud in a lab dish beside a small hourglass",
+  "breaking": false
+}

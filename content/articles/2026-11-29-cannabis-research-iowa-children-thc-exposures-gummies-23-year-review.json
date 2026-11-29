@@ -1,0 +1,96 @@
+{
+  "id": "cannabis-research-iowa-children-thc-exposures-gummies-23-year-review",
+  "edition": "2026-11-29-pm",
+  "rank": 6,
+  "published": "2026-11-29T18:11:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: Iowa child THC cases all came after 2018",
+  "dek": "A 23-year University of Iowa review found 31 young children treated for THC exposure, all since 2018, with gummies the leading source and half in intensive care.",
+  "key_points": [
+    "University of Iowa Health Care reviewed every child under 12 who tested positive for THC from October 2002 to October 2025; 31 had THC exposure as the main problem.",
+    "All 31 cases happened between 2018 and 2025; 58% were aged 1 to 3 and 52% were admitted to paediatric intensive care.",
+    "Gummies were the most common source, in 14 of 31 cases (45%); most children returned to baseline within 48 hours.",
+    "Iowa allows only limited medical use, so the rise came without an adult-use market in the state."
+  ],
+  "body": [
+    "A review of 23 years of records at Iowa's largest hospital has found that every case of a young child treated mainly for THC exposure came in the last eight years. Researchers at University of Iowa Health Care looked at all children under 12 who tested positive for THC between October 2002 and October 2025. They found 31 children for whom THC exposure was the main clinical problem, and all 31 cases occurred between 2018 and 2025.",
+    "The most common source was a THC gummy, in 14 of the 31 cases. More than half of the children, 16, were admitted to the paediatric intensive care unit. The study, by Jackson Komp, Daniel McCabe, Joshua Radke, Kelly Wood and Matthew Krasowski, is published in the December 2026 issue of Toxicology Reports.",
+    "## Who was affected",
+    "Eighteen of the 31 children, or 58%, were toddlers aged one to three. The most common symptoms were altered consciousness, irritability, unsteady movement, seizure-like activity, slowed breathing, dilated pupils and vomiting. Children typically returned to their normal state within 48 hours.",
+    "The researchers also compiled data from the Iowa Poison Control Center, which showed a similar pattern of reported edible THC exposures in children under 12. They say the trend matches published national data, and conclude that child access to THC products needs to be minimised.",
+    "> Iowa has no legal adult-use market, yet its child THC cases look like everyone else's. The edibles got there anyway.",
+    "## Why Iowa is a telling case",
+    "Most studies of child cannabis exposures come from states with adult-use sales. Iowa is different. According to MetaFlora's Iowa legal hub, recreational marijuana is illegal in the state, and its medical cannabidiol programme allows registered patients up to 4.5 grams of THC every 90 days in processed, non-flower products. In May 2026 the state doubled the number of medical dispensaries from five to ten.",
+    "The study's abstract does not say where the THC products in each case came from: medical products, hemp-derived THC, illegal supply or products bought in other states. That matters for policy, and the authors' broader point does not depend on it: edible THC reached small children in a state with tight cannabis laws, starting in 2018.",
+    "## The packaging question",
+    "Child-resistant packaging is the industry's main defence against these cases, and it is under scrutiny elsewhere. As we reported on 27 November, Wana recalled 15 batches of gummies sold at 270 Colorado stores after a retailer found packs whose child-resistant features might not work. Regulators said no illness had been reported. Cases like those in Iowa are why packaging defects lead to recalls even when the product itself is sound.",
+    "The findings also bear on the hemp debate. Hemp-derived THC gummies have been sold outside licensed dispensaries in many states, and the federal cap of 0.4 mg total THC per container from 11 December 2026 is aimed at that market.",
+    "## Limits",
+    "This is a single-hospital review of 31 cases, so it cannot measure statewide rates. It counts only children who were tested and whose main problem was THC, which likely undercounts milder cases. And the abstract does not break down product sources by legal status.",
+    "## What to watch",
+    "Watch for the full poison-centre data from Iowa and for national figures on child edible exposures in 2026. Watch whether states tighten packaging and potency rules for edibles, and how the federal hemp change on 11 December affects the supply of THC gummies outside licensed stores."
+  ],
+  "sources": [
+    {
+      "name": "Toxicology Reports: Pediatric cannabis exposures at an academic medical center (DOI)",
+      "url": "https://doi.org/10.1016/j.toxrep.2026.102374"
+    },
+    {
+      "name": "PubMed record 43107042",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107042/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/27/colorado-wana-gummies-recall-child-resistant-packaging-270-stores/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "45%",
+    "label": "of Iowa child THC cases traced to gummies"
+  },
+  "banner": {
+    "title": "Iowa Child THC Cases Rise",
+    "highlight": [
+      "Child",
+      "THC"
+    ],
+    "sub": "University of Iowa review: 31 cases, all since 2018",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "31 children under 12"
+      },
+      {
+        "icon": "shield",
+        "text": "52% in intensive care"
+      },
+      {
+        "icon": "leaf",
+        "text": "Gummies top source"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "IOWA",
+      "SAFETY",
+      "EDIBLES"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-11",
+      "text": "Federal hemp cap of 0.4 mg total THC per container takes effect"
+    }
+  ],
+  "tags": [
+    "Research",
+    "Iowa",
+    "Product safety",
+    "Medical cannabis"
+  ],
+  "image_prompt": "Premium still life: a white child-resistant pouch standing upright beside a few small colourful gummies and a single wooden toy block on a dark matte surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A child-resistant pouch beside gummies and a wooden toy block",
+  "breaking": false
+}

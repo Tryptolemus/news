@@ -1,0 +1,99 @@
+{
+  "id": "canada-cannabis-excise-petition-e-7899-flat-10-percent-1-dollar-floor",
+  "edition": "2026-11-29-pm",
+  "rank": 3,
+  "published": "2026-11-29T18:11:00+02:00",
+  "cat": "Markets",
+  "headline": "Canada: petition e-7899 asks Ottawa to end C$1-a-gram cannabis duty",
+  "dek": "A Toronto petition sponsored by Liberal MP Danielle Martin asks Parliament to replace the C$1-per-gram floor on cannabis excise with a flat 10% rate.",
+  "key_points": [
+    "House of Commons e-petition e-7899, started by Paolo Macchiusi of Toronto and sponsored by Liberal MP Danielle Martin, opened on 26 November 2026 and closes on 25 January 2027.",
+    "It asks the government to replace the C$1-per-gram duty floor with a flat 10% rate, citing a Finance Committee recommendation.",
+    "The current federal duty is the greater of C$1 per gram or 10% of price, a design set in 2018 when wholesale prices were expected near C$10 a gram.",
+    "At a C$3 producer price the floor works out to an effective rate of about 33%, more than three times the 10% headline."
+  ],
+  "body": [
+    "Canada's long-running fight over cannabis excise has a new paper trail in Parliament. House of Commons e-petition e-7899, started by Paolo Macchiusi of Toronto and sponsored by Danielle Martin, the Liberal MP for University—Rosedale, asks the federal government to replace the flat C$1-per-gram rate in the cannabis excise duty with a flat 10% ad valorem rate. The petition opened for signatures on 26 November 2026 and closes on 25 January 2027. When MetaFlora checked the page, it showed 383 signatures.",
+    "Petitions do not change tax law by themselves. They do put an issue on the parliamentary record. The request also lands at a moment when the industry's revenue is rising but its prices are not: Statistics Canada said this month that cannabis farm receipts rose 31.9% in the third quarter, while producers say per-gram prices have fallen far below what the tax was built around.",
+    "## How the duty works today",
+    "The federal cannabis duty is the greater of two amounts: C$1 per gram of dried flower, or 10% of the producer's price, according to the petition and to the Cannabis Council of Canada. The petition says the structure was set in 2018, when wholesale prices were expected to be near C$10 a gram. At that price, the two measures meet: 10% of C$10 is C$1.",
+    "Prices did not stay there. The Cannabis Council of Canada, in comments reported by International Cannabis Business Conference in May 2025, said producers receive as little as C$3 per gram and that cannabis sold for about C$10 a gram at legalisation. Whenever the price falls below C$10, the C$1 floor applies instead of the 10% rate, so the effective tax rate rises as prices fall.",
+    "> A tax designed to take a tenth of the price now takes a third of it, because the price fell and the floor did not.",
+    "## What the floor costs at today's prices",
+    "MetaFlora's calculation shows the effect. At a C$3 producer price, the C$1 duty is about 33% of the price. At C$5, it is 20%. At C$2, it is 50%. Under the flat 10% rate the petition asks for, the duty on a C$3 gram would fall from C$1.00 to C$0.30, a saving of 70 cents a gram. These figures cover the federal per-gram duty only and leave out other taxes.",
+    "The floor weighs most on low-priced value flower, the segment that competes most directly with the illicit market on price.",
+    "## A familiar demand",
+    "The request is not new. The petition says the House of Commons Standing Committee on Finance recommended a flat 10% rate in February 2024. The Cannabis Council of Canada, led by president Paul McCarthy, has made the same call, and a Deloitte report on the impact of the excise tax described the current approach as unsustainable, according to the 2025 International Cannabis Business Conference report. What is new is a formal petition with an MP's sponsorship during the current Parliament.",
+    "Ottawa's most recent move on cannabis excise was administrative. As we reported on 7 November, Budget 2026 proposes cutting the number of unique excise stamps from 13 to six, with a common stamp available from 1 January 2028. That would reduce packaging and inventory costs, but it does not change the rate.",
+    "## Context: revenue up, prices down",
+    "Statistics Canada's farm cash receipts, which we covered on 25 November, put cannabis at C$855 million for July to September 2026 and C$2.255 billion for the first nine months of the year. Those are gross revenues to licensed producers, not profits. Rising receipts with falling per-gram prices mean more volume moving through the system, and under a per-gram floor, more volume means more duty regardless of what the product sells for.",
+    "## What to watch",
+    "Watch the signature count on e-7899 before it closes on 25 January 2027, and whether Danielle Martin presents it in the House. Watch the federal budget legislation for any change to the excise rate alongside the stamp reform. And watch producer price trends: the further they fall below C$10 a gram, the wider the gap between the 10% headline and the rate producers actually pay."
+  ],
+  "sources": [
+    {
+      "name": "House of Commons: e-petition e-7899",
+      "url": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7899"
+    },
+    {
+      "name": "International Cannabis Business Conference: Calls for cannabis excise tax reform intensify in Canada",
+      "url": "https://internationalcbc.com/calls-for-cannabis-excise-tax-reform-intensify-in-canada/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/25/statistics-canada-cannabis-farm-receipts-q3-2026-855-million/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/07/canada-excise-stamp/"
+    }
+  ],
+  "visual": {
+    "motif": "leaf",
+    "big": "33%",
+    "label": "effective duty on a C$3 gram under the C$1 floor"
+  },
+  "banner": {
+    "title": "Petition Targets C$1 Gram Tax",
+    "highlight": [
+      "C$1"
+    ],
+    "sub": "e-7899 asks Ottawa for a flat 10% cannabis duty",
+    "divider": "Canada desk",
+    "points": [
+      {
+        "icon": "doc",
+        "text": "Open until 25 January"
+      },
+      {
+        "icon": "coin",
+        "text": "Floor = 33% on C$3 gram"
+      },
+      {
+        "icon": "megaphone",
+        "text": "MP Danielle Martin sponsor"
+      }
+    ],
+    "corner": [
+      "CANADA",
+      "EXCISE",
+      "TAX",
+      "PETITION"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-25",
+      "text": "Signatures close on House of Commons e-petition e-7899 on cannabis excise"
+    }
+  ],
+  "tags": [
+    "Canada",
+    "Excise tax",
+    "Market data"
+  ],
+  "image_prompt": "Premium product still life: a small glass jar of dried cannabis flower on a brass kitchen scale beside a single Canadian maple leaf, on a dark slate surface, soft studio key light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A jar of cannabis flower on a brass scale beside a maple leaf",
+  "x_post": "Canada's cannabis duty is C$1 a gram or 10%, whichever is higher. At today's C$3 wholesale prices, that's about 33%. A new Commons petition, e-7899, asks Ottawa for a flat 10%.",
+  "breaking": false
+}

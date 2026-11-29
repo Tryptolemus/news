@@ -1,0 +1,104 @@
+{
+  "id": "thc-drinks-online-alcohol-retailers-addiction-study-323-cans-7-4-mg",
+  "edition": "2026-11-29-pm",
+  "rank": 2,
+  "published": "2026-11-29T18:11:00+02:00",
+  "cat": "Hemp",
+  "headline": "THC drinks at online alcohol shops average 7.4 mg a can, study finds",
+  "dek": "A study in Addiction counted 323 canned THC drinks from 142 brands at six US alcohol retailers, each well above the 0.4 mg cap due on 11 December.",
+  "key_points": [
+    "Researchers from George Washington University and UNT Health Science Center surveyed eight US online alcohol retailers from October to December 2025; the study was published in Addiction on 26 November 2026.",
+    "Six retailers sold THC drinks: 323 canned products from 142 brands, averaging 7.4 mg of THC per can and US$0.74 per milligram.",
+    "The two state-owned liquor chains in the sample sold none.",
+    "Even the weakest can found, at 1.5 mg, holds almost four times the federal limit of 0.4 mg per container that takes effect on 11 December 2026."
+  ],
+  "body": [
+    "Hemp-derived THC drinks have moved deep into the alcohol trade, and a new study puts numbers on how far. Researchers from George Washington University's Milken Institute School of Public Health and the University of North Texas Health Science Center surveyed eight US online alcohol retailers between October and December 2025 and found six of them selling THC beverages. Across those six they counted 323 unique canned THC drinks from 142 brands. The paper, by Cassidy LoParco, Kayla Tillett, Matthew Rossheim and Carla Berg, was published in the journal Addiction on 26 November 2026.",
+    "The timing is pointed. On 11 December 2026 the federal definition of hemp changes, capping finished hemp products at 0.4 milligrams of total THC per container. On the study's figures, the average can sold by these retailers held 7.4 mg, more than 18 times that limit. Every product category the researchers measured sat above the cap.",
+    "## What the researchers found",
+    "The survey used an incognito browser and five search terms, including 'thc', 'delta', 'cbd' and 'hemp', on retailers chosen to cover states with different alcohol control and cannabis laws plus one national chain. The paper does not name the retailers in its abstract. A PhD-level researcher coded each product for brand, THC content, pack size, can size, price and other ingredients.",
+    "Canned drinks dominated. The 323 cans contained between 1.5 mg and 20 mg of THC, averaging 7.4 mg. Packs cost between US$4.99 and US$54.99, averaging US$21.36, and the average price worked out at US$0.74 per milligram of THC. Two retailers also sold THC 'spirits', 24 products across 12 brands, most of which did not state their THC content and which averaged US$34.49. Three sold 'shots', 25 products from 15 brands averaging 7.36 mg of THC and US$4.59 each, with the cheapest at US$1.50.",
+    "More than 30% of all products also contained nonintoxicating cannabinoids such as CBD, CBG, CBN or CBC. A few added ingredients marketed for functional effects, from caffeine and L-theanine to lion's mane, melatonin and blue lotus.",
+    "> The study is a snapshot of exactly the market the 11 December cap is written to end: mainstream, cheap per dose, and sold next to beer.",
+    "## The state-store exception",
+    "The one clean line in the data is ownership. Neither of the two state-owned and operated liquor chains in the sample sold any THC beverages. Every private retailer in the sample did. The authors argue that sales through established alcohol retailers may help normalise THC drinks and expand the market, and they say their aim was to inform regulators and enforcement.",
+    "That split mirrors the policy debate. As we reported on 26 November, Total Wine & More, one of the largest US alcohol chains, has urged customers to lobby Congress against the ban and proposed regulating THC drinks like alcohol, through a three-tier system. The study suggests that model already exists informally at many private alcohol sellers, while state-run systems have stayed out.",
+    "## How the products compare with the federal cap",
+    "MetaFlora's comparison of the study's figures with the federal limit shows how complete the change on 11 December will be for this category. The weakest can found, at 1.5 mg, holds 3.75 times the 0.4 mg cap. The average can holds 18.5 times. The strongest, at 20 mg, holds 50 times. The average shot, at 7.36 mg, is in the same range as a can. No product category in the sample could be sold under the new federal definition without being reformulated to a fraction of its current strength.",
+    "The authors also note that the FDA has said such THC beverages are being sold unlawfully, even before the hemp definition change. The 11 December rule adds a clear numeric line on top of that guidance.",
+    "## Limits of the study",
+    "The survey covers eight retailers over three months in late 2025, so it is a snapshot, not a census of the market. It measured what was listed online, not sales volumes, and THC content is as labelled by the sellers; the researchers did not test the products. Some states also regulate THC drinks under their own law, and the study does not say which products would remain legal at state level after the federal change.",
+    "## What to watch",
+    "Watch the stopgap funding bill in Congress, due by 11 December, for any delay, carveout or framework covering THC drinks. Watch large alcohol retailers for decisions on whether to pull THC beverages before the deadline or keep selling where state law allows. And watch states with their own hemp drink rules, such as Minnesota, which says its market stays open under state law after 11 December."
+  ],
+  "sources": [
+    {
+      "name": "Addiction: Tetrahydrocannabinol beverages sold by online alcohol retailers (DOI)",
+      "url": "https://doi.org/10.1111/add.70726"
+    },
+    {
+      "name": "PubMed record 43099834",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099834/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/26/total-wine-hemp-thc-ban-11-december-retailers-south-carolina-guardrails-act/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/29/minnesota-hemp-thc-edibles-stay-legal-federal-ban-11-december-ocm/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "7.4 mg",
+    "label": "average THC per can at online alcohol shops"
+  },
+  "banner": {
+    "title": "THC Drinks Sold Beside Beer",
+    "highlight": [
+      "THC",
+      "Drinks"
+    ],
+    "sub": "Addiction study counts 323 cans from 142 brands",
+    "divider": "Hemp desk",
+    "points": [
+      {
+        "icon": "drop",
+        "text": "7.4 mg per can on average"
+      },
+      {
+        "icon": "coin",
+        "text": "US$0.74 per milligram"
+      },
+      {
+        "icon": "shield",
+        "text": "State stores sold none"
+      }
+    ],
+    "corner": [
+      "HEMP",
+      "DRINKS",
+      "THC",
+      "STUDY"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-11",
+      "text": "Federal 0.4 mg total THC per container cap applies to hemp THC drinks"
+    }
+  ],
+  "tags": [
+    "Hemp-derived THC",
+    "Hemp",
+    "Total THC",
+    "Research",
+    "Product safety",
+    "FDA"
+  ],
+  "image_prompt": "Premium product still life: a row of three slim beverage cans with dewy condensation next to a single amber glass beer bottle on a dark reflective bar top, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no labels, no logos, no people",
+  "image_alt": "Three beverage cans beside an amber bottle on a dark bar top",
+  "x_post": "A new Addiction study counted 323 THC drink cans from 142 brands at US online alcohol shops. Average 7.4 mg a can. The federal cap from 11 December is 0.4 mg. State-run liquor stores sold none.",
+  "breaking": false
+}

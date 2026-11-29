@@ -1,0 +1,94 @@
+{
+  "id": "canada-uk-cannabis-smuggling-590-kg-lumber-liverpool-middleton-arrests",
+  "edition": "2026-11-29-pm",
+  "rank": 4,
+  "published": "2026-11-29T18:11:00+02:00",
+  "cat": "Europe",
+  "headline": "UK police arrest six over 590 kg Canadian cannabis shipment",
+  "dek": "Greater Manchester Police say Canadian officers swapped about 590 kg of cannabis hidden in lumber for a substitute before it reached Liverpool docks.",
+  "key_points": [
+    "Greater Manchester Police arrested five men and a woman in Middleton on 25 November 2026 on suspicion of conspiracy to import cannabis.",
+    "The shipment of about 590 kg, valued by police at £5.9 million, was hidden in lumber; Canadian authorities replaced it with a synthetic substitute and let it travel on.",
+    "Officers watched the container unloaded after it arrived at Liverpool docks; they also found a significant amount of suspected Class A drugs.",
+    "The case fits a pattern European agencies have flagged: legal-market North American cannabis feeding illicit European supply."
+  ],
+  "body": [
+    "Police in Greater Manchester have arrested six people over a plan to import about 590 kilograms of cannabis from Canada hidden inside a lumber shipment. According to the force's account, reported by Brit Brief and the Rochdale Times, Canadian authorities uncovered the plan before the container left Canada, replaced the cannabis with a synthetic substitute and let the shipment continue so it could be tracked to its destination.",
+    "The container arrived at docks in Liverpool and was taken by lorry to an address on Heywood Old Road in Middleton. Officers from Greater Manchester Police's Serious Organised Crime Group moved in on the evening of Wednesday 25 November 2026. Five men, aged 32, 43, 45, 48 and 54, and a 43-year-old woman were arrested on suspicion of conspiracy to import cannabis. Police put the street value of the original load at £5.9 million.",
+    "## How the operation unfolded",
+    "Officers watched people interact with the container after it arrived at the Middleton address, according to the reports. A telescopic handler was used to unload it, and about 16 pallets had been taken out before police moved in. Officers also saw several people taking photos and videos inside the container and making long phone calls while it was being unloaded. A significant amount of suspected Class A drugs was also found at the address. All six were held in custody for questioning; no charges had been reported at the time of the coverage.",
+    "Detective Inspector Rich McCorry of the Serious Organised Crime Group was quoted in the coverage. Neither outlet linked to a police release, and MetaFlora could not reach the force's news pages to check the original.",
+    "> The swap is the story: Canadian officers had the cannabis before it sailed, so the UK case rests on who turned up to collect it.",
+    "## What the numbers say",
+    "Police valued about 590 kg at £5.9 million. That works out to roughly £10,000 a kilogram, or £10 a gram, at UK street prices. Licensed Canadian producers, by contrast, receive as little as C$3 a gram, the Cannabis Council of Canada said in 2025. That gap between a legal oversupplied market and an illegal one is the economic engine behind cross-Atlantic smuggling.",
+    "## A pattern European agencies have named",
+    "As we reported on 28 November, the Global Initiative Against Transnational Organized Crime says cannabis from the United States, Canada and Thailand has become a significant part of European supply. The EU drugs agency reported large rises in herbal cannabis seizures in Belgium and the Netherlands in 2024, with big North American consignments among them. French investigators traced at least 21 shipments of California cannabis hidden in furniture and other freight between June 2025 and May 2026.",
+    "Timber fits the same method: bulky, legitimate cargo that is hard to search in full. It also shows why cooperation across the Atlantic matters. In this case the seizure happened in Canada, and the arrests in England.",
+    "## Why it matters for the legal trade",
+    "For licensed Canadian producers, each case like this adds to pressure on track-and-trace and diversion controls. The reports do not say where the cannabis came from or whether any of it was ever in the licensed system, so no link to a licensed producer should be assumed. But European regulators and police have repeatedly pointed to oversupply in legal North American markets as the pull factor, and Canada's exporters of medical cannabis to Europe depend on regulators trusting that legal product stays legal.",
+    "In the UK, cannabis remains a Class B drug. Supply or production carries up to 14 years in prison. Medical cannabis has been prescribable by specialists since November 2018, mostly through private clinics.",
+    "## What to watch",
+    "Watch for charging decisions by Greater Manchester Police and the Crown Prosecution Service, and for any statement from the Canada Border Services Agency or the RCMP on the Canadian side of the operation. Watch whether investigators say where the cannabis originated. And watch European seizure data for 2025 and 2026, due from the EU drugs agency next year, for whether North American volumes keep rising."
+  ],
+  "sources": [
+    {
+      "name": "Brit Brief: Six arrested after £5.9m cannabis seizure in Middleton",
+      "url": "https://britbrief.co.uk/crime/drugs/six-arrested-after-59m-cannabis-seizure-in-middleton.html"
+    },
+    {
+      "name": "Rochdale Times: Six arrests over sophisticated £6 million cannabis importation plan",
+      "url": "https://www.rochdaletimes.co.uk/six-arrests-over-sophisticated-6-million-cannabis-importation-plan/"
+    },
+    {
+      "name": "International Cannabis Business Conference: Calls for cannabis excise tax reform intensify in Canada",
+      "url": "https://internationalcbc.com/calls-for-cannabis-excise-tax-reform-intensify-in-canada/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/28/europe-north-american-cannabis-trafficking-gi-toc-euda-cali/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "590 kg",
+    "label": "cannabis hidden in a lumber shipment to the UK"
+  },
+  "banner": {
+    "title": "590 kg Swapped Before Sailing",
+    "highlight": [
+      "590 kg"
+    ],
+    "sub": "Greater Manchester Police arrest six in Middleton",
+    "divider": "Europe desk",
+    "points": [
+      {
+        "icon": "cube",
+        "text": "Hidden in lumber"
+      },
+      {
+        "icon": "globe",
+        "text": "Canada to Liverpool"
+      },
+      {
+        "icon": "gavel",
+        "text": "Six arrested 25 Nov"
+      }
+    ],
+    "corner": [
+      "UK",
+      "CANADA",
+      "SMUGGLING",
+      "POLICE"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "United Kingdom",
+    "Canada",
+    "Illicit market",
+    "Europe"
+  ],
+  "image_prompt": "Premium still life: a neat stack of pale pine lumber planks with one plank slightly pulled out revealing a hidden vacuum-sealed pouch of green cannabis, on a dark concrete floor, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A stack of pine planks with a sealed cannabis pouch hidden inside",
+  "breaking": false
+}
