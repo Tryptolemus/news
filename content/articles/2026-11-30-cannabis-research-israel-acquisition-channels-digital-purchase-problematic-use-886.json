@@ -1,0 +1,90 @@
+{
+  "id": "cannabis-research-israel-acquisition-channels-digital-purchase-problematic-use-886",
+  "rank": 5,
+  "cat": "Science",
+  "headline": "Cannabis research: Israelis who buy online show more problem use",
+  "dek": "A University of Haifa survey of 886 Israeli adults found buying cannabis through digital channels was tied to more problem use than other sources.",
+  "key_points": [
+    "A survey of 886 Israeli adults who used cannabis in the past year compared five ways of getting it: gifts from friends, buying from friends, street dealers, digital channels and pharmacies.",
+    "Every purchase channel was linked to higher problematic-use scores, with the strongest link for digital buying.",
+    "Getting cannabis free through social networks was not linked to problematic use and went with lower odds of daily use.",
+    "Relying on pharmacies went with greater self-rated knowledge only among licensed medical patients; the authors suggest tracking supply channels in public-health surveillance."
+  ],
+  "body": [
+    "How people get their cannabis may say as much about their risk as how often they use it, according to a study from Israel published in the International Journal of Drug Policy. Researchers led from the University of Haifa's School of Public Health surveyed 886 adults who had used cannabis in the past year and found that those who relied more on digital channels to buy it had higher scores for problematic use than those who bought through friends.",
+    "Receiving cannabis for free through friends, by contrast, was not linked to problematic use and went with lower odds of using daily or nearly daily. The authors argue that public-health monitoring should track where cannabis comes from, not just how much people use.",
+    "## Five ways to get cannabis",
+    "The cross-sectional online survey measured how much each person relied on five channels: receiving cannabis through their social network, buying it from people they know (what researchers call social supply), buying from street dealers, buying through digital channels, and getting it from pharmacies. The team, which included researchers from Curtin University and the Burnet Institute in Australia, Achva Academic College in Israel and the University of Bern, then used regression models to link each channel with patterns of use and with how people saw cannabis.",
+    "Those outcomes included self-rated knowledge about cannabis, how socially accepted people felt using it was, how available they thought it was, how cannabis-centred their social life was, how often they used, and a score for problematic use. The researchers also tested whether the pharmacy results differed between licensed medical patients and others.",
+    "## What they found",
+    "Heavier reliance on any of the four purchase channels was associated with higher problematic-use scores. The link was stronger for digital buying than for buying from friends. Buying from friends, buying digitally and relying on pharmacies were all associated with higher odds of daily or near-daily use.",
+    "Digital buyers also saw cannabis as more available and had a more cannabis-oriented social circle. Relying on pharmacies was tied to higher self-rated knowledge and a stronger sense of social acceptance, but only among licensed patients. Street-dealer buyers stood out in one way: they alone reported lower perceived social acceptance.",
+    "> The study splits 'getting' from 'buying', and finds that the screen, not the street, is where risk now clusters.",
+    "## Why Israel is a useful test case",
+    "Israel runs one of the world's largest medical cannabis programmes while recreational use remains illegal. Possessing up to 15 g for personal use has been an administrative offence since 2019, punished by a fine rather than a criminal record, and since 1 April 2024 doctors can prescribe cannabis directly for a list of conditions. About 140,000 patients held medical licences in 2024, according to a guide to Israeli cannabis law from the firm Herzog Fox & Neeman. That mix creates exactly the range of channels the study compares: regulated pharmacies for patients, and informal and online supply for everyone else.",
+    "The pharmacy finding is the most relevant to regulators. Among licensed patients, the pharmacy channel came with more knowledge, which supports the idea that regulated, advice-giving outlets can shape how people use. Digital buying, by contrast, came with the most worrying profile on every measure the study reported for it: more problematic use, higher perceived availability and a more cannabis-centred social life. The abstract does not break the digital channel down by platform.",
+    "## The limits",
+    "The survey is a one-time snapshot of a self-selected online sample, so it cannot say whether buying online leads to problem use or whether people who already use heavily are drawn to online sellers. Problematic use was self-reported. And Israel's market is specific: the results may not carry over directly to places with licensed retail stores.",
+    "## What to watch",
+    "Israel's Health Ministry committee recommended in May 2026 tightening the medical programme, including phasing out smokable products, and those proposals still need approval. If patients are pushed out of pharmacies, studies like this one suggest where they could go next. Elsewhere, the method offers regulators in countries with legal markets a cheap addition to existing surveys: ask people where they buy, and track it over time."
+  ],
+  "sources": [
+    {
+      "name": "International Journal of Drug Policy: Cannabis acquisition channels in Israel (DOI)",
+      "url": "https://doi.org/10.1016/j.drugpo.2026.105617"
+    },
+    {
+      "name": "PubMed record 43103262",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103262/"
+    },
+    {
+      "name": "Herzog Fox & Neeman: cannabis law in Israel (PDF)",
+      "url": "https://herzoglaw.co.il/wp-content/uploads/2025/11/004_ISRAEL.pdf"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "886",
+    "label": "Israeli adults surveyed on how they get cannabis"
+  },
+  "banner": {
+    "title": "Online Buyers Show More Risk",
+    "highlight": [
+      "Online"
+    ],
+    "sub": "University of Haifa survey of 886 Israeli adults",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "Five supply channels"
+      },
+      {
+        "icon": "chip",
+        "text": "Digital buying riskiest"
+      },
+      {
+        "icon": "shield",
+        "text": "Pharmacies aided patients"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "ISRAEL",
+      "PUBLIC",
+      "HEALTH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Israel",
+    "Medical cannabis",
+    "Illicit market"
+  ],
+  "image_prompt": "Premium still life: a dark smartphone lying face down beside a small glass jar holding a single cannabis bud, on a dark matte surface, soft studio key light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A smartphone lying face down beside a small jar holding a cannabis bud",
+  "edition": "2026-11-30-am",
+  "published": "2026-11-30T08:38:00+02:00",
+  "breaking": false
+}

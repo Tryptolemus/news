@@ -1,0 +1,97 @@
+{
+  "id": "oregon-state-machine-learning-cbda-ethyl-ester-hemp-mother-liquor",
+  "rank": 4,
+  "cat": "Tech",
+  "headline": "Oregon State uses machine learning to find cannabinoid in hemp waste",
+  "dek": "Oregon State researchers used random forest models to find CBDA ethyl ester, a likely processing byproduct, in CBD-depleted hemp extract.",
+  "key_points": [
+    "Oregon State University researchers paired mass spectrometry with random forest models to screen CBD-depleted 'mother liquor', a hemp processing side-stream.",
+    "The model flagged one ion as the top predictor of anti-inflammatory activity; the team isolated it and identified it as cannabidiolic acid ethyl ester (CBDA-EE).",
+    "In mouse immune cells, CBDA-EE cut pro-inflammatory prostaglandins, including PGE2, while leaving PGD2 levels intact.",
+    "The work, in the Journal of Natural Products, is a cell study: it shows a discovery method, not a treatment."
+  ],
+  "body": [
+    "Researchers at Oregon State University have used machine learning to find a little-studied cannabinoid hiding in a hemp processing waste stream, and shown in cell tests that it damps down some inflammatory signals. The paper, published in the Journal of Natural Products, describes the compound as cannabidiolic acid ethyl ester, or CBDA-EE, and says it most likely forms as a byproduct when hemp is processed industrially.",
+    "The more important result may be the method. The team combined fast chemical fingerprinting with a set of random forest models to predict which of thousands of signals in a messy extract were linked to biological activity, then went straight to the one the models ranked highest. That turns the slow, trial-and-error work of natural-product discovery into a targeted search.",
+    "## Starting from hemp's leftovers",
+    "When processors refine hemp extract to pull out CBD, they leave behind a side-stream the authors call CBD-depleted mother liquor. It is rich in minor cannabinoids that are structurally varied but rarely studied, which makes it both promising and hard to work through.",
+    "The team, from the Linus Pauling Institute, the Department of Pharmaceutical Sciences, the Department of Chemistry and the College of Agricultural Sciences at Oregon State, profiled that material using loop-injection high-resolution time-of-flight mass spectrometry. In parallel, they measured how strongly fractions of it blocked nitric oxide production in mouse macrophages, a type of immune cell, that had been stimulated with a bacterial toxin to trigger inflammation.",
+    "## How the model found it",
+    "The researchers then trained an ensemble of random forest models, a standard machine-learning technique that combines many decision trees, to connect the mass spectrometry features with the anti-inflammatory readings. The models pointed to a single ion, at a mass-to-charge ratio of 357.2071, as the strongest predictor of activity.",
+    "The team isolated the compound behind that signal and worked out its structure with high-resolution mass spectrometry and nuclear magnetic resonance. It turned out to be CBDA-EE, an ethyl ester of CBDA, the acidic precursor to CBD found in the raw plant. Because ethyl esters can form when acids meet ethanol, a common extraction solvent, the authors suggest the compound is created during processing rather than made by the plant itself.",
+    "> The value here is less one new molecule than a cheap way to mine the waste streams hemp processors already throw away.",
+    "## What it did in cells",
+    "In follow-up tests, CBDA-EE changed how the stimulated immune cells produced oxylipins, a family of signalling fats involved in inflammation. It significantly reduced pro-inflammatory prostaglandins, including prostaglandin E2, while leaving prostaglandin D2 and its downstream product 15-deoxy-PGD2 at their usual levels. That pattern matters to pharmacologists because it suggests a more selective effect than simply shutting down the whole prostaglandin pathway.",
+    "These are early laboratory results in one mouse cell line. They do not show that CBDA-EE is safe or useful in people, and the paper makes no such claim.",
+    "## Why it matters for the industry",
+    "For hemp processors, the work points to possible value in material that is now a cost. For the wider cannabinoid industry, it shows how machine learning can shorten the hunt for active compounds in complex plant mixtures, an approach the authors say could apply to other botanicals.",
+    "There is also a regulatory angle. A compound that forms during processing is the kind of ingredient that regulators and testing labs may need to identify as finished products change. As the federal hemp redefinition takes full effect on 11 December, with a total-THC limit of 0.4 mg per container for finished products, minor and processing-derived cannabinoids are likely to get more attention from both formulators and regulators. CBDA-EE is not a THC compound, but the episode shows how much remains uncharted in what hemp extracts actually contain.",
+    "The study adds to a recent pattern of extraction science coming out of the industry and universities. As we reported on 27 November, Curaleaf won a US patent for a water-based cannabinoid extraction method.",
+    "## What to watch",
+    "The next steps would be testing CBDA-EE in other cell types and in animals, measuring how much of it appears in commercial hemp extracts, and seeing whether other groups adopt the same mass spectrometry and machine-learning pipeline to screen hemp and cannabis side-streams. The paper is open access through PubMed Central."
+  ],
+  "sources": [
+    {
+      "name": "Journal of Natural Products: Machine learning-guided discovery of CBDA ethyl ester (DOI)",
+      "url": "https://doi.org/10.1021/acs.jnatprod.6c00674"
+    },
+    {
+      "name": "PubMed record 43102200",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102200/"
+    },
+    {
+      "name": "PubMed Central full text PMC13815541",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815541/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/27/curaleaf-us-patent-12806240-aqueous-cannabinoid-extraction-florida/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "1 ion",
+    "label": "flagged by the model as top activity predictor"
+  },
+  "banner": {
+    "title": "AI Finds Cannabinoid in Hemp Waste",
+    "highlight": [
+      "Hemp",
+      "Waste"
+    ],
+    "sub": "Oregon State: CBDA ethyl ester from CBD mother liquor",
+    "divider": "Tech desk",
+    "points": [
+      {
+        "icon": "chip",
+        "text": "Random forest models"
+      },
+      {
+        "icon": "flask",
+        "text": "Cut PGE2 in cell tests"
+      },
+      {
+        "icon": "leaf",
+        "text": "From a processing byproduct"
+      }
+    ],
+    "corner": [
+      "TECH",
+      "HEMP",
+      "AI",
+      "RESEARCH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Hemp",
+    "CBD",
+    "Oregon"
+  ],
+  "image_prompt": "Premium product still life: a laboratory glass flask holding dark amber hemp extract beside a small glowing circuit board chip, on a dark matte surface, soft studio key light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A glass flask of amber hemp extract beside a small circuit board chip",
+  "edition": "2026-11-30-am",
+  "published": "2026-11-30T08:38:00+02:00",
+  "breaking": false
+}

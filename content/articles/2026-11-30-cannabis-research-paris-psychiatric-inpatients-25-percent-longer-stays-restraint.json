@@ -1,0 +1,96 @@
+{
+  "id": "cannabis-research-paris-psychiatric-inpatients-25-percent-longer-stays-restraint",
+  "rank": 3,
+  "cat": "Science",
+  "headline": "Cannabis research: a quarter of Paris psychiatric in-patients used it",
+  "dek": "A study of 32,429 hospital stays in Paris found documented cannabis use in 25% of patients, linked to stays up to 64% longer and more seclusion and restraint.",
+  "key_points": [
+    "Researchers at the GHU Paris Psychiatrie et Neurosciences hospital group analysed 32,429 psychiatric stays by 17,040 adults from 2019 to 2024, published in Addiction.",
+    "Cannabis use was documented in 25.0% of patients, and the share rose over the period despite year-to-year swings.",
+    "Patients with documented use stayed 22% to 64% longer depending on how they were admitted, and had higher odds of seclusion (1.73) and restraint (1.88).",
+    "The study used urine tests, diagnosis codes and a text-search algorithm on clinical notes; it is observational and does not show that cannabis caused the longer stays."
+  ],
+  "body": [
+    "One in four adults admitted to the public psychiatric hospitals of Paris over six years had documented cannabis use, and those patients stayed longer and were more often secluded or restrained, according to a study published in the journal Addiction. The research team, from the GHU Paris Psychiatrie et Neurosciences hospital group and Université Paris Cité, analysed electronic health records for every adult admission between 2019 and 2024.",
+    "The study covered 32,429 hospital stays by 17,040 patients. Cannabis use was documented in 25.0% of them, and the authors report an overall increase across the study period. In adjusted models, patients with documented use stayed between 22% and 64% longer, depending on the legal basis of their admission, and had roughly 1.7 to 1.9 times the odds of being placed in seclusion or restraint.",
+    "## How the study worked",
+    "GHU Paris is a network of public psychiatric hospitals serving the French capital. The researchers used routinely collected data rather than a purpose-built survey, which gives a large and unselected sample. Patients' median age was 40, and 45.4% were women.",
+    "Cannabis use was identified from three sources combined: a positive urine drug test, a cannabis-related diagnosis in the structured record, or a hit from a natural language processing keyword search run across clinicians' free-text notes. That last method is notable. It lets researchers count use that a doctor wrote down but never coded, which is common in psychiatry, though it can also pick up mentions that are imprecise.",
+    "The main outcomes were length of stay, seclusion and restraint. The models adjusted for age, sex, diagnostic group, other conditions, housing status and legal admission status.",
+    "## What they found",
+    "Compared with other patients, those with documented cannabis use were more often male and younger, and had higher rates of psychotic disorders and of other conditions alongside their main diagnosis.",
+    "The link with longer stays held across every admission type but grew with the degree of compulsion. The adjusted ratio of mean length of stay was 1.22 for voluntary admissions, 1.23 for involuntary civil admissions, 1.39 for admissions ordered by the state and 1.64 for incarcerated and forensic patients. For seclusion, the adjusted odds ratio was 1.73; for restraint, 1.88. Unlike length of stay, the link with those coercive measures did not vary by admission status.",
+    "> For hospital systems, the cost of cannabis shows up not in admissions but in the extra days and the extra coercion after admission.",
+    "## The limits",
+    "This is an observational study from one hospital group in one city. It shows that documented cannabis use travels with longer and more coercive stays; it cannot show that cannabis caused them. Patients who use cannabis differ in many ways the records may not fully capture, including the severity of their illness and their use of other substances. The text-search method also depends on what clinicians chose to write down.",
+    "Even so, the scale and the consistency across admission types make the findings hard to dismiss, and the rising prevalence over six years gives hospital planners a trend to watch.",
+    "## How it fits recent research",
+    "The study adds to a run of work on cannabis and serious mental illness. As we reported on 28 November, a meta-analysis in Biological Psychiatry found psychosis began on average 2.5 years earlier in people who used cannabis. And on 29 November we covered a four-year King's College London study that tied heavier use to more psychotic-like symptoms and found that stopping was linked to fewer symptoms. The Paris data look at the hospital end of that spectrum: what happens once people are sick enough to be admitted.",
+    "It also comes from France, where recreational use is a criminal offence in France, and medical cannabis is still limited to patients left over from a state trial while a permanent framework is prepared. The study does not address policy, but it gives French health authorities a baseline from routine data.",
+    "## What to watch",
+    "The authors' approach, combining lab results, codes and text mining of notes, could be repeated at other hospital networks, and comparable figures from other French cities or from countries with legal markets would show whether the Paris pattern is local or general."
+  ],
+  "sources": [
+    {
+      "name": "Addiction: Cannabis use among psychiatric in-patients (DOI)",
+      "url": "https://doi.org/10.1111/add.70729"
+    },
+    {
+      "name": "PubMed record 43099749",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099749/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/28/cannabis-research-psychosis-onset-meta-analysis-thclv-aged-cannabis/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/29/cannabis-research-quitting-fewer-psychotic-like-symptoms-kcl-4-year-study/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "25%",
+    "label": "of Paris psychiatric in-patients used cannabis"
+  },
+  "banner": {
+    "title": "A Quarter of Patients Used",
+    "highlight": [
+      "Quarter"
+    ],
+    "sub": "Paris psychiatric hospitals, 32,429 stays, 2019 to 2024",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "Stays up to 64% longer"
+      },
+      {
+        "icon": "shield",
+        "text": "More seclusion, restraint"
+      },
+      {
+        "icon": "flask",
+        "text": "Published in Addiction"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "MENTAL",
+      "HEALTH",
+      "FRANCE"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Mental health",
+    "France"
+  ],
+  "image_prompt": "Premium still life: a white hospital bed pillow with a neatly folded blanket beside a small glass specimen dish holding a single cannabis bud, on a pale grey surface in a dark room, soft studio key light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A folded hospital pillow and blanket beside a cannabis bud in a glass dish",
+  "x_post": "In Paris's public psychiatric hospitals, 25% of adult patients had documented cannabis use from 2019 to 2024. Their stays ran 22% to 64% longer, with more seclusion and restraint, a study in Addiction finds.",
+  "edition": "2026-11-30-am",
+  "published": "2026-11-30T08:38:00+02:00",
+  "breaking": false
+}
