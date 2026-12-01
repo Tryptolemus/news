@@ -1,0 +1,107 @@
+{
+  "id": "cannabis-research-medical-legalization-bank-loan-spreads-47032-loans",
+  "edition": "2026-12-01-pm",
+  "rank": 5,
+  "published": "2026-12-01T18:13:00+02:00",
+  "cat": "Markets",
+  "headline": "Study of 47,032 loans ties medical cannabis laws to cheaper credit",
+  "dek": "A 1 December study in Applied Finance Letters finds US firms paid 7 to 10 basis points less on bank loans after their home state legalised medical cannabis.",
+  "key_points": [
+    "Researchers studied 47,032 bank loan facilities to US companies from 1990 to 2022, across all industries, not just cannabis firms.",
+    "Loan spreads fell by roughly 7 to 10 basis points after a company's headquarters state legalised medical cannabis, about 3.5% to 4.3% of the average spread.",
+    "The effect was strongest for labour-heavy firms; later adult-use legalisation brought no significant extra reduction.",
+    "The study is observational and places firms by headquarters only, so it cannot show the laws caused the change."
+  ],
+  "body": [
+    "Medical cannabis laws may have a side effect few lawmakers considered: cheaper bank credit for ordinary companies. A study published on 1 December 2026 in Applied Finance Letters finds that US firms paid lower interest margins on bank loans after the state where they are headquartered legalised medical cannabis.",
+    "The paper, High Times, Lower Spreads: Marijuana Legalization and the Cost of Bank Loans, is by Thanh Dat Le of the University of Northern Colorado, Julie Ngo of Loyola Marymount University and Nguyen Nguyen of Minnesota State University, Mankato. It covers companies in every industry, not cannabis businesses, which remain largely shut out of mainstream bank lending.",
+    "## What the researchers measured",
+    "The authors examined 47,032 loan facilities issued to US companies between 1990 and 2022 and compared borrowing costs before and after states adopted medical cannabis laws, as described by The Marijuana Herald. Because states legalised in different years, the staggered timing lets researchers compare firms in newly legal states with firms in states that had not yet changed their laws.",
+    "The measure is the loan spread: the margin a bank charges over a benchmark rate. Depending on the model, medical legalisation was associated with spreads about 7 to 10 basis points lower. The Herald reports the authors put an 8 to 10 basis-point cut at roughly 3.5% to 4.3% of the average spread in the sample. The results held after controls for company size, existing debt, loan terms, state unemployment and personal income growth.",
+    "## Why lenders might care",
+    "The effect was largest for businesses that depend most on their workforce. The authors suggest better employee health and fewer workplace disruptions may make those firms less risky to lend to. Further tests linked medical legalisation to lower operational risk and less volatile earnings, which would be consistent with that explanation.",
+    "Adult-use legalisation, where it followed, was not associated with a statistically significant further drop in borrowing costs. In the abstract, the authors conclude that their results show beneficial effects of legalisation on corporate financing costs.",
+    "> Medical cannabis laws were sold as health policy. Banks may have priced them as risk policy.",
+    "## What 10 basis points is worth",
+    "A basis point is one hundredth of a percentage point. On a $100 million credit line, a 10 basis-point lower spread saves $100,000 a year in interest, and 7 basis points saves $70,000, our arithmetic. That is small for any one company but meaningful across the billions of dollars of syndicated loans in a state economy, and it adds to the tax revenue states usually cite when weighing legalisation. It is also an effect that reaches firms with no link to cannabis at all, from manufacturers to retailers, which widens the set of businesses with a stake in state cannabis policy.",
+    "The paper builds on a 2025 study in the Journal of Financial and Quantitative Analysis, Marijuana Legalization and Firms' Cost of Equity, which linked medical legalisation to lower equity financing costs. Together, the two papers suggest investors and lenders both price state cannabis policy into ordinary corporate risk.",
+    "## The limits",
+    "The study is observational. It shows that lower spreads followed legalisation, not that legalisation caused them; other state policies adopted at the same time could play a part. Firms were placed by headquarters, not by where they actually employ people, which the authors acknowledge as a limitation for companies spread across many states. The sample ends in 2022, before Schedule III rescheduling of medical marijuana and before the recent wave of state adult-use markets matured.",
+    "## What it means for the cannabis sector",
+    "The irony for cannabis operators is plain. The laws that appear to make credit cheaper for other businesses have not done the same for cannabis companies themselves, which still pay high rates to private lenders while federal banking reform stalls. As medical marijuana moves into Schedule III and more banks reconsider the sector, studies like this give lenders a data point that state legalisation does not raise risk for the wider economy.",
+    "## What to watch",
+    "Watch for replication with post-2022 data, which would capture rescheduling and newer adult-use markets. Watch whether state lawmakers in medical-only states such as Pennsylvania cite cost-of-capital evidence in 2027 debates. And watch for bank lending data on cannabis operators themselves as Schedule III status changes how lenders view the sector."
+  ],
+  "sources": [
+    {
+      "name": "Applied Finance Letters: High Times, Lower Spreads: Marijuana Legalization and the Cost of Bank Loans (DOI 10.24135/afl.v15i1.1146)",
+      "url": "https://doi.org/10.24135/afl.v15i1.1146"
+    },
+    {
+      "name": "Applied Finance Letters: article page, vol. 15 no. 1, published 1 December 2026",
+      "url": "https://ojs.aut.ac.nz/applied-finance-letters/1/article/view/1146"
+    },
+    {
+      "name": "The Marijuana Herald: Study of over 47,000 bank loans finds lower borrowing costs (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/study-of-over-47000-bank-loans-finds-medical-marijuana-legalization-associated-with-lower-borrowing-costs-for-businesses/"
+    },
+    {
+      "name": "Journal of Financial and Quantitative Analysis: Marijuana Legalization and Firms' Cost of Equity (2025)",
+      "url": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/abs/marijuana-legalization-and-firms-cost-of-equity/7FB30427082F2D54221D9D9E2C8139ED"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "big": "-10 bp",
+    "label": "lower loan spreads after medical legalisation",
+    "vals": [
+      0.9,
+      0.88,
+      0.86,
+      0.8,
+      0.74,
+      0.72,
+      0.7
+    ]
+  },
+  "banner": {
+    "title": "Medical Cannabis, Cheaper Loans",
+    "highlight": [
+      "Cheaper",
+      "Loans"
+    ],
+    "sub": "47,032 US bank loans studied, 1990 to 2022",
+    "divider": "Research desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "Spreads 7 to 10 bp lower"
+      },
+      {
+        "icon": "coin",
+        "text": "Most for labour-heavy firms"
+      },
+      {
+        "icon": "doc",
+        "text": "Applied Finance Letters"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "FINANCE",
+      "MEDICAL",
+      "MARKETS"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Medical cannabis",
+    "Legalization",
+    "Market data"
+  ],
+  "image_prompt": "Premium product still life: a polished bank vault door slightly open with a small glass jar of cannabis flower in front and a short stack of gold coins beside it, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A cannabis jar and gold coins in front of an open bank vault door",
+  "breaking": false,
+  "push": true
+}

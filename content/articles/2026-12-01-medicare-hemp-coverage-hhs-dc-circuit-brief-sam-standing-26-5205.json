@@ -1,0 +1,107 @@
+{
+  "id": "medicare-hemp-coverage-hhs-dc-circuit-brief-sam-standing-26-5205",
+  "edition": "2026-12-01-pm",
+  "rank": 3,
+  "published": "2026-12-01T18:13:00+02:00",
+  "cat": "Federal",
+  "headline": "HHS asks D.C. Circuit to keep Medicare hemp program lawsuit dismissed",
+  "dek": "HHS told the D.C. Circuit on 25 November that SAM and a drug developer lack standing to challenge Medicare's $500-a-year hemp product incentive.",
+  "key_points": [
+    "Federal lawyers filed a brief on 25 November 2026 in case 26-5205, Smart Approaches to Marijuana v. Kennedy, arguing the challengers lack standing.",
+    "Judge Trevor McFadden dismissed the suit on 22 May 2026 without ruling on whether the program is lawful.",
+    "The CMS incentive lets doctors in certain models furnish up to $500 a year of hemp products per patient; a third model, LEAD, adds it on 1 January 2027.",
+    "The program allows up to 3 mg of THC per serving, far above the 0.4 mg per container federal cap due on 11 December, and CMS says it will adjust to any change in hemp law."
+  ],
+  "body": [
+    "The Department of Health and Human Services is asking a federal appeals court to leave in place the dismissal of a lawsuit against Medicare's hemp product program. In a brief filed on 25 November 2026 with the US Court of Appeals for the District of Columbia Circuit, federal lawyers argued that the groups challenging the program have no legal standing to sue, according to The Marijuana Herald, which cited Law360.",
+    "The case, Smart Approaches to Marijuana et al. v. Kennedy et al., No. 26-5205, is the main legal threat to a program that lets certain Medicare patients receive hemp-derived cannabinoid products through their doctors. It runs into a second, larger threat in ten days: the federal hemp THC cap that takes effect on 11 December.",
+    "## What the program does",
+    "The program is formally the Substance Access Beneficiary Engagement Incentive, run by the Centers for Medicare & Medicaid Services (CMS) Innovation Center. According to CMS, participants in two models, ACO REACH and the Enhancing Oncology Model, have been able to offer it since 1 April 2026, and the Long-term Enhanced ACO Design (LEAD) model adds it from 1 January 2027.",
+    "Under the CMS rules, a qualified physician may furnish up to $500 a year of hemp products to an eligible patient. Medicare does not pay the provider for the products, and it does not reimburse patients for retail purchases. Products must contain no more than 0.3% delta-9 THC, oral products may contain no more than 3 mg of tetrahydrocannabinols per serving, inhalable products are excluded, and products need third-party testing for potency and contaminants. Patients must be adults and not pregnant or breastfeeding, and the doctor must document a shared decision.",
+    "## The lawsuit and the dismissal",
+    "Smart Approaches to Marijuana (SAM) and other groups sued in March, arguing that CMS created the incentive without proper procedure and beyond its legal authority. MMJ International Holdings, a company developing cannabinoid medicines, joined the challenge, arguing the program disadvantages drug makers seeking FDA approval.",
+    "US District Judge Trevor McFadden dismissed the suit on 22 May, finding the plaintiffs had not shown sufficiently concrete injuries. He did not rule on whether the program is lawful. On appeal, SAM is pressing its procedural and authority arguments, and MMJ is pressing its competitive-harm theory.",
+    "The government's answer is narrow by design. As the Herald describes it, the brief argues that no plaintiff has been harmed in a way courts can remedy, and it notes that MMJ's own products are not yet commercially available, which undercuts a claim that the program is taking its customers.",
+    "> The bigger risk to Medicare's hemp program is not the lawsuit. It is the 11 December cap, which its own product rules would breach.",
+    "## A collision with the 11 December hemp cap",
+    "The program was written around the 2018 Farm Bill definition of hemp. On 11 December, unless Congress acts, the federal definition shifts to total THC and finished products are capped at 0.4 mg of THC per container. A single 3 mg serving, which the CMS rules allow, is more than seven times that per-container limit, our comparison of the two thresholds. Many full-spectrum CBD products that a doctor might furnish under the program would fall outside the new definition.",
+    "CMS says on its program page that the incentive operates within federal hemp law and names the hemp provision of the fiscal 2026 agriculture spending law as a possible trigger for change. The Herald reports that CMS has said it will adjust product eligibility to match any change in federal hemp law. The White House has asked Congress to fix the hemp definition in the December funding bill to keep non-intoxicating full-spectrum CBD legal, which would largely protect the program's products.",
+    "## Uptake is still thin",
+    "The program has had a slow start. As we reported on 13 November, Charlotte's Web, one of the hemp companies positioned to supply it, said in its third-quarter results that the Medicare CBD pilot had yet to generate revenue for it. A legal win for the government on standing would remove one uncertainty for providers weighing whether to join; it would not settle whether the products they can offer survive 11 December.",
+    "## What to watch",
+    "Watch the December funding bill for hemp definition language, and whether it passes by 11 December. Watch for a CMS notice on product eligibility after that date. Watch the D.C. Circuit for oral argument or a ruling in No. 26-5205. And watch for LEAD participants announcing plans to offer the incentive from 1 January 2027."
+  ],
+  "sources": [
+    {
+      "name": "The Marijuana Herald: HHS urges appeals court to reject challenge to Medicare hemp coverage program (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/hhs-urges-federal-appeals-court-to-reject-challenge-to-medicare-hemp-coverage-program/"
+    },
+    {
+      "name": "CMS: Substance Access Beneficiary Engagement Incentive",
+      "url": "https://www.cms.gov/priorities/innovation/substance-access-beneficiary-engagement-incentive"
+    },
+    {
+      "name": "MetaFlora News: Charlotte's Web Q3 revenue falls 18%; Medicare CBD pilot yet to pay (13 November 2026)",
+      "url": "https://news.metaflora.xyz/2026/11/13/charlottes-web-q3-2026-medicare-cbd/"
+    },
+    {
+      "name": "MetaFlora News: Hemp ban: Klobuchar says White House wants Congress to act by 11 December (1 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/01/hemp-ban-klobuchar-white-house-usda-survey-11-december/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "$500",
+    "label": "yearly hemp product allowance per patient"
+  },
+  "banner": {
+    "title": "HHS Defends Medicare Hemp Plan",
+    "highlight": [
+      "Medicare",
+      "Hemp"
+    ],
+    "sub": "Brief says SAM lacks standing to sue",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "gavel",
+        "text": "D.C. Circuit No. 26-5205"
+      },
+      {
+        "icon": "coin",
+        "text": "$500 a year per patient"
+      },
+      {
+        "icon": "leaf",
+        "text": "Hemp cap due 11 December"
+      }
+    ],
+    "corner": [
+      "MEDICARE",
+      "HEMP",
+      "CBD",
+      "COURTS"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-11",
+      "text": "Federal hemp total-THC definition and 0.4 mg per container cap take effect unless Congress acts"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Medicare LEAD model begins offering the hemp product incentive"
+    }
+  ],
+  "tags": [
+    "Medicare",
+    "Hemp",
+    "CBD",
+    "Courts",
+    "Total THC"
+  ],
+  "image_prompt": "Premium product still life: a wooden judge's gavel resting beside a small amber dropper bottle of hemp oil and a white pharmacy prescription bag, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A gavel beside a bottle of hemp oil and a pharmacy bag",
+  "x_post": "HHS told the D.C. Circuit that SAM has no standing to challenge Medicare's $500-a-year hemp program. The bigger test comes 11 December, when a federal THC cap undercuts the program's own product rules.",
+  "breaking": false
+}
