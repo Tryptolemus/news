@@ -1,0 +1,63 @@
+{
+  "id": "state-desk-iowa-nonresident-patients-veterans-fee-georgia-9-december-dispensary-vote",
+  "edition": "2026-12-01-am",
+  "rank": 5,
+  "published": "2026-12-01T11:01:00+02:00",
+  "cat": "States",
+  "headline": "State desk: Iowa opens to non-residents; Georgia votes on 9 December",
+  "dek": "Iowa's final rules open its medical cannabis program to non-residents and cut veteran fees to $25 from 1 January 2027; Georgia votes on more stores on 9 December.",
+  "key_points": [
+    "Iowa's health department adopted final rules that drop the residency requirement from its medical cannabis program and restore a $25 registration fee for military veterans, effective 1 January 2027.",
+    "Iowa officials expect most new out-of-state patients to come from Nebraska, which has no operating medical or adult-use market.",
+    "Georgia's Access to Medical Cannabis Commission meets on 9 December at 4 p.m. Eastern to consider more dispensary licences, after reaching 28 stores on 4 November.",
+    "Both states are growing their medical markets slowly, through rules and licence counts rather than new legalisation."
+  ],
+  "body": [
+    "Two southern and midwestern medical cannabis markets are widening their doors this month. Iowa has finalised rules that let people from other states join its medical program and that restore a discount for military veterans. Georgia's regulator has set a 9 December vote on licensing more dispensaries for a patient registry approaching 65,000.",
+    "Neither move legalises anything new. Both show how restrictive medical states expand: by adjusting who may enrol and how many stores may serve them.",
+    "## Iowa: non-residents in, veterans' fee back",
+    "Iowa's Department of Health and Human Services adopted final rules on 4 November, and they were published in the Iowa Administrative Bulletin on 25 November, according to The Marijuana Herald. They take effect on 1 January 2027. The rules carry out parts of House File 990, which Gov. Kim Reynolds signed in June 2026.",
+    "The biggest change removes the residency requirement. A person with a qualifying condition can enrol regardless of where they live and no longer has to show an Iowa-issued ID. Out-of-state patients still need a certification from an Iowa-licensed practitioner and an Iowa registration card. The state has been accepting applications from non-residents since 1 July, when HF 990 took effect; the final rules make that permanent.",
+    "The rules also restore a $25 registration fee for military veterans, against a standard fee of $100, a 75% discount that the Herald said was dropped by mistake during a 2023 review. Reduced fees are extended to people enrolled in Medicaid programs in other states. The department held a public hearing on 20 October; no one attended and no comments were submitted, so the rules were adopted unchanged.",
+    "## Why Nebraska matters to Iowa",
+    "State officials expect the change to benefit mainly Nebraska residents, according to the Herald. Nebraska is the only state bordering Iowa without an operating medical or adult-use market. The State of Nebraska is also one of the parties challenging federal rescheduling in the DC Circuit, as we reported on 30 November. A Nebraska patient who drives to an Iowa dispensary will now find a legal route, though carrying products back across the state line remains a separate legal question.",
+    "The fee changes reach across the border too. Because reduced fees now extend to people enrolled in another state's Medicaid program, a low-income patient from a neighbouring state could pay a reduced fee rather than the full $100. For a program trying to draw in Nebraskans, that lowers the cost of signing up as well as removing the residency barrier.",
+    "Iowa's own numbers are small but growing. The state had 17,698 active patient cardholders as of September, and monthly dispensary sales have consistently topped $1 million this year, the Herald reported. HF 990 also allows Iowa to double its licensed dispensaries from five to ten.",
+    "> Medical states rarely legalise their way to growth. They widen the door one rule at a time, and Iowa just opened it to its neighbours.",
+    "## Georgia: more stores for a larger registry",
+    "Georgia's Access to Medical Cannabis Commission has scheduled a virtual meeting for 9 December at 4 p.m. Eastern to vote on issuing more dispensary licences to licensed producers, according to the Herald. The number of new licences has not been confirmed. The vote follows a five-day application window from 16 to 20 November, opened as the state's patient registry approaches 65,000.",
+    "The commission last issued licences on 4 November, approving six new locations and bringing the statewide total to 28. Two went to Trulieve and four to businesses operating as True Bliss Dispensary. Georgia's market also changed on 1 July, when the Putting Patients First Act, SB 220, took effect, raising the allowed THC concentration in medical products and expanding the product types patients can buy. The meeting can be followed by livestream or phone through the commission's website.",
+    "## What it means",
+    "For operators, both states are tightly licensed medical markets. Iowa's change adds potential demand from across a border without adding stores beyond the planned ten. Georgia's licence round adds stores for a registry that has grown since SB 220 widened access. Trulieve, which won two Georgia locations in November, holds a producer licence there and could be in line for more.",
+    "## What to watch",
+    "Watch the 9 December Georgia vote for how many licences are issued and to whom. Watch Iowa's patient count after 1 January for a jump in out-of-state cardholders. And watch Nebraska, where any start to in-state medical sales would reduce the pull of Iowa's program."
+  ],
+  "sources": [
+    {"name": "Iowa Administrative Bulletin: medical cannabidiol rules, ARC 0786D", "url": "https://www.legis.iowa.gov/docs/aco/arc/0786D.pdf"},
+    {"name": "Georgia Access to Medical Cannabis Commission: meetings", "url": "https://www.gmcc.ga.gov/commission/meetings"},
+    {"name": "The Marijuana Herald: Iowa finalizes medical marijuana rules allowing out-of-state patients (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/iowa-finalizes-medical-marijuana-rules-allowing-out-of-state-patients-and-restoring-reduced-fees-for-veterans/"},
+    {"name": "The Marijuana Herald: Georgia schedules 9 December vote on more dispensary licences (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/georgia-regulators-schedule-december-9-vote-on-additional-medical-marijuana-dispensary-licenses/"},
+    {"name": "MetaFlora News: Rescheduling lawsuit: SAM, Nebraska and Indiana file opening brief (30 November 2026)", "url": "https://news.metaflora.xyz/2026/11/30/rescheduling-lawsuit-opening-brief-sam-nebraska-indiana-dc-circuit-13-january/"}
+  ],
+  "visual": {"motif": "pins", "big": "$25", "label": "Iowa veteran registration fee from 1 January"},
+  "banner": {
+    "title": "Iowa Opens to Non-Residents",
+    "highlight": ["NON-RESIDENTS"],
+    "sub": "Georgia votes on more dispensaries on 9 December",
+    "divider": "State desk",
+    "points": [
+      {"icon": "pin", "text": "Iowa rules from 1 Jan 2027"},
+      {"icon": "shield", "text": "Veteran fee back to $25"},
+      {"icon": "ballot", "text": "Georgia vote on 9 Dec"}
+    ],
+    "corner": ["IOWA", "GEORGIA", "MEDICAL", "LICENSING"]
+  },
+  "watch": [
+    {"date": "2026-12-09", "text": "Georgia commission votes on more medical cannabis dispensary licences"},
+    {"date": "2027-01-01", "text": "Iowa rules opening the medical program to non-residents take effect"}
+  ],
+  "tags": ["Iowa", "Georgia", "Nebraska", "Medical cannabis", "Veterans cannabis", "Trulieve", "Licensing"],
+  "image_prompt": "Premium product still life: a small amber glass medicine bottle standing on a polished dark surface beside a folded paper road map and a brass car key, soft studio lighting with faint violet edge light, subject in the right half, darker empty space on the left, no text, no logos, no people",
+  "image_alt": "A medicine bottle beside a folded road map and a car key on a dark surface",
+  "breaking": false
+}

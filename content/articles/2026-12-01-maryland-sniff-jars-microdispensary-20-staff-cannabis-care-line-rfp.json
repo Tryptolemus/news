@@ -1,0 +1,63 @@
+{
+  "id": "maryland-sniff-jars-microdispensary-20-staff-cannabis-care-line-rfp",
+  "edition": "2026-12-01-am",
+  "rank": 4,
+  "published": "2026-12-01T11:01:00+02:00",
+  "cat": "States",
+  "headline": "Maryland proposes sniff jars and 20-staff microdispensaries",
+  "dek": "Maryland opened comment until 30 December 2026 on rules for sniff jars and bigger microdispensaries, and seeks a $200,000 medical cannabis helpline.",
+  "key_points": [
+    "Maryland published proposed cannabis rules on 30 November 2026 that would let dispensaries show flower in locked jars customers can see and smell; comments close on 30 December.",
+    "The same package doubles the staff cap at microdispensaries from 10 to 20, putting House Bill 622 into effect.",
+    "Separately, the Maryland Cannabis Administration wants a contractor to run a free medical cannabis helpline staffed by licensed clinicians, with up to $200,000 and bids due on 4 December.",
+    "The regulator expects the new rules to take effect in early 2027."
+  ],
+  "body": [
+    "Maryland's cannabis regulator has opened public comment on a package of rule changes that would bring sniff jars into dispensaries and let microdispensaries double their staff. The proposals appeared in the 30 November 2026 edition of the Maryland Register, and the Maryland Cannabis Administration (MCA) will take written comments until 30 December, according to The Marijuana Herald.",
+    "In a separate move, the MCA is seeking a contractor to run a free telephone helpline where licensed health professionals answer patients' questions about medical cannabis. Proposals are due on 4 December. Together, the two steps show a regulator in a mature market adjusting how cannabis is sold and how buyers get advice.",
+    "## Sniff jars, with strict conditions",
+    "Under the proposal, dispensaries could display flower in clear, tamper-evident, locking containers so customers can see and smell it before buying. The conditions are tight. Jars would have to stay behind a service counter, be fixed in place or be tethered by a cord of no more than 36 inches. They would have to be sanitised at least daily, watched by cameras and moved to a secure room after hours. Display cannabis would be tracked in the state's inventory system and thrown away once it is no longer used for display.",
+    "For retailers, sniff jars answer a common complaint about sealed-package retail: shoppers cannot judge aroma, which many treat as a guide to quality. The rules aim to allow that without letting customers handle product directly.",
+    "## Microdispensaries get more room to grow",
+    "The package raises the number of employees a microdispensary may have from 10 to 20. That change puts into effect House Bill 622 from the 2026 legislative session. For a small store, a 10-person cap leaves little room to cover long opening hours, several shifts and staff absences at once, so the higher cap gives owners more flexibility in how they staff.",
+    "## Other changes in the package",
+    "The proposal also replaces the state's Responsible Vendor Training with a new Cannabis Agent Training programme. It requires allergen information on outer packaging. It limits the disclosure of certain information for immigration enforcement unless there is a valid warrant. And it lets the regulator rescind a conditional licence if the holder fails to respond to official communications within 30 days. The MCA sent the rules for legislative review on 24 October after an informal feedback round, and no public hearing is scheduled.",
+    "> Letting shoppers smell the product is a retail change. Putting licensed clinicians on a phone line is a public-health one. Maryland is doing both.",
+    "## A helpline staffed by clinicians",
+    "The helpline, called the Cannabis Care Line, is a pilot. The MCA's request for proposals, number MCA270003, allows up to $200,000, with a contract that could run through June 2028, according to the Herald. The winning bidder would need to launch within four to six weeks of the award. Physicians, physician assistants, pharmacists, registered nurses, nurse practitioners and other licensed professionals would answer questions on use, side effects and drug interactions.",
+    "The service would offer at least 12 hours of live phone coverage a week. The proposed hours are 3 p.m. to 6 p.m. Wednesday to Friday and 11 a.m. to 2 p.m. on Saturday, with callbacks within 15 minutes. The initial nine-month contract is expected to start around 1 January 2027, with an option to extend for nine more months. The Herald said the helpline could serve customers of more than 70 conditionally licensed social equity dispensaries, and that the idea grew partly out of the MCA's 2025 medical patient survey, discussed in its September newsletter.",
+    "## Why it matters",
+    "Dispensary staff are not clinicians, and questions about drug interactions or side effects need someone who is. A state-funded line staffed by licensed professionals gives patients that option for free, including those buying at new social equity stores. For operators, sniff jars could help sales but add daily handling, sanitising and record-keeping duties.",
+    "## What to watch",
+    "Watch the 4 December deadline for helpline bids and the contract award before the January start. Watch the 30 December close of comments on the retail rules, and whether the MCA changes the jar conditions after hearing from retailers. And watch for the final rules, which the MCA expects to take effect in early 2027."
+  ],
+  "sources": [
+    {"name": "Maryland Register: 30 November 2026 issue", "url": "https://dsd.maryland.gov/MDRIssues/5324/Assembled.aspx"},
+    {"name": "Maryland General Assembly: House Bill 622 (2026 session)", "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0622?ys=2026RS"},
+    {"name": "Maryland Cannabis Administration: Cannabis Care Line pilot RFP MCA270003", "url": "https://govtribe.com/file/government-file/rfp-mca-cannabis-care-line-pilot-mca270003-dot-docx"},
+    {"name": "Maryland Cannabis Administration: September 2026 newsletter", "url": "https://content.govdelivery.com/accounts/MDMMCC/bulletins/4294188"},
+    {"name": "The Marijuana Herald: Maryland opens comment on sniff jar rules (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/maryland-opens-public-comment-on-rules-allowing-marijuana-sniff-jars-expanding-microdispensary-operations/"},
+    {"name": "The Marijuana Herald: Maryland plans medical marijuana helpline (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/maryland-plans-medical-marijuana-helpline-staffed-by-licensed-health-care-professionals/"}
+  ],
+  "visual": {"motif": "leaf", "big": "20", "label": "microdispensary staff cap, up from 10"},
+  "banner": {
+    "title": "Maryland Proposes Sniff Jars",
+    "highlight": ["SNIFF JARS"],
+    "sub": "Comments open to 30 December; clinician helpline planned",
+    "divider": "State desk",
+    "points": [
+      {"icon": "cube", "text": "Locked display jars"},
+      {"icon": "pin", "text": "Microdispensary cap to 20"},
+      {"icon": "megaphone", "text": "$200,000 helpline pilot"}
+    ],
+    "corner": ["MARYLAND", "RETAIL", "RULES", "PATIENTS"]
+  },
+  "watch": [
+    {"date": "2026-12-04", "text": "Bids due for Maryland's Cannabis Care Line helpline pilot"},
+    {"date": "2026-12-30", "text": "Comment period closes on Maryland sniff jar and microdispensary rules"}
+  ],
+  "tags": ["Maryland", "Medical cannabis", "Licensing"],
+  "image_prompt": "Premium product still life: a clear glass jar with a hinged locking lid holding a single cannabis flower, tethered by a short steel cable to a polished dark counter, soft studio lighting with faint violet edge light, subject in the right half, darker empty space on the left, no text, no logos, no people",
+  "image_alt": "A locked glass display jar with a cannabis flower tethered to a dark counter",
+  "breaking": false
+}

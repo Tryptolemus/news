@@ -1,0 +1,65 @@
+{
+  "id": "dea-telemedicine-final-rule-schedule-iii-special-registration-1-january-2027",
+  "edition": "2026-12-01-am",
+  "rank": 2,
+  "published": "2026-12-01T11:01:00+02:00",
+  "cat": "Federal",
+  "headline": "DEA finalises telemedicine rule for Schedule III drugs from 1 January",
+  "dek": "DEA's final telemedicine rule, due in the Federal Register on 2 December, lets registered prescribers treat remotely from 1 January 2027; medical cannabis is not named.",
+  "key_points": [
+    "The DEA released a 201-page final rule on 30 November 2026 setting a permanent framework for prescribing controlled drugs by telemedicine, effective 1 January 2027.",
+    "Practitioners with a new special registration could prescribe Schedule III to V drugs remotely without a first in-person visit; an advanced tier covers Schedule II for some specialists.",
+    "The rule does not specifically mention marijuana, according to The Marijuana Herald, even though state-licensed medical marijuana moved to Schedule III in April.",
+    "Temporary pandemic-era telemedicine allowances stay in place until 15 August 2027."
+  ],
+  "body": [
+    "The Drug Enforcement Administration has finalised its long-delayed rule for prescribing controlled substances over telemedicine. The 201-page rule was released on 30 November 2026 and is scheduled to appear in the Federal Register on 2 December, according to The Marijuana Herald, which linked the public-inspection copy. It takes effect on 1 January 2027.",
+    "The rule matters to cannabis for one reason: since April, marijuana produced under state medical licences has been a Schedule III substance. That puts medical cannabis in the same federal class as the drugs this rule governs, and raises an obvious question for the thousands of doctors who certify patients over video. The rule itself does not answer it.",
+    "## What the rule does",
+    "The final rule creates a permanent system for remote prescribing without a first in-person medical evaluation, according to The Marijuana Herald's reading of the document. It sets up two special registration categories. The first lets qualified practitioners prescribe Schedule III, IV and V drugs remotely. An advanced registration lets certain specialists, including psychiatrists and oncologists, prescribe Schedule II to V drugs.",
+    "Registered prescribers take on extra prescribing, recordkeeping and reporting duties, including checking state prescription drug monitoring databases before prescribing. The DEA received 6,475 public comments on the proposal, which it first published in January 2025. The temporary telemedicine flexibilities that have run since the pandemic will stay in force until 15 August 2027, giving practitioners and platforms more than seven months after the effective date to register.",
+    "## Where medical cannabis fits",
+    "The rule does not specifically mention marijuana, The Marijuana Herald reported. The April 2026 order that moved state-licensed medical marijuana and FDA-approved marijuana products into Schedule III already treats state medical marijuana certifications, including electronic ones, as enough for dispensing when certain conditions are met. On that reading, the Herald said, state medical programs may be largely unaffected.",
+    "The distinction is between a prescription and a certification. Most state programs never asked doctors to prescribe cannabis; they ask them to certify that a patient has a qualifying condition, and the patient then buys from a licensed dispensary. If federal law keeps treating that certification as a separate path, telehealth certification businesses carry on as before. If the DEA decides a remote certification is functionally a remote prescription, those practitioners would need the new special registration and its monitoring duties. The Herald said it had asked the DEA which applies and would update its report if the agency answered.",
+    "> The rule settles telemedicine for pills. It leaves open whether a video visit for a medical card is a prescription.",
+    "## Why it matters now",
+    "Telehealth certification is the front door of many medical markets, especially in large states where patients renew yearly. A federal registration requirement would add cost, paperwork and monitoring checks to every certifying practitioner. The timing also lines up with other federal pressure on medical operators: the DEA's 29 November supply-chain deadline for registration applicants, parts of which a federal appeals court paused for qualifying applicants on 25 November while it considers emergency motions, as we reported on 26 November. The same rescheduling order is being challenged by opponents in the DC Circuit, with an opening brief filed last week.",
+    "The scale of the federal paperwork is already large. The DEA received about 7,100 registration applications from state medical marijuana businesses in the 60-day window that closed on 26 June, roughly 4,300 of them from dispensaries, according to The Marijuana Herald's reporting on the supply-chain case. If certifying practitioners were also pulled into the telemedicine registration system, the number of cannabis-linked federal registrations would grow again, this time among doctors and nurse practitioners rather than businesses.",
+    "For clinics prescribing other Schedule III to V medicines remotely, the rule ends years of uncertainty about what happens after the temporary flexibilities lapse. For cannabis, it creates a new question rather than closing one.",
+    "## What we checked",
+    "The Federal Register public-inspection document is number 2026-24421. We could not extract the rule's text directly, so the specifics above come from The Marijuana Herald's report of the rule; the April scheduling order is linked below for readers who want the certification language at source.",
+    "## What to watch",
+    "Watch the Federal Register on 2 December for the official publication and the regulatory text. Watch for any DEA statement or FAQ on whether remote medical marijuana certifications need a telemedicine registration. Watch state medical regulators, who may issue guidance to certifying practitioners before 1 January. And watch the 15 August 2027 date, when the temporary flexibilities end and remote prescribers without the new registration lose cover."
+  ],
+  "sources": [
+    {"name": "Federal Register public inspection: DEA telemedicine final rule, document 2026-24421", "url": "https://public-inspection.federalregister.gov/2026-24421.pdf"},
+    {"name": "Federal Register: April 2026 order placing state-licensed medical marijuana in Schedule III (2026-08176)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08176.htm"},
+    {"name": "The Marijuana Herald: DEA finalizes telemedicine rule for Schedule III drugs (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/dea-finalizes-telemedicine-rule-for-schedule-iii-drugs-following-medical-marijuana-rescheduling/"},
+    {"name": "The Marijuana Herald: Federal appeals court temporarily blocks DEA's 29 November restrictions (25 November 2026)", "url": "https://themarijuanaherald.com/2026/11/court-dea-marijuana/"},
+    {"name": "MetaFlora News: DC Circuit pauses DEA's 29 November medical supply-chain limits (26 November 2026)", "url": "https://news.metaflora.xyz/2026/11/26/dc-circuit-administrative-stay-dea-29-november-medical-marijuana-supply-chain/"},
+    {"name": "MetaFlora News: Rescheduling lawsuit: SAM, Nebraska and Indiana file opening brief (30 November 2026)", "url": "https://news.metaflora.xyz/2026/11/30/rescheduling-lawsuit-opening-brief-sam-nebraska-indiana-dc-circuit-13-january/"}
+  ],
+  "visual": {"motif": "seal", "word": "DEA", "sub": "TELEHEALTH", "big": "6,475", "label": "public comments DEA received on the rule"},
+  "banner": {
+    "title": "DEA Sets Telehealth Rules",
+    "highlight": ["TELEHEALTH"],
+    "sub": "Schedule III remote prescribing from 1 January 2027",
+    "divider": "Federal desk",
+    "points": [
+      {"icon": "doc", "text": "201-page final rule"},
+      {"icon": "shield", "text": "New special registration"},
+      {"icon": "gavel", "text": "Cannabis not named"}
+    ],
+    "corner": ["DEA", "TELEHEALTH", "SCHEDULE", "MEDICAL"]
+  },
+  "watch": [
+    {"date": "2026-12-02", "text": "DEA telemedicine final rule published in the Federal Register"},
+    {"date": "2027-01-01", "text": "DEA telemedicine special registration rule takes effect"},
+    {"date": "2027-08-15", "text": "Temporary telemedicine prescribing flexibilities end"}
+  ],
+  "tags": ["DEA", "Telemedicine", "Rescheduling", "Medical cannabis"],
+  "image_prompt": "Premium product still life: a sleek tablet lying flat on a polished dark desk with a softly glowing blank screen, an amber prescription pill bottle with a white cap standing beside it, cool clinical lighting with faint violet edge light, subject in the right half, darker empty space on the left, no text, no logos, no people",
+  "image_alt": "A glowing tablet beside an amber prescription bottle on a dark desk",
+  "x_post": "DEA has finalised its telemedicine rule: from 1 January 2027, registered prescribers can prescribe Schedule III to V drugs remotely. Medical cannabis is now Schedule III, but the rule does not name it.",
+  "breaking": false
+}

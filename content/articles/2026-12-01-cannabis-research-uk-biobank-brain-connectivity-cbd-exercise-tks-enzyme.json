@@ -1,0 +1,59 @@
+{
+  "id": "cannabis-research-uk-biobank-brain-connectivity-cbd-exercise-tks-enzyme",
+  "edition": "2026-12-01-am",
+  "rank": 6,
+  "published": "2026-12-01T11:01:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: brain study of 23,970 adults, CBD and exercise",
+  "dek": "A UK Biobank study tied cannabis use to younger-looking brain connectivity, a CBD meta-analysis found small heart-rate effects and UCLA tuned a cannabinoid enzyme.",
+  "key_points": [
+    "A Communications Biology study of 23,970 UK Biobank adults aged 44 to 81 linked past cannabis use to brain connectivity patterns that usually fade with age, and to modestly better test scores.",
+    "The authors said the study is observational and cannot show that cannabis slows brain ageing; dose, potency and heavy use could not be assessed.",
+    "A meta-analysis of 11 randomised trials found CBD lowered heart rate by about 2 beats per minute and a muscle-damage marker during or after exercise, but did not improve performance.",
+    "UCLA researchers found that changing one amino acid in a key enzyme raised output of a THC and CBD precursor by 76%, a lead for lab-made cannabinoids."
+  ],
+  "body": [
+    "Three new studies published in the last week of November look at cannabis from very different angles: the ageing brain, the exercising body and the enzyme that starts cannabinoid production. None of them is a treatment trial, and each comes with limits that matter as much as the headline result.",
+    "We summarise each below, with what it found, what it cannot show and why operators or researchers might care.",
+    "## The brain study: 23,970 adults",
+    "Researchers from Georgia State University, Georgia Institute of Technology, Emory University and the University of Colorado Anschutz Medical Campus analysed brain scans of 23,970 UK Biobank participants aged 44 to 81, according to The Marijuana Herald's report of the paper in Communications Biology, published on 26 November. Of these, 5,488 reported having used cannabis and 18,482 said they never had. The team measured connectivity across 53 brain networks using functional MRI.",
+    "People who had used cannabis showed stronger connections between deep subcortical regions and the cerebellum, a pattern that usually weakens with age. They also scored better on tests of numerical memory, fluid intelligence, vocabulary, associative learning, spatial reasoning and planning, including those aged 66 and over, the Herald reported.",
+    "The caveats are large. The differences were generally modest. The design is observational, so it cannot show whether cannabis slows cognitive ageing or whether people with these brain patterns were simply more likely to have tried cannabis. The data did not let researchers assess dose, potency or heavy use, so the results say nothing about how much cannabis, or what kind, goes with these patterns.",
+    "> A brain scan that looks younger is not a brain that works better. This study raises a question; it does not answer it.",
+    "## CBD and exercise: 11 trials",
+    "A systematic review and meta-analysis in Sport Sciences for Health pooled 11 randomised controlled trials of isolated CBD given to healthy adults who exercised, according to the Herald. Doses ranged from single servings to repeated use for up to 21 days. The authors, from São Paulo State University, the University of Marília, Andrés Bello University and other Brazilian and Chilean institutions, searched seven databases.",
+    "CBD lowered heart rate during or after exercise by an average of 1.92 beats per minute, based on three studies, and lowered creatine kinase, a blood marker of muscle damage, by an average of 178.19 units per litre, based on two studies. The certainty of evidence for both was rated moderate. CBD did not significantly reduce interleukin-6, an inflammation marker, and showed no consistent effect on exercise performance or most other cardiovascular, metabolic and inflammatory measures.",
+    "For sports-nutrition brands, the honest reading is narrow: small measurable changes in a few markers, from a handful of trials, with no performance benefit. That is a long way from recovery claims made on many CBD labels.",
+    "## The enzyme: one amino acid, 76% more",
+    "A federally funded team at UCLA's David Geffen School of Medicine and Department of Chemistry and Biochemistry studied tetraketide synthase (TKS), the enzyme that makes olivetolic acid, a building block of THC and CBD, the Herald reported from a paper in Nature Communications. Using X-ray crystallography, the researchers identified one position in the enzyme, Met187, that acts as a molecular gate. Their most effective change at that position raised yields by 76% compared with the natural enzyme. A second site, Ser332, was linked to the formation of lactone by-products.",
+    "The authors suggest the work could improve biotechnological production of THC, CBD and other cannabinoids, the Herald reported. That points to firms that try to make cannabinoids in microbes or cell cultures instead of fields and greenhouses. A more productive enzyme at the first step does not make a commercial product on its own, but every gain in yield early in the pathway carries through to everything made from it.",
+    "## What we could and could not check",
+    "We linked the journal records for the two Nature papers below. Their full texts sat behind a sign-in when we checked, so the figures above come from The Marijuana Herald's reports of the papers; we did not find a direct link to the Sport Sciences for Health paper.",
+    "## What to watch",
+    "Watch for replication of the brain findings in groups with known dose and frequency of use. Watch whether CBD makers cite the exercise review, and how regulators treat recovery claims. And watch biomanufacturing firms for any licence or follow-up work on the modified TKS enzyme."
+  ],
+  "sources": [
+    {"name": "Communications Biology: cannabis use and brain connectivity in UK Biobank (DOI 10.1038/s42003-026-11191-y)", "url": "https://doi.org/10.1038/s42003-026-11191-y"},
+    {"name": "Nature Communications: tetraketide synthase mechanism (DOI 10.1038/s41467-026-79495-5)", "url": "https://doi.org/10.1038/s41467-026-79495-5"},
+    {"name": "The Marijuana Herald: study of 24,000 adults links cannabis use to younger brain connectivity (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/study-of-24000-adults-links-marijuana-use-to-younger-brain-connectivity-patterns-and-better-cognitive-performance/"},
+    {"name": "The Marijuana Herald: meta-analysis of 11 trials on CBD and exercise (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/meta-analysis-of-11-randomized-trials-finds-cbd-reduces-heart-rate-and-marker-of-muscle-damage-during-or-after-exercise/"},
+    {"name": "The Marijuana Herald: UCLA researchers uncover mechanism for cannabinoid production (30 November 2026)", "url": "https://themarijuanaherald.com/2026/11/ucla-cannabinoid-production/"}
+  ],
+  "visual": {"motif": "molecule", "big": "23,970", "label": "UK Biobank adults in the brain study"},
+  "banner": {
+    "title": "Brains, CBD and Enzymes",
+    "highlight": ["CBD"],
+    "sub": "Three studies, each with limits that matter",
+    "divider": "Science desk",
+    "points": [
+      {"icon": "flask", "text": "23,970-adult brain study"},
+      {"icon": "chart", "text": "CBD: -1.92 bpm heart rate"},
+      {"icon": "chip", "text": "Enzyme yield up 76%"}
+    ],
+    "corner": ["RESEARCH", "BRAIN", "CBD", "BIOTECH"]
+  },
+  "tags": ["Research", "CBD", "United Kingdom"],
+  "image_prompt": "Premium product still life: a clear glass laboratory flask holding pale golden liquid on a polished dark surface beside a small stopwatch lying on its side, soft clinical lighting with faint violet edge light, subject in the right half, darker empty space on the left, no text, no logos, no people",
+  "image_alt": "A laboratory flask of golden liquid beside a stopwatch on a dark surface",
+  "breaking": false
+}
