@@ -1,0 +1,101 @@
+{
+  "id": "holistic-health-group-cms-petition-hospice-nursing-home-medical-cannabis-safe-harbor",
+  "edition": "2026-12-02-am",
+  "rank": 3,
+  "published": "2026-12-02T06:11:00+02:00",
+  "cat": "Federal",
+  "headline": "Massachusetts firm asks CMS for hospice medical cannabis safe harbor",
+  "dek": "Holistic Health Group petitioned Medicare's regulator to shield hospitals, hospices and nursing homes that manage Schedule III medical cannabis for patients.",
+  "key_points": [
+    "Holistic Health Group, a Massachusetts medical cannabis treatment center, filed a rulemaking petition asking CMS for a federal safe harbor for care facilities that manage medical cannabis.",
+    "It wants guidance that protects hospitals', hospices' and nursing homes' Medicare conditions of participation, modelled on Massachusetts rules for caregiving institutions.",
+    "It also asks CMS to confirm that Medicare Advantage plans may offer medical cannabis care coordination as a supplemental benefit for the chronically ill.",
+    "The petition rests on April 2026's move of state-licensed medical marijuana into Schedule III; CMS has not responded publicly."
+  ],
+  "body": [
+    "A Massachusetts medical cannabis company is asking the federal agency that runs Medicare to settle a question that rescheduling left open: what happens to a hospice or nursing home that lets a dying patient use state-legal medical cannabis. Holistic Health Group, a licensed Medical Marijuana Treatment Center based in Middleborough, announced on 30 November 2026 that it has petitioned the Centers for Medicare & Medicaid Services (CMS) for a regulatory safe harbor.",
+    "The petition, filed under the Administrative Procedure Act's right to petition for a rule, asks CMS to protect hospitals, hospices and skilled nursing facilities that manage Schedule III medical cannabis for registered patients, and to clarify what Medicare Advantage plans may cover. The company said the request follows the April 2026 federal rule that moved state-licensed medical marijuana into Schedule III.",
+    "## The problem the petition describes",
+    "Facilities that take Medicare money must meet federal Conditions of Participation and pass inspections by state surveyors working for CMS. According to the company, many hospitals, hospices and nursing homes still refuse to include medical cannabis in palliative or long-term care plans because they fear survey deficiencies or penalties under their Medicare provider agreements. For a patient who used medical cannabis at home, moving into such a facility can mean losing staff support for a treatment that is legal under state law.",
+    "Rescheduling changed the drug's federal status for state-licensed medical programs but did not change Medicare's rules for institutions. That is the gap the petition targets.",
+    "## What Holistic Health Group is asking for",
+    "The company wants CMS to issue Quality, Safety and Oversight guidance, the interpretive memos the agency sends to state survey agencies, that would protect a facility's Conditions of Participation when it follows a defined set of safeguards. It proposes Massachusetts' existing rules for caregiving institutions as the model.",
+    "Under that model, as the company describes it, a facility registers with the state Cannabis Control Commission, institutional caregivers pass background checks and sign non-diversion attestations, and all products come only from licensed treatment centers tracked from seed to sale. The company also stresses that Massachusetts keeps medical-use cannabis, regulated under chapter 94I of state law, separate from adult-use cannabis under chapter 94G.",
+    "The second request concerns Medicare Advantage, the privately run Medicare plans. The petition asks CMS to clarify that these plans may offer medical cannabis care coordination and supportive access as Special Supplemental Benefits for the Chronically Ill, a category of extra benefits plans can offer chronically ill members.",
+    "> Rescheduling moved cannabis on paper. Whether it reaches a hospice bedside depends on a surveyor's checklist, and that checklist belongs to CMS.",
+    "## How this fits with federal moves on cannabis care",
+    "The petition lands as the federal health system is being pulled into cannabis questions from several directions. As we reported on 1 December, the Department of Health and Human Services is defending a Medicare program that lets providers furnish certain hemp-derived products, asking the D.C. Circuit to keep a lawsuit by Smart Approaches to Marijuana dismissed. The same day we reported that the DEA had finalised telemedicine rules for Schedule III drugs taking effect on 1 January 2027.",
+    "Holistic Health Group says it operates under pending DEA registration applications, which places it among the state medical operators seeking federal registration after rescheduling. The company did not publish the petition itself, and its release, issued by its President and General Counsel Timothy J. McNamara, is the only public account of the request so far.",
+    "## What a CMS answer could do",
+    "A rulemaking petition obliges an agency to consider a request, not to grant it. CMS could act through guidance, as asked, open a formal rulemaking, or decline. Interpretive guidance would be the fastest route, because it needs no notice-and-comment process, but it would also be the easiest to reverse.",
+    "If CMS did adopt a safe harbor, the commercial effect would reach beyond one company. Hospice and long-term care are a natural setting for medical cannabis for pain, appetite and sleep, and facilities that can participate without risking their Medicare status would open a new institutional channel for licensed medical operators in every state with a program.",
+    "## What to watch",
+    "Watch for any CMS acknowledgement or docket for the petition. Watch for publication of the petition text. Watch whether other state operators or patient groups file supporting comments or similar petitions. And watch the outcome of the D.C. Circuit case over Medicare's hemp program, which will signal how courts treat cannabinoid coverage under Medicare."
+  ],
+  "sources": [
+    {
+      "name": "Holistic Health Group: petition to HHS and Medicare on Schedule III medical cannabis in hospice and skilled nursing (PR Newswire, 30 November 2026)",
+      "url": "https://www.prnewswire.com/news-releases/holistic-health-group-petitions-hhs--medicare-to-clear-federal-roadblocks-for-hospice-and-skilled-nursing-patients-utilizing-schedule-iii-medical-cannabis-302953190.html"
+    },
+    {
+      "name": "MetaFlora News: HHS asks D.C. Circuit to keep Medicare hemp program lawsuit dismissed (1 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/01/medicare-hemp-coverage-hhs-dc-circuit-brief-sam-standing-26-5205/"
+    },
+    {
+      "name": "MetaFlora News: DEA finalises telemedicine rule for Schedule III drugs from 1 January (1 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/01/dea-telemedicine-final-rule-schedule-iii-special-registration-1-january-2027/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "CMS",
+    "sub": "PETITION",
+    "big": "Sch. III",
+    "label": "status the petition says care homes must address"
+  },
+  "banner": {
+    "title": "Hospice Cannabis Safe Harbor",
+    "highlight": [
+      "Safe Harbor"
+    ],
+    "sub": "Holistic Health Group petitions Medicare's regulator",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "shield",
+        "text": "Protect Medicare status"
+      },
+      {
+        "icon": "doc",
+        "text": "Massachusetts model"
+      },
+      {
+        "icon": "flask",
+        "text": "Medicare Advantage ask"
+      }
+    ],
+    "corner": [
+      "MEDICARE",
+      "HOSPICE",
+      "MEDICAL",
+      "FEDERAL"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-01",
+      "text": "DEA telemedicine rules for Schedule III drugs take effect"
+    }
+  ],
+  "tags": [
+    "Medical cannabis",
+    "Medicare",
+    "Massachusetts",
+    "Rescheduling",
+    "DEA"
+  ],
+  "image_prompt": "Premium product still life: a white folded hospital blanket on a bedside table with a small amber pharmacy bottle of cannabis tincture and a glass of water, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "An amber tincture bottle and a glass of water on a bedside table beside a folded blanket",
+  "x_post": "A Massachusetts medical cannabis company has petitioned CMS for a safe harbor so hospitals, hospices and nursing homes can manage Schedule III medical cannabis without risking Medicare penalties.",
+  "breaking": false
+}

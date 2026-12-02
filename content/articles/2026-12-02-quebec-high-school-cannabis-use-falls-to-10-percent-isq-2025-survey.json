@@ -1,0 +1,92 @@
+{
+  "id": "quebec-high-school-cannabis-use-falls-to-10-percent-isq-2025-survey",
+  "edition": "2026-12-02-am",
+  "rank": 5,
+  "published": "2026-12-02T06:11:00+02:00",
+  "cat": "Science",
+  "headline": "Quebec: teen cannabis use fell from 23% to 10% since 2013, survey finds",
+  "dek": "Quebec's statistics institute says past-year cannabis use among high school students fell to 10% in 2025 from 23% in 2013, across legalization.",
+  "key_points": [
+    "The Institut de la statistique du Québec found 10% of high school students used cannabis in the past year in 2025, down from 23% in 2013.",
+    "The 2025 survey covered 5,481 students in Secondary 1 to 5; the Herald reports use was 16.8% in 2019, after Canada legalized in October 2018.",
+    "Drinking and smoking also fell, but among students who vape, daily vaping doubled to 32% from 16% in 2019.",
+    "The survey describes trends and does not show what caused the decline."
+  ],
+  "body": [
+    "Fewer Quebec teenagers are using cannabis than at any point in the past decade, according to the province's statistics agency. The Institut de la statistique du Québec (ISQ) reported on 24 November 2026 that 10% of high school students used cannabis in the past 12 months in 2025, down from 23% in 2013.",
+    "The figures come from the 2025 Québec Survey on Smoking, Alcohol, Drugs and Gambling in High School Students, which questioned 5,481 students from Secondary 1 to Secondary 5, roughly ages 12 to 17. The Marijuana Herald, which reported the findings on 1 December, gave the more precise figures as 22.9% in 2013, 16.8% in 2019 and 10.3% in 2025, a relative fall of about 55%.",
+    "## The trend across legalization",
+    "The years matter because Canada legalized adult-use cannabis nationally on 17 October 2018. The 2013 and 2019 survey waves bracket that date, and the 2025 wave shows the decline continued afterwards. Quebec also chose one of the strictest regimes in the country: it raised the minimum age to buy and possess cannabis from 18 to 21, and sells legal cannabis only through the government-owned SQDC.",
+    "By sex, the Herald reports, past-year use among boys fell from 24.5% to 10%, and among girls from 21.3% to 10.7%, so girls now report slightly higher use than boys after starting lower.",
+    "> The fear was that legal stores would put cannabis in teenagers' hands. In Quebec, a decade of data points the other way, though it cannot say why.",
+    "## Not only cannabis",
+    "The decline is part of a broader retreat from substances among Quebec teenagers. The share who drank alcohol in the past year fell from 57% in 2013 to 41% in 2025. Cigarette smoking fell from 6% to 2%. Vaping of products other than cannabis in the past 30 days fell from 21% in 2019 to 12% in 2025.",
+    "The one figure moving the wrong way is intensity of vaping. Among students who vaped, the share who did so every day doubled, from 16% in 2019 to 32% in 2025. Most used flavoured liquids: 93% used fruit flavours and 28% candy flavours, the ISQ said. Girls were more likely than boys to have vaped in the past 30 days and to have drunk heavily in the past year.",
+    "## What the survey cannot tell us",
+    "The ISQ release reports trends, not causes. A steady decline that began before legalization and continued after it is consistent with several explanations: the higher legal age in Quebec, the state retail monopoly, prevention campaigns, the broader generational drop in drinking and smoking, or changes in how teenagers spend their time. The same survey found about a quarter of students spend four or more hours a day on leisure screens during school weeks.",
+    "What the data does rule out, for Quebec at least, is the prediction that legalization would drive a surge in teenage use. That is a point regulators elsewhere are likely to cite. As we reported on 28 November, a two-year study of Germany's Cannabis Act also found no link between legalization and higher use.",
+    "## Why it matters for policy and markets",
+    "Youth use is the number every legalization debate turns on, from North Carolina's state-store discussion to Germany's review of its law. Quebec's model, with a high age limit, a public retailer and tight marketing rules, is the most restrictive in Canada, and its results will be read as evidence that a cautious design can coexist with falling teen use. For the industry, it is a data point against the argument that legal stores are a gateway for minors.",
+    "## What to watch",
+    "Watch for the full ISQ report, published in French, for breakdowns by age, region and frequency of use. Watch whether Health Canada's national youth surveys show the same pattern outside Quebec. And watch the debate on vaping flavours, where the daily-use figures give regulators a new reason to act."
+  ],
+  "sources": [
+    {
+      "name": "Institut de la statistique du Québec: Alcohol, cannabis use, smoking continue to decline among high school students (24 November 2026)",
+      "url": "https://statistique.quebec.ca/en/communique/alcohol-cannabis-use-smoking-continue-decline-high-school-students"
+    },
+    {
+      "name": "Institut de la statistique du Québec: 2025 survey highlights (French)",
+      "url": "https://statistique.quebec.ca/en/document/tabac-alcool-drogue-jeu-eleves-secondaire-2025/publication/consommation-substances-jeux-hasard-argent-ecrans-jeunes-secondaire-2025"
+    },
+    {
+      "name": "The Marijuana Herald: marijuana use among Quebec high school students has fallen by more than half since 2013 (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/government-survey-marijuana-use-among-quebec-high-school-students-has-fallen-by-more-than-half-since-2013/"
+    },
+    {
+      "name": "MetaFlora News: Germany: Cannabis Act not tied to more use after two years, study says (28 November 2026)",
+      "url": "https://news.metaflora.xyz/2026/11/28/germany-cannabis-act-no-rise-in-use-ijdp-debra-35957/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "10%",
+    "label": "Quebec students who used cannabis in 2025"
+  },
+  "banner": {
+    "title": "Quebec Teen Use Halves",
+    "highlight": [
+      "Halves"
+    ],
+    "sub": "Past-year use 23% in 2013, 10% in 2025",
+    "divider": "Research desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "5,481 students surveyed"
+      },
+      {
+        "icon": "shield",
+        "text": "Legal age 21"
+      },
+      {
+        "icon": "drop",
+        "text": "Daily vaping doubled"
+      }
+    ],
+    "corner": [
+      "QUEBEC",
+      "YOUTH",
+      "SURVEY",
+      "CANADA"
+    ]
+  },
+  "tags": [
+    "Canada",
+    "Research",
+    "Legalization"
+  ],
+  "image_prompt": "Premium product still life: a closed school notebook and a red maple leaf resting beside a small empty glass jar with its lid off, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A closed notebook, a red maple leaf and an empty glass jar",
+  "breaking": false
+}

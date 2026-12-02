@@ -1,0 +1,95 @@
+{
+  "id": "state-desk-illinois-arrests-fall-89-percent-arkansas-drops-ingredient-label-rule",
+  "edition": "2026-12-02-am",
+  "rank": 7,
+  "published": "2026-12-02T06:11:00+02:00",
+  "cat": "States",
+  "headline": "State desk: Illinois cannabis arrests fall 89%; Arkansas drops label rule",
+  "dek": "An Illinois advisory report finds cannabis arrests fell 89% since 2016 with racial gaps intact, and Arkansas withdraws a medical cannabis ingredient label rule.",
+  "key_points": [
+    "Illinois cannabis arrests fell from 33,016 in 2016 to about 3,700 in 2025, according to the state's 2026 Adult Use Cannabis Health Advisory Committee report, as reported by The Marijuana Herald.",
+    "Black Illinoisans faced a possession arrest rate of 150 per 100,000, about 5.4 times the white rate, in 2023 and 2024 federal crime data cited by the Herald.",
+    "More than 832,000 marijuana records had been expunged in Illinois as of July 2026.",
+    "Arkansas's health department withdrew a proposed ingredient disclosure rule for processed medical cannabis after industry objections but kept allergen labels and a warning symbol."
+  ],
+  "body": [
+    "Two state stories from 1 December show the long tail of legalization: Illinois counting what it has done to arrests, and Arkansas retreating on a labelling rule after its industry pushed back.",
+    "## Illinois: arrests down 89%, disparity remains",
+    "Illinois has cut cannabis arrests by close to nine tenths in a decade, but the racial gap in who still gets arrested has not closed. The 2026 annual report of the state's Adult Use Cannabis Health Advisory Committee, filed with the General Assembly, found arrests under the Cannabis Control Act fell from 33,016 in 2016 to about 3,700 in 2025, a reduction of 88.7%, according to The Marijuana Herald's account of the report.",
+    "Most of that drop happened early. Illinois decriminalized possession of small amounts in 2016, legalized adult use in 2019 and opened licensed stores on 1 January 2020. Annual arrests have held between about 3,500 and 4,100 since 2022, which suggests the remaining arrests are a stable floor rather than a falling line.",
+    "The Herald reports that researchers using federal crime data for 2023 and 2024 found an age-adjusted possession arrest rate of 150 per 100,000 for non-Hispanic Black residents, against 27.9 for non-Hispanic white residents, 43.4 for Hispanic residents and 8.8 for other groups. That is the source of the 5.4-times figure (150 divided by 27.9). Among men aged 25 to 44, Black men faced rates about nine to ten times those of white men. Adjusting for age narrowed the gap but did not remove it.",
+    "Prison admissions tell the same story of decline. Illinois Department of Corrections admissions where a Cannabis Control Act charge was the holding offence fell from 296 in 2018 to 92 in 2025. More than 832,000 marijuana-related records had been expunged statewide as of July 2026.",
+    "> Legalization can shrink the number of arrests quickly. Who is still arrested is a policing question, and the Illinois numbers show it has not been answered.",
+    "## What the Illinois numbers mean",
+    "For Illinois's social equity program, which was designed to direct licences to people and communities harmed by past enforcement, the report is a reminder that the harm it addresses has not ended. The arrests that remain, about 3,700 a year, still fall heavily on Black residents. Expect the figures to be cited in debates over the next round of equity licences and over how the state spends its cannabis tax revenue on community reinvestment.",
+    "## Arkansas: ingredient label rule withdrawn",
+    "In Arkansas, the Department of Health has withdrawn a proposed requirement that labels on processed medical cannabis products disclose added substances, along with the definition that went with it, the Herald reports. Good Day Farm, Natural State Medicinals and the Arkansas Cannabis Industry Association objected, mainly that it was unclear which ingredients would have to be listed. The department said it will work with the industry on clearer ingredient disclosure standards later.",
+    "The department kept the rest of its labelling package. Products will have to disclose major food allergens, carry a universal marijuana warning symbol and print the poison control phone number. The package also updates definitions and testing standards for processors. The department recommends 180 days to comply, and products made and labelled before the deadline could be sold or relabelled within a year of production. It acknowledged the rules add costs but gave no estimate.",
+    "The materials were prepared for a 30 November joint meeting of the Arkansas House and Senate Public Health, Welfare and Labor committees, which review agency rules before they take effect.",
+    "## Why the Arkansas change matters",
+    "Ingredient disclosure is one of the quieter fronts in cannabis regulation. Patients with allergies or sensitivities want to know what carriers, flavours and additives are in edibles and vapes; manufacturers want a defined list rather than an open-ended duty that could expose them to enforcement over trace components. Arkansas's retreat keeps the allergen rule, which covers the highest-risk cases, while the broader disclosure standard is negotiated.",
+    "## What to watch",
+    "Watch how Illinois lawmakers use the advisory committee's findings in the 2027 session, especially on equity licensing and reinvestment funds. Watch for the final Arkansas rule and the start of its 180-day compliance window. And watch whether Arkansas returns with a narrower ingredient disclosure list once it has worked through the industry's concerns."
+  ],
+  "sources": [
+    {
+      "name": "The Marijuana Herald: Illinois marijuana arrests have fallen nearly 90% since 2016 (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/illinois-marijuana-arrests"
+    },
+    {
+      "name": "Illinois General Assembly: 2026 Adult Use Cannabis Health Advisory Committee Annual Report",
+      "url": "https://www.ilga.gov/Documents/Reports/ReportsSubmitted/7217RSGAEmail16213RSGAAttach2026%20Adult%20Use%20Health%20Advisory%20Committee%20Annual%20Report-FINAL.pdf"
+    },
+    {
+      "name": "The Marijuana Herald: Arkansas withdraws proposed medical marijuana labeling requirement following industry opposition (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/arkansas-withdraws-proposed-medical-marijuana-labeling-requirement-following-industry-opposition/"
+    },
+    {
+      "name": "Arkansas Legislature: Department of Health exhibit for the 30 November joint Public Health committee meeting",
+      "url": "https://arkleg.state.ar.us/Calendars/Attachments?id=56879430"
+    }
+  ],
+  "visual": {
+    "motif": "pins",
+    "big": "-89%",
+    "label": "Illinois cannabis arrests, 2016 to 2025"
+  },
+  "banner": {
+    "title": "Illinois Arrests Fall 89%",
+    "highlight": [
+      "89%"
+    ],
+    "sub": "Racial gap persists; Arkansas drops a label rule",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "33,016 to about 3,700"
+      },
+      {
+        "icon": "doc",
+        "text": "832,000+ records expunged"
+      },
+      {
+        "icon": "pin",
+        "text": "Arkansas keeps allergens"
+      }
+    ],
+    "corner": [
+      "ILLINOIS",
+      "ARKANSAS",
+      "ARRESTS",
+      "LABELS"
+    ]
+  },
+  "tags": [
+    "Illinois",
+    "Arkansas",
+    "Medical cannabis",
+    "Product safety",
+    "Legalization"
+  ],
+  "image_prompt": "Premium product still life: an open steel handcuff lying loose beside a neatly labelled amber medicine bottle of cannabis gummies with a blank label, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "An open handcuff next to an amber bottle of cannabis gummies with a blank label",
+  "breaking": false
+}

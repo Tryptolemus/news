@@ -1,0 +1,110 @@
+{
+  "id": "north-carolina-stein-abc-model-cannabis-council-vote-15-december",
+  "edition": "2026-12-02-am",
+  "rank": 4,
+  "published": "2026-12-02T06:11:00+02:00",
+  "cat": "States",
+  "headline": "North Carolina: Gov. Stein backs state-run cannabis stores",
+  "dek": "North Carolina Gov. Josh Stein says he favours selling cannabis through a system like the state's ABC liquor stores, as his council votes on 15 December.",
+  "key_points": [
+    "Gov. Josh Stein told NC Newsline he supports regulating cannabis sales through a model based on North Carolina's Alcoholic Beverage Control system, The Marijuana Herald reports.",
+    "His Advisory Council on Cannabis votes on its recommendations on 15 December 2026 and must deliver its final report by 31 December, under Executive Order 16.",
+    "Draft recommendations pair government-run stores with private cultivation and manufacturing, plus limits on store numbers, advertising and locations near schools.",
+    "Lawmakers would decide in the 2027 session, with Democrats now holding the state House."
+  ],
+  "body": [
+    "North Carolina's governor has picked a side on how a legal cannabis market should be run. Gov. Josh Stein said he supports regulating cannabis sales through a system modelled on the state's Alcoholic Beverage Control (ABC) network, under which liquor is sold in government-run stores, according to remarks he gave to NC Newsline and reported by The Marijuana Herald on 1 December 2026.",
+    "The timing matters. Stein's Advisory Council on Cannabis is due to vote on its final recommendations on 15 December, and its report must reach the governor by 31 December. The governor's endorsement makes a state-store model the most likely centrepiece of what the council sends to lawmakers in 2027.",
+    "## What Stein said",
+    "Stein described the state's current intoxicating cannabis market, much of it sold as hemp-derived THC in convenience and smoke shops, as the Wild West. He argued that a regulated market could cut illicit sales and raise tax revenue, while putting the focus on protecting young people and giving police clearer rules to enforce, according to the Herald's account of the interview.",
+    "The council has studied a hybrid: government-run retail outlets alongside privately run cultivation and manufacturing. Its draft recommendations call for limits on the number and concentration of stores, on advertising and product displays, and a ban on outlets near schools and places frequented by minors.",
+    "> A state-run counter is the compromise that lets a cautious legislature say yes: the state controls the sale, private growers carry the risk.",
+    "## How the council got here",
+    "Stein created the council by Executive Order 16, signed on 3 June 2025. The order allows up to 30 members appointed by the governor and lists the interests to be represented, from the state ABC Commission, the Highway Patrol and district attorneys to farmers, the Eastern Band of Cherokee Indians, sheriffs, public defenders and the medical community. It charged the council with recommending a statewide approach to cannabis built on public health and safety, with a focus on youth: age limits, packaging, potency and flavour limits, impaired driving, treatment, taxes, and expunging past convictions.",
+    "The order set three deadlines: meetings at least every other month through December 2026, preliminary recommendations by 15 March 2026, and final recommendations by 31 December 2026. The council released an interim report in April recommending a legal, regulated market, the Herald reports. The order itself expires on 31 May 2027 unless rescinded.",
+    "In its preamble, the order cited figures that explain the urgency: emergency room visits for cannabis ingestion by children aged 17 and under had risen more than 600%, and more than 325,000 North Carolinians carry a misdemeanor marijuana conviction, which for 80% was the most serious charge.",
+    "## The lessons the council heard",
+    "As we reported on 15 November, the council's subcommittee heard from an Oklahoma narcotics officer who warned that Oklahoma's open-ended medical licensing led to overproduction, straw ownership and illegal grows. A state-store model is the opposite design: the state sets the number of outlets and controls the counter. North Carolina already runs liquor that way, so the administrative template exists.",
+    "## The politics in 2027",
+    "The council can recommend; only the General Assembly can legislate. As we reported on 10 November, Democrats won control of the state House in the 2026 elections, ending the chamber's blockade of Senate-passed medical cannabis bills. Incoming Speaker Robert Reives has said decriminalization is a major topic for his caucus and has backed medical cannabis. An October SurveyUSA poll cited by the Herald found 74% of North Carolina adults support medical legalization and 63% support adult-use legalization.",
+    "North Carolina remains one of the few states without a comprehensive medical cannabis law.",
+    "## Why it matters beyond the state",
+    "A state-store model would make North Carolina an outlier among US markets, most of which license private retailers. For multi-state operators, the difference is fundamental: in a state-run system, the money is in cultivation and manufacturing contracts, not storefronts. With the federal hemp THC cap due to take effect on 11 December, the products Stein called the Wild West may largely leave shelves before lawmakers act, changing the starting point for any legal market.",
+    "## What to watch",
+    "Watch the council's 15 December vote and whether it formally endorses state-run retail. Watch for the final report by 31 December. Watch for bills when the General Assembly convenes in 2027, and whether the Senate, which passed medical cannabis bills in earlier sessions, will take up adult use. And watch the 11 December federal hemp deadline, which will reshape what North Carolinians can buy in the meantime."
+  ],
+  "sources": [
+    {
+      "name": "The Marijuana Herald: North Carolina governor backs alcohol-style model ahead of 15 December council vote (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/north-carolina-governor-backs-alcohol-style-model-for-marijuana-legalization-ahead-of-december-15-advisory-council-vote/"
+    },
+    {
+      "name": "North Carolina Governor: Executive Order No. 16, establishing the North Carolina Advisory Council on Cannabis (3 June 2025)",
+      "url": "https://governor.nc.gov/executive-order-no-16-establishing-north-carolina-advisory-council-cannabis"
+    },
+    {
+      "name": "MetaFlora News: North Carolina cannabis council told by Oklahoma: keep licences tight (15 November 2026)",
+      "url": "https://news.metaflora.xyz/2026/11/15/north-carolina-cannabis-council-oklahoma-warning/"
+    },
+    {
+      "name": "MetaFlora News: North Carolina speaker-elect Reives eyes marijuana decriminalization (10 November 2026)",
+      "url": "https://news.metaflora.xyz/2026/11/10/north-carolina-reives-decriminalization/"
+    }
+  ],
+  "visual": {
+    "motif": "ballot",
+    "big": "15 Dec",
+    "label": "North Carolina cannabis council vote"
+  },
+  "banner": {
+    "title": "Stein Backs State-Run Stores",
+    "highlight": [
+      "State-Run"
+    ],
+    "sub": "North Carolina council votes 15 December",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "shield",
+        "text": "ABC-style retail"
+      },
+      {
+        "icon": "leaf",
+        "text": "Private growers"
+      },
+      {
+        "icon": "doc",
+        "text": "Final report by 31 Dec"
+      }
+    ],
+    "corner": [
+      "NORTH",
+      "CAROLINA",
+      "RETAIL",
+      "POLICY"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-11",
+      "text": "Federal hemp THC cap takes effect"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "North Carolina Advisory Council on Cannabis votes on final recommendations"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Council's final report due to Gov. Josh Stein"
+    }
+  ],
+  "tags": [
+    "North Carolina",
+    "Legalization",
+    "Medical cannabis",
+    "Hemp-derived THC"
+  ],
+  "image_prompt": "Premium product still life: a classic wooden liquor store shelf section holding one sealed glass jar of cannabis flower beside a sprig of dogwood blossom, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A sealed jar of cannabis on a wooden store shelf beside a dogwood blossom",
+  "breaking": false
+}

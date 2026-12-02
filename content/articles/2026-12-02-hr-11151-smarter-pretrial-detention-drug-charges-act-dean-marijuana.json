@@ -1,0 +1,87 @@
+{
+  "id": "hr-11151-smarter-pretrial-detention-drug-charges-act-dean-marijuana",
+  "edition": "2026-12-02-am",
+  "rank": 6,
+  "published": "2026-12-02T06:11:00+02:00",
+  "cat": "Federal",
+  "headline": "House bill H.R. 11151 targets pretrial detention in drug cases",
+  "dek": "Rep. Madeleine Dean's bill would drop the federal presumption that people charged with serious drug offences, including some marijuana cases, stay jailed before trial.",
+  "key_points": [
+    "Rep. Madeleine Dean introduced the Smarter Pretrial Detention for Drug Charges Act, H.R. 11151, on 24 November 2026, The Marijuana Herald reports.",
+    "It would remove the rebuttable presumption in 18 U.S.C. 3142 that favours detention for federal drug charges carrying 10 years or more, which can include marijuana cultivation and distribution.",
+    "Judges would keep the power to detain anyone who poses a danger or flight risk; the bill does not change drug penalties or legalize marijuana.",
+    "The Senate version, S. 3960, has bipartisan sponsors: Dick Durbin, Mike Lee, Chris Coons and Roger Wicker."
+  ],
+  "body": [
+    "A bill in the US House would change one of the least visible ways federal marijuana law still bites: who waits for trial in jail. Rep. Madeleine Dean, a Pennsylvania Democrat, introduced the Smarter Pretrial Detention for Drug Charges Act, H.R. 11151, on 24 November 2026, according to The Marijuana Herald. Reps. Kweisi Mfume of Maryland, Eleanor Holmes Norton of the District of Columbia and Mary Gay Scanlon of Pennsylvania are original cosponsors, and the bill was sent to the House Judiciary Committee.",
+    "The bill targets a rebuttable presumption in the federal bail law, 18 U.S.C. 3142. When a judge finds probable cause that a defendant committed certain federal drug offences carrying a maximum sentence of 10 years or more, the law presumes that no conditions of release can ensure public safety and the defendant's appearance. The defendant must then argue their way out of detention.",
+    "## Why marijuana cases are caught",
+    "Federal marijuana penalties scale with quantity. Cultivation or distribution charges above certain plant counts or weights carry maximum sentences of 10 years or more, so they trigger the presumption even when no violence is alleged. The Herald reports that the bill would cover qualifying federal marijuana offences, including some cultivation and distribution charges.",
+    "That puts state-licensed growers and sellers in an odd position. Rescheduling in April 2026 moved state-licensed medical marijuana into Schedule III, but adult-use and unlicensed activity remain Schedule I offences under the Controlled Substances Act. Federal prosecutions of state-compliant businesses are rare, but the presumption applies to whatever marijuana cases federal prosecutors do bring.",
+    "> Removing a presumption is not a release order. It moves the burden back to where most federal charges already put it: on the government.",
+    "## What the bill would and would not do",
+    "According to the Herald, H.R. 11151 would remove the drug-specific presumption only. Judges would keep full authority to detain a defendant who poses a danger to the community or is likely to flee, after a hearing on the facts. The bill does not legalize marijuana, change any federal drug penalty or require anyone's release.",
+    "The Senate companion, S. 3960, was introduced on 2 March 2026 by Sen. Dick Durbin of Illinois with Sens. Mike Lee of Utah, Chris Coons of Delaware and Roger Wicker of Mississippi, and referred to the Senate Judiciary Committee, according to the bill record on GovInfo. Its long title describes the goal as giving federal courts more discretion over pretrial detention for defendants charged with nonviolent drug offences. The Herald reports that the ACLU, the Drug Policy Alliance, the National Association of Criminal Defense Lawyers and FAMM back the Senate version.",
+    "## The politics of a narrow reform",
+    "The bill's prospects rest on its narrowness. It does not touch scheduling, sentencing or the legality of any drug, which is why it can draw Republican sponsors such as Lee and Wicker in the Senate. Criminal-justice bills of this shape have historically moved more easily than marijuana bills, because they are framed around court discretion and the cost of pretrial detention rather than drug policy.",
+    "The 119th Congress has only weeks left. A bill introduced in late November in the House is unlikely to move before the session ends in January 2027, and it would need to be reintroduced in the new Congress. The Senate companion has had no action since its introduction in March.",
+    "## Why operators and investors should note it",
+    "For the regulated industry, the practical exposure is small but real. Federal raids on state-licensed operators are uncommon, yet employees and owners of businesses that stray outside state licences, or operate in states without legal programs, can face federal charges that trigger the presumption. A change would also be one more sign of Congress treating marijuana offences as lower risk than the 1980s drug laws assumed.",
+    "## What to watch",
+    "Watch for a House Judiciary Committee hearing or markup, which would be the first sign of movement. Watch whether the bill is reintroduced when the 120th Congress convenes in January 2027. And watch whether the Senate sponsors try to attach the language to a broader criminal-justice package."
+  ],
+  "sources": [
+    {
+      "name": "The Marijuana Herald: new House bill would end presumption of pretrial detention for certain federal drug offences (1 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/house-bill-pretrial-detention/"
+    },
+    {
+      "name": "Congress.gov: H.R. 11151, Smarter Pretrial Detention for Drug Charges Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11151"
+    },
+    {
+      "name": "GovInfo: S. 3960, Smarter Pretrial Detention for Drug Charges Act of 2026 (introduced 2 March 2026)",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s3960is"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "10 yrs",
+    "label": "maximum sentence that triggers the presumption"
+  },
+  "banner": {
+    "title": "Ending Automatic Drug Detention",
+    "highlight": [
+      "Detention"
+    ],
+    "sub": "Rep. Madeleine Dean files H.R. 11151",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "gavel",
+        "text": "Judges keep discretion"
+      },
+      {
+        "icon": "doc",
+        "text": "Senate twin S. 3960"
+      },
+      {
+        "icon": "handshake",
+        "text": "Lee and Wicker on board"
+      }
+    ],
+    "corner": [
+      "CONGRESS",
+      "COURTS",
+      "JUSTICE",
+      "FEDERAL"
+    ]
+  },
+  "tags": [
+    "Congress",
+    "Courts"
+  ],
+  "image_prompt": "Premium product still life: a dark wooden judge's gavel resting on its block beside an old brass padlock that is unlocked and open, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A wooden gavel beside an open brass padlock",
+  "breaking": false
+}

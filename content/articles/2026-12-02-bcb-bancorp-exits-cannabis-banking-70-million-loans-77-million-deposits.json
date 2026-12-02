@@ -1,0 +1,99 @@
+{
+  "id": "bcb-bancorp-exits-cannabis-banking-70-million-loans-77-million-deposits",
+  "edition": "2026-12-02-am",
+  "rank": 2,
+  "published": "2026-12-02T06:11:00+02:00",
+  "cat": "Markets",
+  "headline": "BCB Bancorp to exit cannabis banking, selling $70M of loans",
+  "dek": "New Jersey's BCB Bancorp agreed on 1 December 2026 to sell about $70 million of cannabis loans and move $77 million of deposits to a federally chartered bank.",
+  "key_points": [
+    "BCB Community Bank signed a purchase and assumption agreement on 1 December 2026 to sell cannabis business loans with about $70 million of unpaid principal.",
+    "About $77 million of cannabis business deposits will move to the same buyer, an unnamed federally chartered financial institution.",
+    "The deal is expected to close in the first half of 2027 and completes BCB's exit from cannabis banking; no price was disclosed.",
+    "BCB's CEO said the bank never reached the scale it needed for cannabis to be a core business."
+  ],
+  "body": [
+    "BCB Bancorp, the parent of a New Jersey community bank, is leaving cannabis banking. The Bayonne-based lender said on 1 December 2026 that its bank subsidiary had signed a definitive purchase and assumption agreement to sell its cannabis-related commercial loans and transfer the matching deposit accounts to another lender.",
+    "The loans had an unpaid principal balance of about $70 million at 30 September 2026, and the deposits about $77 million, according to the company's release, filed with the SEC. The buyer is described only as a federally chartered financial institution. No price, gain or loss was disclosed. The deal needs regulatory approval and is expected to close in the first half of 2027.",
+    "## Why the bank is leaving",
+    "Chief executive Thomas M. O'Brien framed the sale as part of a wider narrowing of the bank's focus onto businesses where it can compete. His explanation for cannabis was blunt: the bank never reached the size it needed for the business line to be a core part of its operation. Once the deal closes, he said, the bank's exit from cannabis banking is complete.",
+    "The move had been signalled. BCB said it moved about $70 million of cannabis business loans into the held-for-sale category in the third quarter of 2026, an accounting step banks take when they no longer intend to keep loans to maturity.",
+    "> A community bank selling its cannabis book is not a retreat from the sector. A federally chartered buyer taking it on is the more telling half of the deal.",
+    "## Who is buying matters",
+    "The more significant detail may be the buyer. Banks with a federal charter answer to federal regulators, and for most of the industry's history those institutions kept away from state-legal marijuana companies because the plant was a Schedule I drug. The release does not name the buyer, but a federally chartered institution agreeing to take on a $70 million cannabis loan book and $77 million of operator deposits is a sign of how far the risk calculation has moved since medical marijuana was moved to Schedule III in April 2026.",
+    "On BCB's figures, the deposits exceed the loans by about $7 million, roughly 1.1 dollars of deposits for each dollar of credit. Cannabis customers bring deposits that banks value as a funding source, which helps explain why a larger lender would take on the accounts together with the credit.",
+    "## What it means for borrowers",
+    "For the cannabis companies whose loans and accounts are moving, a purchase and assumption deal is designed to be continuous: the new bank steps into the existing loans and accounts rather than calling them in. O'Brien said the buyer has the scale and customer service to serve those clients. Borrowers will still face a change of lender, and terms on renewal will be set by the new bank's appetite.",
+    "BCB itself is a mid-sized community bank. It was founded in 2000 and runs 22 branches in New Jersey and four in Hicksville and Staten Island, New York. Arnold & Porter Kaye Scholer advised the bank on the transaction.",
+    "## The wider picture for cannabis credit",
+    "Cannabis banking is splitting into two groups: specialist lenders that have built compliance systems at scale and are adding clients, and smaller banks that tested the market and found the monitoring costs too high for the volume. As we reported on 1 December, a study of 47,032 corporate loans found medical cannabis legalization was associated with slightly lower borrowing costs for businesses in legalizing states, a sign lenders price the sector as a normalising one rather than a fringe risk.",
+    "Federal law still has not settled the question. The SAFER Banking Act, which would give banks an explicit safe harbor to serve state-legal cannabis businesses, has not become law, and adult-use marijuana remains in Schedule I. Each bank still decides for itself whether the compliance cost is worth the deposits.",
+    "## What to watch",
+    "Watch for the buyer to be named, either at closing or in regulatory filings, and for any approval needed from federal regulators. Watch the closing, expected in the first half of 2027. Watch BCB's fourth-quarter results for any update on the held-for-sale loans. And watch whether other community banks with small cannabis books follow BCB out, or sell to the same kind of larger, federally chartered buyer."
+  ],
+  "sources": [
+    {
+      "name": "BCB Bancorp: definitive agreement to sell cannabis business-related loans and transfer deposits (SEC exhibit 99.1, 1 December 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585dex991.htm"
+    },
+    {
+      "name": "BCB Bancorp: Form 8-K (1 December 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001228454/000119312526483009/d79585d8k.htm"
+    },
+    {
+      "name": "MetaFlora News: Study of 47,032 loans ties medical cannabis laws to cheaper credit (1 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/01/cannabis-research-medical-legalization-bank-loan-spreads-47032-loans/"
+    }
+  ],
+  "visual": {
+    "motif": "merge",
+    "a": "BCB",
+    "b": "BANK",
+    "big": "$77M",
+    "label": "cannabis deposits moving to a federal bank"
+  },
+  "banner": {
+    "title": "BCB Bancorp Exits Cannabis",
+    "highlight": [
+      "Exits"
+    ],
+    "sub": "$70M of loans and $77M of deposits to a federal bank",
+    "divider": "Markets desk",
+    "points": [
+      {
+        "icon": "coin",
+        "text": "$70M loan book"
+      },
+      {
+        "icon": "shield",
+        "text": "Federally chartered buyer"
+      },
+      {
+        "icon": "doc",
+        "text": "Closing in H1 2027"
+      }
+    ],
+    "corner": [
+      "BANKING",
+      "LOANS",
+      "NEW JERSEY",
+      "CREDIT"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-06-30",
+      "text": "BCB's cannabis loan and deposit sale is expected to close by the end of the first half of 2027"
+    }
+  ],
+  "tags": [
+    "Cannabis banking",
+    "New Jersey",
+    "M&A",
+    "SAFER Banking"
+  ],
+  "image_prompt": "Premium product still life: a heavy brushed-steel bank vault door slightly open with a small glass jar of cannabis flower resting inside on a velvet tray, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A glass jar of cannabis inside a partly open steel bank vault",
+  "x_post": "BCB Bancorp is selling about $70M of cannabis loans and moving $77M of cannabis deposits to an unnamed federally chartered bank. Its CEO says the bank never reached the scale it needed in cannabis.",
+  "breaking": false
+}
