@@ -1,0 +1,60 @@
+{
+  "id": "im-cannabis-51-percent-space-defense-innovations-drone-reseller",
+  "edition": "2026-12-02-pm",
+  "rank": 6,
+  "published": "2026-12-02T18:45:00+02:00",
+  "cat": "Markets",
+  "headline": "IM Cannabis agrees to buy 51% of Polish drone reseller for $3.27M",
+  "dek": "Israel-focused IM Cannabis signed a deal on 2 December 2026 for control of Space Defense Innovations, a Polish military drone reseller; its shares fell sharply.",
+  "key_points": [
+    "IM Cannabis will buy 51% of Space Defense Innovations for about US$3.27 million, based on a US$6.4 million independent valuation.",
+    "Payment is in shares and pre-funded warrants capped at 19.99% of its stock, with the rest as a 12% seller loan due within two years.",
+    "IM Cannabis will also offer SDI a credit line of up to EUR 2.3 million; closing is expected by 28 February 2027.",
+    "Its shares fell 51.6% to US$0.78 in pre-market trading, Mugglehead reported, below Nasdaq's US$1.00 minimum bid level."
+  ],
+  "body": [
+    "IM Cannabis, a Nasdaq-listed company that runs a medical cannabis business in Israel, is buying into the defence industry. The company said on 2 December that it had signed a definitive share purchase agreement to acquire 51 percent of Space Defense Innovations sp. z o.o., a Polish company that resells military drones, following a non-binding letter of intent announced on 23 September.",
+    "The price is 51 percent of SDI's valuation of about US$6.4 million, as set by an independent firm the company appointed, or about US$3.27 million. Closing depends on due diligence, regulatory and defence export approvals and the assignment of key commercial agreements, and is expected on or before 28 February 2027.",
+    "## What IM Cannabis is buying",
+    "Through its subsidiary Blue Aero Group, SDI holds the right to resell tactical and hybrid fixed-wing vertical takeoff and landing drones made by Israel's BlueBird Aero Systems across Europe, with exclusive rights in Poland. BlueBird's range, the release says, covers reconnaissance platforms, loitering munitions and 3D mapping.",
+    "The company presented the deal as part of a stated aim to build technology-driven businesses beyond its core medical cannabis operations in Israel. Mugglehead noted that NATO estimates Poland's core defence spending for 2026 at 4.68 percent of GDP, up from 3.75 percent in 2024, which is the market IM Cannabis is betting on.",
+    "> When a cannabis company's best growth idea is a drone reseller, the signal is about the cannabis business, not the drones.",
+    "## How it will pay",
+    "The structure says a lot about the buyer's balance sheet. At closing, IM Cannabis will issue common shares and pre-funded warrants worth up to 19.99 percent of its shares outstanding just before closing, valued at a closing price set under the agreement. Whatever that does not cover becomes an unsecured, non-convertible seller loan at 12 percent simple interest, due within two years. The September letter of intent had proposed a 9 percent loan with full warrant coverage; the final loan carries no warrants.",
+    "IM Cannabis must also make available to SDI a line of credit of up to EUR 2.3 million at 12 percent, secured on SDI's receivables. It is to be advanced in 36 monthly instalments of about EUR 63,889, which on our arithmetic is the full EUR 2.3 million spread over three years, with repayment due within 24 months after the last instalment. IM Cannabis gets the right to appoint a majority of SDI's board.",
+    "## The numbers against the market value",
+    "The deal is large relative to the company. Mugglehead reported that IM Cannabis shares closed at US$1.61 on 1 December, giving a market value of about US$990,000, less than a third of the US$3.27 million price. On its figures, 19.99 percent of the expected post-consolidation share count was worth about US$198,000 at that close, which would leave most of the price to be paid through the 12 percent seller loan.",
+    "The company held C$2.356 million of cash at 30 September against negative working capital of about C$5.5 million, and its third-quarter statements flag significant doubt about its ability to continue as a going concern, Mugglehead said. The release itself lists the risk that the company may be unable to fund the credit line or repay the seller loan.",
+    "## The market's verdict",
+    "Investors sold. Nasdaq quote data showed the shares down 51.6 percent at US$0.78 in pre-market trading at 9:06 a.m. Eastern on 2 December, according to Mugglehead, on volume about 200 times the daily average. That price is below the US$1.00 minimum bid level. In an 18 November release, as quoted by Mugglehead, the company warned that because of its earlier reverse splits it would not get a compliance period if the bid stayed under US$1.00 for 30 consecutive business days, and Nasdaq staff would instead issue a delisting determination.",
+    "We covered IM Cannabis's third-quarter results on 14 November. Whatever happens to the drone deal, it is a pivot away from cannabis rather than an expansion of it.",
+    "## What to watch",
+    "Watch the share price against the US$1.00 level over the coming 30 business days, and any Nasdaq notice. Watch for defence export approvals in Poland and Israel, which the deal requires. Watch how many shares are issued at closing and how large the seller loan turns out to be. And watch whether IM Cannabis keeps, sells or shrinks its Israeli medical cannabis business as the drone business takes shape."
+  ],
+  "sources": [
+    {"name": "IM Cannabis: signs definitive agreement to acquire 51% of Space Defense Innovations (2 December 2026)", "url": "https://investors.imcannabis.com/news-events/press-releases/detail/231/im-cannabis-signs-definitive-agreement-to-acquire-51-of"},
+    {"name": "IM Cannabis: enters non-binding agreement to acquire 51% of Space Defense Innovations (23 September 2026)", "url": "https://investors.imcannabis.com/news-events/press-releases/detail/222/im-cannabis-enters-non-binding-agreement-to-acquire-51-of"},
+    {"name": "Mugglehead: IM Cannabis agrees to buy 51% of Polish drone reseller for about US$3.27M (2 December 2026)", "url": "https://mugglehead.com/im-cannabis-space-defense-innovations-drone-reseller-acquisition/"},
+    {"name": "MetaFlora News: IM Cannabis third quarter 2026 (14 November 2026)", "url": "https://news.metaflora.xyz/2026/11/14/im-cannabis-q3-2026/"}
+  ],
+  "visual": {"motif": "merge", "a": "IMC", "b": "SDI", "big": "$3.27M", "label": "price for 51% of the Polish drone reseller"},
+  "banner": {
+    "title": "IM Cannabis Buys Into Drones",
+    "highlight": ["Drones"],
+    "sub": "51% of Space Defense Innovations for $3.27M",
+    "divider": "Markets desk",
+    "points": [
+      {"icon": "handshake", "text": "51% stake in Polish SDI"},
+      {"icon": "coin", "text": "12% seller loan"},
+      {"icon": "chart", "text": "Shares down 51.6% pre-market"}
+    ],
+    "corner": ["M&A", "NASDAQ", "ISRAEL", "POLAND"]
+  },
+  "watch": [
+    {"date": "2027-02-28", "text": "Expected latest closing date for IM Cannabis's purchase of 51% of Space Defense Innovations"}
+  ],
+  "tags": ["IM Cannabis", "M&A", "Israel", "Listings"],
+  "image_prompt": "Premium product still life: a small matte grey fixed-wing drone model on a black display stand beside a single glass jar of cannabis flower, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A model fixed-wing drone on a stand beside a jar of cannabis",
+  "breaking": false
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ncua-credit-unions-fincen-2014-cannabis-guidance-rescheduling",
+  "edition": "2026-12-02-pm",
+  "rank": 5,
+  "published": "2026-12-02T18:45:00+02:00",
+  "cat": "Federal",
+  "headline": "NCUA tells credit unions to keep following 2014 FinCEN cannabis guidance",
+  "dek": "The NCUA said on 2 December 2026 it is monitoring rescheduling with FinCEN, but credit unions must follow the 2014 marijuana guidance until it is revised.",
+  "key_points": [
+    "The National Credit Union Administration said it is closely monitoring federal marijuana law changes alongside FinCEN and other financial regulators.",
+    "Credit unions must keep following FinCEN's February 2014 guidance until changes are formalized or FinCEN revises it, the agency said.",
+    "FinCEN has issued no new cannabis banking guidance in the seven months since medical marijuana moved to Schedule III.",
+    "The NCUA gave no timeline and did not say whether new guidance is being drafted."
+  ],
+  "body": [
+    "The federal regulator for credit unions says nothing has changed yet for cannabis banking. The National Credit Union Administration told The Marijuana Herald on 2 December that it is closely monitoring the legal changes around marijuana together with the Financial Crimes Enforcement Network and other federal regulators, but that credit unions must keep following existing guidance in the meantime.",
+    "The agency said FinCEN's guidance and existing legal obligations still apply 'until changes have been formalized', or until FinCEN revises its guidance, and told credit unions to watch FinCEN and the NCUA for any updates. It did not say whether new guidance is being written, or when.",
+    "## The 2014 rulebook still in charge",
+    "The guidance in question is twelve years old. FinCEN issued 'BSA Expectations Regarding Marijuana-Related Businesses' on 14 February 2014, when 20 states and the District of Columbia had legalized some marijuana activity. It tells financial institutions how to serve cannabis businesses consistently with the Bank Secrecy Act.",
+    "Its core is customer due diligence: verifying with state authorities that a business is licensed and registered, reviewing its licence application, understanding its normal activity, and monitoring it on an ongoing basis. It also created marijuana-specific suspicious activity reports. It was issued alongside a Justice Department memo on marijuana enforcement priorities, and according to the Herald, FinCEN has not issued revised marijuana-specific guidance since medical marijuana's rescheduling.",
+    "## Why rescheduling has not settled it",
+    "The NCUA's answer comes more than seven months after the Justice Department moved state-licensed medical marijuana and federally approved marijuana medicines from Schedule I to Schedule III in April. A separate proceeding to move marijuana more broadly to Schedule III is still pending before a DEA administrative law judge, with no deadline for his recommendation.",
+    "That split leaves banks and credit unions with a hybrid customer base. A medical operator with a DEA registration is dealing in a Schedule III substance under federal law. An adult-use retailer in the same state still sells a Schedule I drug. The 2014 guidance was written for a world where all of it was Schedule I, and it does not tell examiners how to treat the difference.",
+    "> Rescheduling moved the drug. It has not yet moved the paperwork banks are examined against.",
+    "## The examiners' loop",
+    "A Government Accountability Office report released on 8 September described how that gap plays out, according to an October op-ed in the Herald by Stacy Litke of Green Check, a cannabis banking compliance firm. The four federal banking regulators told GAO they have issued no cannabis-specific guidance and defer to FinCEN; FinCEN told GAO it points institutions to the 2014 guidance and leaves interpretation to them. Examiners use their own judgment. Only the Office of the Comptroller of the Currency and the NCUA said they had trained examiners on cannabis.",
+    "The same op-ed said about 1,000 banks and credit unions filed cannabis-related suspicious activity reports in 2024, roughly 11 percent of federally insured institutions, and that 22 of 29 focus group participants already serving the industry said a safe harbor would likely not change the services they offer. What moves them, it said, is the cost of compliance.",
+    "## Why credit unions matter",
+    "Credit unions are a large part of the cannabis banking market. The NCUA charters and regulates federal credit unions and insures deposits at federally insured ones, which held $2.5 trillion in assets in the second quarter of 2026, according to the Herald. The GAO findings cited above put the NCUA among only two federal regulators that have trained examiners on cannabis, which makes its stance a reference point for the credit unions already serving the sector.",
+    "The cost of the status quo is visible this week. As we reported this morning, New Jersey's BCB Bancorp is selling about $70 million of cannabis loans and $77 million of deposits, with its chief executive saying the bank never reached the scale cannabis needed. The NCUA's statement offers no relief from that arithmetic: the monitoring and reporting load stays the same until FinCEN acts.",
+    "## What to watch",
+    "Watch FinCEN for any revised marijuana guidance, especially anything that treats DEA-registered medical businesses differently from adult-use operators. Watch the administrative law judge's recommendation in the broader rescheduling hearing and the DEA's final decision after it. Watch Congress for any movement on the SAFER Banking Act. And watch bank and credit union disclosures for more exits like BCB's, or for larger lenders buying cannabis books."
+  ],
+  "sources": [
+    {"name": "The Marijuana Herald: Federal credit union regulator says it's closely monitoring marijuana rescheduling (2 December 2026)", "url": "https://themarijuanaherald.com/2026/12/federal-credit-union-regulator-says-its-closely-monitoring-marijuana-rescheduling/"},
+    {"name": "FinCEN: BSA Expectations Regarding Marijuana-Related Businesses (FIN-2014-G001, 14 February 2014)", "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/bsa-expectations-regarding-marijuana-related-businesses"},
+    {"name": "The Marijuana Herald: Marijuana banking reform needs clear federal rules, op-ed by Stacy Litke (22 October 2026)", "url": "https://themarijuanaherald.com/2026/10/marijuana-banking/"},
+    {"name": "The Marijuana Herald: DEA and rescheduling opponents file final reply briefs (6 November 2026)", "url": "https://themarijuanaherald.com/2026/11/dea-and-rescheduling-opponents-file-final-reply-briefs-clearing-way-for-judges-recommendation/"},
+    {"name": "The Marijuana Herald: 15 important cannabis policy dates to watch before the end of 2026 (11 November 2026)", "url": "https://themarijuanaherald.com/2026/11/15-important-cannabis-policy-dates-to-watch-before-the-end-of-2026/"},
+    {"name": "MetaFlora News: BCB Bancorp to exit cannabis banking, selling $70M of loans (2 December 2026)", "url": "https://news.metaflora.xyz/2026/12/02/bcb-bancorp-exits-cannabis-banking-70-million-loans-77-million-deposits/"}
+  ],
+  "visual": {"motif": "seal", "word": "NCUA", "sub": "MONITORING", "big": "2014", "label": "year of the cannabis guidance still in force"},
+  "banner": {
+    "title": "Credit Unions Stay On 2014 Rules",
+    "highlight": ["2014", "Rules"],
+    "sub": "NCUA monitors rescheduling, waits on FinCEN",
+    "divider": "Banking desk",
+    "points": [
+      {"icon": "shield", "text": "FinCEN 2014 guidance applies"},
+      {"icon": "coin", "text": "$2.5T credit union assets"},
+      {"icon": "doc", "text": "No timeline for changes"}
+    ],
+    "corner": ["BANKING", "NCUA", "FINCEN", "COMPLIANCE"]
+  },
+  "watch": [],
+  "tags": ["Cannabis banking", "SAFER Banking", "Rescheduling", "DEA"],
+  "image_prompt": "Premium product still life: a heavy brass coin-counting scale with a neat stack of gold coins on one pan and a small glass vial of cannabis flower on the other, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A brass scale balancing a stack of coins against a small vial of cannabis",
+  "breaking": false
+}

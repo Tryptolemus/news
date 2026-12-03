@@ -1,0 +1,58 @@
+{
+  "id": "ontario-bill-143-agco-illegal-cannabis-powers-royal-assent",
+  "edition": "2026-12-02-pm",
+  "rank": 4,
+  "published": "2026-12-02T18:45:00+02:00",
+  "cat": "Policy",
+  "headline": "Ontario passes Bill 143, giving the AGCO powers against illegal cannabis",
+  "dek": "Ontario's Bill 143 got Royal Assent on 30 November 2026, letting the AGCO inspect, seize and fine illegal cannabis sellers once a start date is set by order.",
+  "key_points": [
+    "Bill 143 passed third reading by 75 votes to 43 on 30 November 2026 and received Royal Assent the same day.",
+    "Once in force, the AGCO can inspect, seize cannabis and equipment, seek warrants and impose monetary penalties by order on unlicensed sellers.",
+    "The cannabis schedules start only on a day named by order of the Lieutenant Governor in Council; no date has been set.",
+    "Ontario estimates illegal retailers take about 30 percent of provincial cannabis sales, against about 1,800 authorized stores."
+  ],
+  "body": [
+    "Ontario has given its alcohol and cannabis regulator the power to go after illegal cannabis sellers directly. Bill 143, the Plan to Protect Ontario Act (Budget Measures), 2026 (No. 2), passed third reading on 30 November by 75 votes to 43 and received Royal Assent the same day, becoming chapter 12 of the Statutes of Ontario 2026, according to the Legislative Assembly's bill page and coverage by Mugglehead.",
+    "The powers do not start yet. The three schedules that carry the cannabis measures each take effect on a day to be named by order of the Lieutenant Governor in Council, and different provisions can get different dates. Neither the legislature's page nor the government has named a day.",
+    "## From licensing to enforcement",
+    "Until now the Alcohol and Gaming Commission of Ontario has policed the businesses it licenses. Unlicensed storefronts were left largely to police and municipalities. Bill 143 changes that. Schedule 1 adds the Cannabis Control Act, 2017 to the statutes the commission administers, which brings people with no licence inside the regulator's reach.",
+    "Schedule 5 builds the field powers. Once in force, the AGCO registrar can designate inspectors who may enter any place or vehicle other than a home where they reasonably believe cannabis is being sold, distributed or grown, examine records and seize items and equipment they believe are non-compliant. Investigators can seek warrants from a justice of the peace, search vehicles and boats without a warrant when they reasonably believe evidence is inside, and call on police to help vacate and close premises. The schedule also bars anyone from growing cannabis for retail sale other than to or through the Ontario Cannabis Retail Corporation.",
+    "> A storefront that only feared a police raid now has to fear a regulator with a penalty book.",
+    "## Penalties by order",
+    "The most important change may be the least visible. Under the existing AGCO Act, the registrar imposes monetary penalties by serving notice. Schedule 1 lets the registrar impose them by order, without holding a hearing first, and lets an unpaid order be filed with the Superior Court of Justice and enforced as if it were a court order, according to the bill's explanatory note.",
+    "For Cannabis Control Act contraventions, a penalty cannot be appealed to the Licence Appeal Tribunal and is instead reviewable by the registrar on request. The bill does not set penalty amounts. Those depend on which provisions the registrar adds to its schedule of monetary penalties, which cannabis lawyer Harrison Jordan noted in a November analysis will define operators' real exposure. He also flagged that warrantless vehicle searches are likely to be argued under the Charter's protection against unreasonable search.",
+    "## The size of the problem",
+    "When Attorney General Doug Downey announced the measures on 19 October, the government estimated that illegal retailers account for about 30 percent of cannabis sales in the province, against roughly 1,800 authorized cannabis retailers.",
+    "Licensed retailers welcomed the law. High Tide, which runs more than 100 Canna Cabana stores in Ontario, its largest market, said in a release on 1 December that legal stores have competed for over eight years with illegal storefronts in the same neighbourhoods. Founder and chief executive Raj Grover set the bar plainly: 'The test will be whether illegal stores close and stay closed.'",
+    "## Why it matters beyond Ontario",
+    "Ontario is Canada's largest provincial cannabis market, and a regulator with direct seizure and penalty powers is a new model for tackling the unlicensed share there. If it works, the gain goes first to licensed retailers and, through them, to the licensed producers that supply the Ontario Cannabis Store. It lands as Ottawa moves the other way on paperwork: as we reported on 1 December, a federal red-tape report says cannabis tracking and hemp rule changes for about 1,400 licence holders start in 2027.",
+    "## What to watch",
+    "Watch for the order in council naming the day Schedules 1, 5 and 6 take effect; nothing changes on the street until then. Watch the AGCO's schedule of monetary penalties for the cannabis amounts. Watch for the first inspections and closures, and for any Charter challenge to the search powers. And watch High Tide's and other retailers' Ontario same-store sales over the following quarters for a sign that the unlicensed share is shrinking."
+  ],
+  "sources": [
+    {"name": "Legislative Assembly of Ontario: Bill 143, Plan to Protect Ontario Act (Budget Measures), 2026 (No. 2)", "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-143"},
+    {"name": "High Tide: welcomes Ontario's passage of Bill 143 (SEC exhibit 99.1, 1 December 2026)", "url": "https://www.sec.gov/Archives/edgar/data/1847409/000127956926001111/ex991.htm"},
+    {"name": "Mugglehead: Ontario enacts Bill 143 cannabis enforcement powers (2 December 2026)", "url": "https://mugglehead.com/ontario-bill-143-cannabis-enforcement-high-tide/"},
+    {"name": "Substance Law: New AGCO enforcement powers against illegal cannabis operations (6 November 2026)", "url": "https://substancelaw.ca/illegal-cannabis-stores/"},
+    {"name": "MetaFlora News: Canada to cut cannabis and hemp reporting for 1,400 licence holders (1 December 2026)", "url": "https://news.metaflora.xyz/2026/12/01/canada-cannabis-tracking-system-order-red-tape-1400-licence-holders-2027/"}
+  ],
+  "visual": {"motif": "gavel", "big": "30%", "label": "estimated illegal share of Ontario cannabis sales"},
+  "banner": {
+    "title": "Ontario Arms Its Regulator",
+    "highlight": ["Regulator"],
+    "sub": "Bill 143 lets the AGCO inspect, seize and fine",
+    "divider": "Canada desk",
+    "points": [
+      {"icon": "gavel", "text": "Passed 75 to 43"},
+      {"icon": "shield", "text": "Seizures and penalties"},
+      {"icon": "doc", "text": "Start date not yet set"}
+    ],
+    "corner": ["ONTARIO", "AGCO", "ENFORCEMENT", "RETAIL"]
+  },
+  "watch": [],
+  "tags": ["Canada", "Ontario", "Illicit market", "High Tide", "Licensing"],
+  "image_prompt": "Premium product still life: a red maple leaf resting on a closed steel evidence lockbox beside a small sealed glass jar of cannabis flower, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A red maple leaf on a steel lockbox beside a sealed jar of cannabis",
+  "breaking": false
+}

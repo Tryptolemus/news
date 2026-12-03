@@ -1,0 +1,62 @@
+{
+  "id": "state-desk-missouri-hjr-3-no-possession-limits-indiana-pharmacy-medical-cannabis",
+  "edition": "2026-12-02-pm",
+  "rank": 7,
+  "published": "2026-12-02T18:45:00+02:00",
+  "cat": "States",
+  "headline": "State desk: Missouri plan ends possession caps; Indiana eyes pharmacies",
+  "dek": "Missouri's HJR 3, prefiled on 1 December 2026, would scrap cannabis possession limits, while an Indiana senator plans medical cannabis sold through pharmacies.",
+  "key_points": [
+    "Missouri Rep. Matthew Overcast prefiled HJR 3 on 1 December, a constitutional amendment removing possession and purchase limits and licence caps.",
+    "If lawmakers approve it, the amendment would go to voters in November 2028 unless the governor calls an earlier election.",
+    "Indiana Sen. Mike Bohacek says his 2027 medical cannabis bill would use doctors' prescriptions filled by compounding pharmacies, not dispensaries.",
+    "Bohacek says Gov. Mike Braun told him he is neutral on medical legalization."
+  ],
+  "body": [
+    "Two Midwestern statehouses previewed very different cannabis plans this week. In Missouri, where adult-use sales are already legal, a Republican lawmaker wants to rewrite the constitution to remove almost every quantity limit. In Indiana, one of the few states with no comprehensive medical program, a Republican senator wants medical cannabis treated strictly as a pharmacy medicine.",
+    "## Missouri: HJR 3 would scrap the caps",
+    "State Rep. Matthew Overcast prefiled House Joint Resolution 3 on 1 December for the 2027 session, according to the Missouri House bill record and LegiScan. The proposed constitutional amendment would repeal the state's current medical and adult-use provisions and replace them with one framework covering marijuana and hemp, The Marijuana Herald reported on 2 December.",
+    "Adults 21 and over could buy and possess cannabis with no quantity limits. Home cultivation would rise from six to 10 flowering plants, plus 10 non-flowering plants and 10 clones, with no medical card or cultivation registration needed. The state could not cap business licences or ownership interests, and industry rules could be no stricter than those for alcohol or tobacco. On-site consumption licences would be created.",
+    "The measure also reaches beyond the market. It would protect lawful users against discrimination in employment, medical care, child custody and gun rights, subject to limits; make medical cards valid for at least five years, with 10-year and lifetime options; and allow expungement of non-violent marijuana and hemp convictions dating to before 28 August 2029, except offences involving minors or impaired driving, with qualifying prisoners released before 1 January 2032.",
+    "Taxes would initially be capped at 11 percent combined state and local, with medical cardholders exempt. After administrative costs, revenue would be split equally between veterans' services, substance use disorder treatment and legal aid for low-income residents. Lawmakers would have until 28 August 2029 to implement the framework; if they miss it, sales would be allowed without state-imposed retail restrictions.",
+    "> Missouri's bill tests how far a Republican legislature will go when the alternative is letting voters write the rules themselves.",
+    "## Why the odds are long",
+    "HJR 3 is a near copy of Overcast's HJR 106, filed in January, which did not win legislative approval. As a joint resolution, it needs both chambers to pass it, then voters. If it clears the legislature, it would go on the November 2028 ballot unless the governor calls an earlier special election. Missouri voters legalized medical marijuana in 2018 and adult use in 2022, and the 2027 session opens on 6 January.",
+    "## Indiana: medicine, not dispensaries",
+    "Indiana Sen. Mike Bohacek, a Republican from the LaPorte area, gave new details of his promised medical cannabis bill in a 1 December interview with WVPE. Doctors would write prescriptions, filled by compounding pharmacies; regular pharmacies could also sell it if they chose. There would be no Michigan-style retail dispensaries.",
+    "Bohacek said Gov. Mike Braun told him the previous week that he is neutral on the issue, unlike his predecessor Eric Holcomb, who opposed it. He argued that April's federal move of state-licensed medical marijuana to Schedule III improves the bill's chances, while warning it remains an uphill fight. His aim, he told WVPE, is to treat cannabis as a medicine rather than a step toward adult use. The bill text has not been released.",
+    "As we reported on 27 November, Bohacek first announced his plan in May, and other Indiana lawmakers are preparing separate medical bills. All four of Indiana's neighbours have legal medical cannabis, the Herald noted.",
+    "## Two models, one question",
+    "Set side by side, the proposals mark the poles of the current debate. Missouri's would treat cannabis like a lightly regulated consumer good with no quantity limits; Indiana's would route it through the pharmacy counter on prescription. Both tie their arguments to federal change: Indiana's to the medical rescheduling, Missouri's to the unified marijuana-and-hemp framework it would write into the constitution as the federal hemp definition changes on 11 December.",
+    "## What to watch",
+    "Watch committee referrals for HJR 3 after Missouri's session opens on 6 January. Watch for the text of Bohacek's bill, and whether it names qualifying conditions and a regulator. Watch the Indiana Board of Pharmacy and pharmacy groups for a view on dispensing cannabis. And watch Braun: neutrality is not a veto threat, but it is not an endorsement either."
+  ],
+  "sources": [
+    {"name": "Missouri House: HJR 3 (2027 regular session)", "url": "https://house.mo.gov/Bill.aspx?bill=HJR3&year=2027&code=R"},
+    {"name": "LegiScan: Missouri HJR 3, 2027 regular session", "url": "https://legiscan.com/MO/bill/HJR3/2027"},
+    {"name": "The Marijuana Herald: Missouri GOP lawmaker files constitutional amendment to eliminate marijuana possession and purchase limits (2 December 2026)", "url": "https://themarijuanaherald.com/2026/12/missour-eliminate-marijuana-limits/"},
+    {"name": "WVPE: Indiana GOP Senator Bohacek to introduce medicinal weed bill (1 December 2026)", "url": "https://www.wvpe.org/wvpe-news/2026-12-01/indiana-gop-senator-bohacek-to-introduce-medicinal-weed-bill"},
+    {"name": "The Marijuana Herald: Indiana Republican senator proposes medical marijuana sales through pharmacies (2 December 2026)", "url": "https://themarijuanaherald.com/2026/12/indiana-republican-senator-proposes-medical-marijuana-sales-through-pharmacies-says-governor-is-neutral-on-legalization/"},
+    {"name": "MetaFlora News: State desk, 27 November 2026", "url": "https://news.metaflora.xyz/2026/11/27/state-desk-massachusetts-drive-thru-bulletin-indiana-medical-cannabis-bills-2027/"}
+  ],
+  "visual": {"motif": "pins", "big": "10", "label": "flowering home plants under Missouri's HJR 3"},
+  "banner": {
+    "title": "Missouri And Indiana Diverge",
+    "highlight": ["Diverge"],
+    "sub": "No possession caps vs pharmacy-only medical",
+    "divider": "State desk",
+    "points": [
+      {"icon": "ballot", "text": "HJR 3 prefiled 1 December"},
+      {"icon": "leaf", "text": "10 home plants proposed"},
+      {"icon": "flask", "text": "Indiana: pharmacy model"}
+    ],
+    "corner": ["MISSOURI", "INDIANA", "BILLS", "2027"]
+  },
+  "watch": [
+    {"date": "2027-01-06", "text": "Missouri's 2027 legislative session opens, where HJR 3 would need approval from both chambers"}
+  ],
+  "tags": ["Missouri", "Indiana", "Home grow laws", "Medical cannabis", "Legalization", "Ballot measures"],
+  "image_prompt": "Premium product still life: an amber prescription pharmacy bottle beside a terracotta pot holding a young cannabis plant on a dark stone plinth, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "An amber pharmacy bottle beside a young cannabis plant in a clay pot",
+  "breaking": false
+}

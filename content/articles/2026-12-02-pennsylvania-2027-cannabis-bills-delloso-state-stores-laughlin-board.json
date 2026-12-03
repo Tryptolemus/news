@@ -1,0 +1,63 @@
+{
+  "id": "pennsylvania-2027-cannabis-bills-delloso-state-stores-laughlin-board",
+  "edition": "2026-12-02-pm",
+  "rank": 3,
+  "published": "2026-12-02T18:45:00+02:00",
+  "cat": "States",
+  "headline": "Pennsylvania lawmakers line up four cannabis bills for 2027",
+  "dek": "Memos circulated from 1 December 2026 preview Pennsylvania bills for state-store legalization, a $25 possession fine, a cannabis board and hospital access.",
+  "key_points": [
+    "Rep. David Delloso would legalize adult use through Pennsylvania's state liquor store system, with six home plants and expungement.",
+    "Rep. Danilo Burgos would make small-amount possession a summary offense with a fine of up to $25 and no jail.",
+    "Sen. Dan Laughlin would refile a bill for a Cannabis Control Board to take over medical cannabis and intoxicating hemp.",
+    "Democrats will hold the House, Senate and governor's office in 2027, but still disagree on state-run versus private stores."
+  ],
+  "body": [
+    "Pennsylvania's next cannabis fight has started on paper. Lawmakers in both chambers have begun circulating co-sponsorship memos for marijuana bills they plan to file in the 2027-2028 session, Marijuana Moment reported on 2 December. The four proposals cover legalization through state-run stores, lighter possession penalties, a new regulator and patient access in hospitals.",
+    "The timing follows November's elections. According to The Marijuana Herald, Democrats expanded their House majority, took control of the Senate and returned Gov. Josh Shapiro, who has repeatedly called for legalization, for a second term. That puts the House, the Senate and the governor's office in one party's hands in 2027, but it does not yet give them an agreed model.",
+    "## Legalization through the state stores",
+    "Rep. David Delloso, a Democrat, circulated his memo on 1 December. He plans to legalize adult-use cannabis and sell it through Pennsylvania's existing state store system, the government-run network that sells wine and spirits. The bill would also expunge low-level cannabis convictions and let adults grow up to six plants.",
+    "His case rests on enforcement costs and fairness. He wrote that Pennsylvania is one of 19 states where cannabis possession remains a criminal offense and that police arrested more than 10,000 people for low-level possession in 2025. He argued that letting private companies sell cannabis could let large corporations dominate the market.",
+    "Delloso has tried this before. His House Bill 1773, introduced in August 2025 with nine co-sponsors, stalled in the House Health Committee, the Herald reported. A separate state-store bill, House Bill 1200, passed the House in May 2025 by 102 votes to 101, then stalled in the Senate Law and Justice Committee.",
+    "> Pennsylvania no longer has a partisan deadlock on cannabis. It has a design dispute inside one party.",
+    "## A $25 fine instead of jail",
+    "Rep. Danilo Burgos, also a Democrat, wants to change how possession is graded. Under current law, possessing a small amount is a misdemeanor punishable by up to 30 days in jail, a fine of up to $500, or both. His bill would make it a summary offense with a fine of no more than $25 and no possibility of incarceration. On those figures, the maximum fine would fall by 95 percent.",
+    "Burgos framed the change around the long tail of a conviction, which he said can block access to housing and jobs, and around racial disparities in enforcement.",
+    "## A new regulator first",
+    "Sen. Dan Laughlin, the Republican who chairs the Senate Law and Justice Committee, is refiling his plan for a Cannabis Control Board. It would take oversight of the medical program away from the Department of Health and regulate intoxicating hemp products. Laughlin wrote that the health department's oversight has been marked by inconsistency and a lack of transparency, and that a dedicated regulator is needed before any adult-use program.",
+    "His 2026 version, Senate Bill 49, cleared his committee but was defeated on the floor. Laughlin blamed Shapiro for whipping Democratic votes against it, and the governor's office confirmed he opposed the bill as drafted, saying it did not advance comprehensive regulation. That version would also have restricted most hemp THC products, in line with the federal definition taking effect on 11 December. The new text has not been released.",
+    "## Medical cannabis at the bedside",
+    "The fourth memo, from Rep. Dan Frankel, a Democrat, would let terminally ill patients use medical cannabis in hospitals and other healthcare facilities in non-smokable forms. Frankel wrote that some facilities already allow it, but that adoption is inconsistent and many patients face barriers during inpatient or end-of-life care.",
+    "The idea tracks a national thread. As we reported this morning, a Massachusetts company has petitioned the federal Centers for Medicare and Medicaid Services for a safe harbor letting hospices and nursing homes allow medical cannabis.",
+    "## The model question",
+    "The memos sharpen the choice Pennsylvania has avoided. Delloso and the House majority favor public stores; Laughlin favors a regulator first; the governor wants a competitive, revenue-generating market. As we also reported this morning, North Carolina's Gov. Josh Stein has backed a similar alcohol-style model, putting two states at once in the rare business of debating government-run cannabis retail.",
+    "## What to watch",
+    "Watch which memos become filed bills when the 2027-2028 session opens, and how many co-sponsors each draws. Watch whether Laughlin's new board bill drops or keeps the hemp restrictions that helped sink SB 49. Watch the Shapiro administration's budget proposal for any cannabis revenue line. And watch whether House leaders reopen the state-store versus private-store question or try to pass HB 1200's model again."
+  ],
+  "sources": [
+    {"name": "Marijuana Moment: Bipartisan Pennsylvania lawmakers announce new marijuana bills for 2027 (2 December 2026)", "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/"},
+    {"name": "Pennsylvania House co-sponsorship memo 49890: Cannabis Legalization: State Stores (Rep. Delloso, 1 December 2026)", "url": "https://www.palegis.us/house/co-sponsorship/memo?memoID=49890"},
+    {"name": "The Marijuana Herald: Pennsylvania lawmaker announces plans to introduce marijuana legalization bill with state-run stores (2 December 2026)", "url": "https://themarijuanaherald.com/2026/12/pennsylvania-lawmaker-announces-plans-to-introduce-marijuana-legalization-bill-with-state-run-stores-and-home-cultivation/"},
+    {"name": "MetaFlora News: North Carolina: Gov. Stein backs state-run cannabis stores (2 December 2026)", "url": "https://news.metaflora.xyz/2026/12/02/north-carolina-stein-abc-model-cannabis-council-vote-15-december/"},
+    {"name": "MetaFlora News: Massachusetts firm asks CMS for hospice medical cannabis safe harbor (2 December 2026)", "url": "https://news.metaflora.xyz/2026/12/02/holistic-health-group-cms-petition-hospice-nursing-home-medical-cannabis-safe-harbor/"}
+  ],
+  "visual": {"motif": "ballot", "big": "4", "label": "Pennsylvania cannabis bills previewed for 2027"},
+  "banner": {
+    "title": "Pennsylvania Readies Four Bills",
+    "highlight": ["Four", "Bills"],
+    "sub": "State stores, a $25 fine, a new board, hospital access",
+    "divider": "States desk",
+    "points": [
+      {"icon": "ballot", "text": "State-store legalization"},
+      {"icon": "gavel", "text": "$25 fine, no jail"},
+      {"icon": "shield", "text": "Cannabis Control Board"}
+    ],
+    "corner": ["PENNSYLVANIA", "LEGALIZATION", "BILLS", "2027"]
+  },
+  "watch": [],
+  "tags": ["Pennsylvania", "Legalization", "Medical cannabis", "Home grow laws", "Hemp-derived THC", "North Carolina"],
+  "image_prompt": "Premium product still life: a cast-iron replica of a liberty bell beside a frosted glass apothecary jar of cannabis flower on a dark slate plinth, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A small iron liberty bell beside a frosted glass jar of cannabis",
+  "x_post": "Pennsylvania lawmakers are lining up four cannabis bills for 2027: state-store legalization, a $25 possession fine, a new Cannabis Control Board and hospital access for terminally ill patients.",
+  "breaking": false
+}

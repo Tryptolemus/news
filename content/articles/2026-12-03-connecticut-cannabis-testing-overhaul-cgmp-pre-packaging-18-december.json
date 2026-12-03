@@ -1,0 +1,99 @@
+{
+  "id": "connecticut-cannabis-testing-overhaul-cgmp-pre-packaging-18-december",
+  "rank": 5,
+  "cat": "States",
+  "headline": "Connecticut cannabis testing rules change on 18 December",
+  "dek": "Connecticut's consumer protection department rewrote cannabis testing rules: a voluntary cGMP route, wider stability limits and more solvent tests by 2027.",
+  "key_points": [
+    "Connecticut's Department of Consumer Protection sent licensees new cannabis testing policies on 2 December, effective 18 December 2026.",
+    "Businesses that pass an annual independent cGMP audit may test finished products before final packaging; flower and vape oil are exempt from final-package testing for everyone.",
+    "The acceptable stability range widens from 90–110% to 80–120% of labelled cannabinoids, and certificates of analysis for product registration may be up to 90 days old instead of 30.",
+    "Labs must run an expanded residual-solvent panel by 31 December 2027, with separate limits for inhaled and non-inhaled products."
+  ],
+  "body": [
+    "Connecticut is changing how cannabis products are tested before they reach shelves. The Department of Consumer Protection (DCP) sent a notice titled Cannabis Testing and Analysis Policies and Procedures to licensees on 2 December, according to the department's list of notices. The new rules take effect on Friday 18 December, The Marijuana Herald reported.",
+    "The biggest change is a voluntary route modelled on federal drug manufacturing standards. Businesses that join a Current Good Manufacturing Practices (cGMP) testing programme, based on FDA quality-control rules, may send finished products to the lab before they are put into final retail packaging. To stay in, they must pass an independent audit by a state-approved auditor every year.",
+    "## Who tests what, and when",
+    "Under the new policy, marijuana plant material and vape oil are exempt from final-package testing whether or not a business joins the cGMP programme. All other products from businesses outside the programme still need final-package testing. In practice that splits the market: certified manufacturers gain flexibility on edibles, concentrates and other products, while others keep the current workflow.",
+    "For a manufacturer, testing before packaging can shorten the time inventory sits waiting for results and reduce the cost of re-packaging a failed batch. The price of entry is an annual cGMP audit, a standard more familiar to pharmaceutical plants than to most cannabis kitchens.",
+    "> Connecticut is offering a trade: meet pharma-grade manufacturing rules and you test on your own schedule.",
+    "## Looser stability limits, stricter solvents",
+    "Stability testing, which checks that a product keeps its labelled potency, gets new timing and a wider band. Testing is now required at the start and again after 180 days for each pairing of product formulation and immediate packaging, covering THC, CBD and other cannabinoids present at 1% or more. The acceptable range moves from 90–110% of the labelled amount to 80–120%, doubling the tolerance on each side. A failed test must be reported within 24 hours, followed by corrective action that may include a recall, new labels or expiry dates, or state-approved remediation and retesting.",
+    "Labs face a tougher standard on residual solvents. They must adopt an expanded panel of solvent tests by 31 December 2027, with different contamination limits for inhaled and non-inhaled products. Separately, certificates of analysis submitted with a product registration may now be up to 90 days old, three times the previous 30-day limit.",
+    "## A busy month for Connecticut licensees",
+    "The testing notice is one of several. DCP's list shows a 1 December notice on updating the department's contact details on dispensing-error signage and patient statements, and a 13 November notice on Metrc implementation, the track-and-trace system. Connecticut legalised adult use in 2021 and retail sales began in January 2023.",
+    "The changes also arrive as federal agencies leave testing to the states. The EPA said this week it is not advancing pesticide approvals or residue limits for marijuana, which keeps standards such as Connecticut's at the centre of product safety.",
+    "## What to watch",
+    "How many manufacturers apply for the cGMP programme, and which auditors the state approves. Whether the wider stability band leads to fewer recalls or relabelling events in 2027. And how labs prepare for the expanded solvent panel before the 31 December 2027 deadline."
+  ],
+  "sources": [
+    {
+      "name": "Connecticut Department of Consumer Protection",
+      "url": "https://portal.ct.gov/cannabis/knowledge-base/articles/notices-to-cannabis-establishments"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/connecticut-announces-changes-to-marijuana-testing-requirements-effective-december-18/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/03/epa-no-pesticides-registered-marijuana-not-advancing-rescheduling/"
+    }
+  ],
+  "visual": {
+    "motif": "calendar",
+    "mon": "DEC",
+    "day": "18",
+    "big": "80–120%",
+    "label": "new stability range, up from 90–110%"
+  },
+  "banner": {
+    "title": "Connecticut Rewrites Cannabis Testing",
+    "highlight": [
+      "Testing"
+    ],
+    "sub": "cGMP makers may test before packaging from 18 December",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Pre-packaging tests"
+      },
+      {
+        "icon": "chart",
+        "text": "Stability band 80–120%"
+      },
+      {
+        "icon": "doc",
+        "text": "COAs valid 90 days"
+      }
+    ],
+    "corner": [
+      "CONNECTICUT",
+      "TESTING",
+      "CGMP",
+      "LABS"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-18",
+      "text": "Connecticut's new cannabis testing policies take effect"
+    },
+    {
+      "date": "2027-12-31",
+      "text": "Connecticut labs must run the expanded residual-solvent panel"
+    }
+  ],
+  "tags": [
+    "Connecticut",
+    "Testing",
+    "Product safety",
+    "Licensing"
+  ],
+  "image_prompt": "Premium product still life: a glass laboratory test tube rack holding three vials of amber cannabis oil beside a small white sealed product box, a sprig of mountain laurel blossom at the base, dark studio backdrop, soft lighting with a faint violet edge light, subject in the right half, darker empty space on the left, no text.",
+  "image_alt": "Test tubes of amber oil beside a sealed white box and a mountain laurel sprig.",
+  "edition": "2026-12-03-pm",
+  "published": "2026-12-03T18:09:00+02:00",
+  "push": true
+}

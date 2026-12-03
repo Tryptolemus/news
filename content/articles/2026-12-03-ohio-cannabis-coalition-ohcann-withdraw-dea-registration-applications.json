@@ -1,0 +1,103 @@
+{
+  "id": "ohio-cannabis-coalition-ohcann-withdraw-dea-registration-applications",
+  "rank": 2,
+  "cat": "Federal",
+  "headline": "Ohio cannabis group tells members to withdraw DEA registration bids",
+  "dek": "The Ohio Cannabis Coalition says licensees should pull pending DEA applications, citing unclear rules for dual-use markets and conflicts with Ohio law.",
+  "key_points": [
+    "The Ohio Cannabis Coalition (OHCANN) told members on 30 November that it recommends withdrawing pending DEA registration applications.",
+    "Executive director David Bowling cited continued uncertainty, no clarity on dual-use markets and possible conflicts with Ohio's regulatory framework; the group stressed it is not legal advice.",
+    "The DEA has registered more than 900 dispensaries in seven states, none of them Ohio, and has sent show-cause orders to applicants in six states and D.C. that allow adult-use sales.",
+    "The move is the first public call by a state industry group to leave the federal track rather than wait it out."
+  ],
+  "body": [
+    "An Ohio trade group has told the state's cannabis licensees to step away from the federal registration process. The Ohio Cannabis Coalition (OHCANN) recommended that its members withdraw any pending applications for Drug Enforcement Administration registration, Marijuana Moment reported on 3 December, quoting an email executive director David Bowling sent to members on Monday 30 November.",
+    "Bowling said the group reached the view after evaluating the process and talking with Ohio operators. He cited the continued uncertainty around registration, the lack of clarity on how it applies to dual-use markets, where the same licensees serve medical patients and adult-use customers, and potential conflicts between federal requirements and Ohio's own rules. OHCANN said the recommendation is a policy view, not legal advice.",
+    "## Why Ohio is different",
+    "Ohio runs one of the country's dual-use markets: its medical operators also sell to adult-use customers. That is the structure DEA has been most reluctant to accept. According to Marijuana Moment, the agency has sent orders to show cause to applicants in California, Delaware, the District of Columbia, Illinois, Minnesota, North Dakota and Oregon, citing those jurisdictions' allowance of non-medical sales as a break with the Controlled Substances Act's closed system and with US treaty obligations.",
+    "None of the first registrations went to Ohio. The Justice Department said on 30 October that DEA had begun issuing registrations to more than 900 dispensaries, all in Alabama, Florida, Mississippi, South Dakota, Texas, Virginia and West Virginia, which are medical-only states. It said state licensure alone does not grant federal registration and that registered dispensaries face federal security, record-keeping and inventory rules. Manufacturer and distributor applications need further review, including inspections and quotas.",
+    "> Ohio's industry has looked at the federal door and decided the room behind it is built for medical-only states.",
+    "## The supply-chain fight in the background",
+    "The recommendation lands while DEA's rules for applicants are under challenge. As we reported on 26 November, the D.C. Circuit administratively stayed part of DEA's 30 October guidance, which had told businesses to deal only with registrants or timely applicants from 29 November. The court said the pause was not a ruling on the merits. As we reported on 2 December, the challenge has grown to four consolidated cases led by Standard Wellness Utah v. DEA, after Pennsylvania's Insa joined.",
+    "Those cases show why some operators want to stay in the federal queue: timely applicants may keep trading with each other while their files are pending, and registered buyers such as large multistate operators have asked suppliers for proof of registration. OHCANN's advice points the other way for Ohio, where a pending application may bring federal obligations without a realistic path to approval while the state allows adult-use sales.",
+    "## What withdrawal would mean",
+    "For an Ohio licensee, pulling an application would mean giving up whatever protection DEA's order gives to pending applicants. It would also mean betting that Ohio's state-licensed market keeps operating as it has, outside the federal Schedule III framework. Bowling wrote that until there is greater federal clarity on adult-use marijuana and dual-use markets, withdrawal is the most prudent course.",
+    "State regulators elsewhere have warned of the same split. In an op-ed cited by Marijuana Moment, Gillian Schauer of the Cannabis Regulators Association said many states will not have enough cultivators, manufacturers and dispensaries to support viable supply chains in either the DEA market or the state-only market, and that some businesses will not survive in either.",
+    "## What to watch",
+    "Whether Ohio operators follow the advice, and whether any say so publicly. Whether trade groups in other dual-use states that received show-cause orders take the same line. And the D.C. Circuit's handling of the consolidated challenge, including Insa's docketing statement due on 30 December, which will decide how long the partial stay on DEA's supply-chain limits lasts."
+  ],
+  "sources": [
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/"
+    },
+    {
+      "name": "US Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-issuance-federal-registrations-medical-marijuana-dispensaries"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/26/dc-circuit-administrative-stay-dea-29-november-medical-marijuana-supply-chain/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/02/dea-supply-chain-lawsuit-fourth-case-insa-dc-circuit-30-december/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "DEA",
+    "sub": "WITHDRAW",
+    "big": "900+",
+    "label": "dispensaries DEA-registered, none in Ohio"
+  },
+  "banner": {
+    "title": "Ohio Group Says Exit DEA Queue",
+    "highlight": [
+      "Exit",
+      "DEA"
+    ],
+    "sub": "OHCANN urges licensees to withdraw pending applications",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "doc",
+        "text": "Withdraw pending bids"
+      },
+      {
+        "icon": "pin",
+        "text": "Dual-use market unclear"
+      },
+      {
+        "icon": "shield",
+        "text": "Not legal advice"
+      }
+    ],
+    "corner": [
+      "OHIO",
+      "DEA",
+      "SCHEDULE",
+      "III"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-30",
+      "text": "Insa docketing statement due in the consolidated DEA supply-chain case at the D.C. Circuit"
+    }
+  ],
+  "tags": [
+    "Ohio",
+    "DEA",
+    "Rescheduling",
+    "Licensing",
+    "Medical cannabis",
+    "Courts"
+  ],
+  "image_prompt": "Premium product still life: an official rubber stamp lying on its side next to a sealed manila application envelope with a buckeye nut resting on it, dark graphite surface, soft studio lighting with a faint violet edge light, subject in the right half, darker empty space on the left, no text.",
+  "image_alt": "A rubber stamp beside a sealed envelope with a buckeye nut on it.",
+  "x_post": "Ohio's cannabis trade group now tells licensees to withdraw pending DEA registration applications, citing unclear rules for dual-use markets. DEA's first 900+ registrations all went to medical-only states.",
+  "edition": "2026-12-03-pm",
+  "published": "2026-12-03T18:09:00+02:00",
+  "push": true
+}

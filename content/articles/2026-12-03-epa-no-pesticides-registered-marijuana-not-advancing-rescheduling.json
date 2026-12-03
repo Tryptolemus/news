@@ -1,0 +1,91 @@
+{
+  "id": "epa-no-pesticides-registered-marijuana-not-advancing-rescheduling",
+  "rank": 4,
+  "cat": "Federal",
+  "headline": "EPA says no pesticide is registered for marijuana, none in the works",
+  "dek": "EPA says it is watching rescheduling but is not advancing pesticide approvals or residue limits for marijuana, leaving growers to state-by-state rules.",
+  "key_points": [
+    "The EPA told The Marijuana Herald on 2 December that its pesticide programme is not advancing or approving pesticide uses for marijuana.",
+    "No conventional pesticide is registered for marijuana under federal pesticide law (FIFRA), and EPA has set no residue tolerances for the crop.",
+    "The agency gave no timeline, more than seven months after state-licensed medical marijuana moved to Schedule III.",
+    "States fill the gap with their own lists: California counts about 100 products that meet its criteria; Minnesota lets growers use products whose labels do not bar it."
+  ],
+  "body": [
+    "Rescheduling has not reached the spray rig. The US Environmental Protection Agency told The Marijuana Herald on 2 December that it is closely monitoring federal changes to marijuana's legal status, but that its pesticide programme is not advancing or approving any pesticide uses for the crop. The agency gave no timeline for when that might change.",
+    "EPA also confirmed that no conventional pesticide product is registered for use on marijuana under the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA), and that it has not set residue tolerances for the crop. It said it will evaluate any regulatory impacts with federal and state partners as scheduling developments continue.",
+    "## Why tolerances are the bottleneck",
+    "A pesticide can only be registered for use on a food or smoked crop once EPA has decided how much residue is acceptable. Without tolerances under 40 CFR Part 180, there is nothing to register against. The Minnesota Department of Agriculture states the point plainly on its guidance page: there are no EPA-registered pesticide products approved for cannabis because no tolerances exist, and EPA has not evaluated human health risks for any pesticide on cannabis.",
+    "Marijuana, even in its Schedule III medical form, remains outside that system: the change in drug scheduling did nothing to the agricultural rules that govern what may be applied to a crop.",
+    "> Schedule III moved medical marijuana into the federal drug system. It did not move it into the federal farm system.",
+    "## How states fill the gap",
+    "Each legal state writes its own rules on what growers may spray and how much residue a finished product may carry. California's Department of Pesticide Regulation says no product is federally registered for cannabis but that products can be used legally if their active ingredients are exempt from tolerance requirements and the use does not conflict with the label. As of December 2024 its list held about 100 products that meet those criteria and more than 200 that were vetted and failed. DPR also recommends the residue action levels that California's Department of Cannabis Control uses in testing.",
+    "Minnesota takes a label-based approach. Growers may use minimum-risk pesticides that EPA exempts from registration, and EPA-registered products that are registered in Minnesota and whose labels do not prohibit use on cannabis. Products whose labels limit them to listed crops or crop groups are out. The department says its guidance does not endorse pesticide use and that final enforcement calls are made case by case.",
+    "## What it means for operators",
+    "For multistate operators the result is a patchwork. A pest-control programme approved in one state may fail testing in another, and residue limits differ by state. That raises compliance and testing costs and makes it harder to move products across a federally registered supply chain that, in principle, now exists for medical marijuana.",
+    "It also matters for the DEA-registered businesses. Registrants now answer to federal controls on security and record-keeping, but there is still no federal standard for what may be applied to the plant. Companies that hoped Schedule III would bring one national rulebook for cultivation inputs will be waiting longer.",
+    "There is a consumer-safety angle too. Without federal tolerances, product safety depends on how strictly each state sets action levels and how well its labs test. Regulators such as Connecticut are adjusting their testing rules on their own timetables, as the state did this week with a new testing notice.",
+    "## What to watch",
+    "Any sign that EPA opens a tolerance-setting process for marijuana, which would be the first step toward registered products. Whether the broader rescheduling proceeding, which goes beyond state-licensed medical marijuana, changes the agency's calculus. And whether states start aligning their pesticide lists and action levels on their own, as some have with testing standards."
+  ],
+  "sources": [
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/epa-says-its-monitoring-marijuana-rescheduling-but-not-currently-advancing-marijuana-specific-pesticide-regulations/"
+    },
+    {
+      "name": "Minnesota Department of Agriculture",
+      "url": "https://www.mda.state.mn.us/registered-pesticides-use-cannabis"
+    },
+    {
+      "name": "California Department of Pesticide Regulation",
+      "url": "https://www.cdpr.ca.gov/docs/cannabis"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "0",
+    "label": "pesticides EPA-registered for use on marijuana"
+  },
+  "banner": {
+    "title": "No Federal Pesticides for Pot",
+    "highlight": [
+      "Pesticides"
+    ],
+    "sub": "EPA watching rescheduling, not acting yet",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "No residue tolerances"
+      },
+      {
+        "icon": "doc",
+        "text": "No timeline given"
+      },
+      {
+        "icon": "pin",
+        "text": "States set their own lists"
+      }
+    ],
+    "corner": [
+      "EPA",
+      "PESTICIDES",
+      "TESTING",
+      "FIFRA"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Pesticides",
+    "Rescheduling",
+    "Testing",
+    "Product safety",
+    "California",
+    "Minnesota"
+  ],
+  "image_prompt": "Premium product still life: a matte white agricultural spray bottle with no label standing beside a single healthy cannabis plant in a terracotta pot, dark studio backdrop, soft lighting with a faint violet edge light, subject in the right half, darker empty space on the left, no text.",
+  "image_alt": "An unlabelled spray bottle beside a potted cannabis plant.",
+  "edition": "2026-12-03-pm",
+  "published": "2026-12-03T18:09:00+02:00",
+  "push": true
+}
