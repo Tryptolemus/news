@@ -1,0 +1,89 @@
+{
+  "id": "ontario-cannabis-emergency-visits-falls-adults-over-50-bmj-study",
+  "edition": "2026-12-03-am",
+  "rank": 4,
+  "published": "2026-12-03T08:18:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: ER visits tied to 37% higher fall risk after 50",
+  "dek": "A BMJ study of 3.2 million Ontario adults over 50 links cannabis-related emergency visits to a 37% higher risk of a fall-related visit within three years.",
+  "key_points": [
+    "Among 3,197,822 Ontario adults aged 50 to 105, 8,371 had an emergency visit due to cannabis between 2008 and 2022.",
+    "Within three years, 13% of the cannabis group had a fall-related emergency visit, against 7.6% of people seen for other causes.",
+    "After weighting for age, health, medicines and other factors, the cannabis group's fall risk was 37% higher.",
+    "The study is observational and lacked data on how people used cannabis or on alcohol and other drug use."
+  ],
+  "body": [
+    "Older adults who end up in an emergency department because of cannabis are more likely to come back after a fall, a large Canadian study published in The BMJ has found. Using Ontario's provincial health records, researchers linked a cannabis-related emergency visit in adults aged 50 and over to a 37% higher adjusted risk of a fall-related emergency visit within three years, compared with people whose emergency visit was for another cause.",
+    "The authors describe cannabis-related emergency care as a possibly underrecognised and modifiable risk factor for falls. The study does not show that cannabis caused the falls, and the researchers say unmeasured factors, especially alcohol and other drug use, could explain part of the link.",
+    "## Who was studied",
+    "The cohort covered 3,197,822 Ontario adults aged 50 to 105, with an average age of 65, who visited an emergency department between 2008 and 2022. Of them, 8,371 had a visit due to cannabis and 3,189,451 had a visit for some other reason. The researchers adjusted for age, sex, where people lived, income, past substance use and mental health care, underlying health conditions and medication use, including drugs known to raise fall risk.",
+    "The study used overlap weighting, a statistical method that balances the two groups on those characteristics so their outcomes can be compared more fairly.",
+    "## What the researchers found",
+    "Within three years, 13% of people with a cannabis-related visit went back to an emergency department for a fall, compared with 7.6% of those in the comparison group. After weighting, the rate was 46.5 fall-related visits per 1,000 person-years in the cannabis group against 34.8 in the comparison group, which is the 37% relative increase.",
+    "In absolute terms, by MetaFlora's arithmetic from those rates, that is about 11.7 extra fall-related emergency visits per 1,000 people followed for a year. The raw gap over three years was about 5.4 percentage points.",
+    "The higher risk showed up across age bands and held after accounting for other illnesses and fall-risk drugs, which the authors say suggests the link is not limited to the oldest or frailest patients.",
+    "Once a fall happened, outcomes looked similar in both groups. Hospital admission followed in 13.3% of falls in the cannabis group and 12.9% in the comparison group; emergency surgery in 5.9% and 5.0%; and death within 30 days in 1.4% and 1.5%.",
+    "> The study tracks people whose cannabis use already sent them to hospital, so it speaks to heavy or problem use, not to every older adult who uses it.",
+    "## The limits",
+    "The researchers had no data on how much cannabis people used, in what form, or how often. They could not rule out other substance and alcohol use as a driver of both the original emergency visit and later falls. Their comparison group was people seen in an emergency department for other reasons, not the general population. The strengths, they argue, are province-wide data from a universal health system and individual-level records, which they say make the findings robust.",
+    "## A warning about Canada's model",
+    "In an accompanying opinion piece, author Daniel Myran argued that a growing body of evidence links Canada's commercial approach to legalisation with a range of short-term harms and changing use patterns. He wrote that cannabis use \"has increased faster than our ability to understand its health effects\" and suggested other countries consider avoiding Canada's commercial approach unless evidence shows the consequences are minimal.",
+    "That framing will be read closely in Europe, where Germany, the Czech Republic and others are still deciding how far to commercialise supply. It also lands as older adults become one of the fastest-growing groups of cannabis consumers: the study notes many report using cannabis to manage chronic pain, poor sleep and anxiety, and that cannabis is linked to impaired balance and coordination.",
+    "## What it means and what to watch",
+    "For clinicians, the authors point to fall prevention and counselling for older patients seen in emergency care because of cannabis. For dispensaries and medical programs that serve older patients, the study adds weight to clear guidance on dosing, balance and combining cannabis with other sedating medicines. The next step researchers flag is better data on patterns of use, so studies can separate the effect of cannabis from heavy drinking and other drug use."
+  ],
+  "sources": [
+    {
+      "name": "The BMJ: Emergency department visits due to cannabis and risk of subsequent visits for falls (DOI 10.1136/bmj-2026-101251)",
+      "url": "https://doi.org/10.1136/bmj-2026-101251"
+    },
+    {
+      "name": "Medical Xpress / BMJ: Cannabis-related emergency visits linked to higher fall risk in adults over 50 (2 December 2026)",
+      "url": "https://medicalxpress.com/news/2026-12-cannabis-emergency-linked-higher-fall.html"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "+37%",
+    "label": "adjusted fall risk after a cannabis ER visit"
+  },
+  "banner": {
+    "title": "Cannabis ER Visits, More Falls",
+    "highlight": [
+      "More",
+      "Falls"
+    ],
+    "sub": "BMJ study of 3.2 million Ontario adults over 50",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "37% higher adjusted risk"
+      },
+      {
+        "icon": "chart",
+        "text": "13% vs 7.6% in 3 years"
+      },
+      {
+        "icon": "pin",
+        "text": "Ontario data, 2008-2022"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "CANADA",
+      "SENIORS",
+      "SAFETY"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Canada",
+    "Ontario",
+    "Product safety"
+  ],
+  "image_prompt": "Premium product still life: a wooden walking cane leaning against a small white pharmacy jar of cannabis flower on a clean floor, a single red maple leaf lying beside them, soft studio lighting, faint violet edge light, subject in the right half, dark empty space on the left",
+  "image_alt": "A walking cane leaning on a small pharmacy jar beside a maple leaf",
+  "breaking": false
+}
