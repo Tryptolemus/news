@@ -1,0 +1,103 @@
+{
+  "id": "germany-medical-cannabis-pharmacy-price-below-4-euros-bfarm-346-tonnes-2026",
+  "edition": "2026-12-04-pm",
+  "rank": 4,
+  "published": "2026-12-04T18:13:00+02:00",
+  "cat": "Europe",
+  "headline": "Germany: medical cannabis flower falls below €4 a gram in pharmacies",
+  "dek": "The median pharmacy price for medical cannabis flower hit €3.99 a gram in November, says Grammpreis, as BfArM lifts its 2026 import estimate to 346.4 tonnes.",
+  "key_points": [
+    "The median pharmacy price for medical cannabis flower in Germany fell to €3.99 a gram at the end of November from €4.79 at the end of August, according to price tracker Grammpreis.",
+    "Comparing identical products only, prices fell 7.6% since August; flower above 30% THC fell 10.4%.",
+    "BfArM raised its expected 2026 medical cannabis imports to 346.4 tonnes in October, up from 251.4 tonnes in September; on our arithmetic that implies about 187 tonnes in the second half.",
+    "Canadian flower makes up 1,844 of the 3,218 products tracked, at a median of €4.19 a gram."
+  ],
+  "body": [
+    "Medical cannabis flower in German pharmacies now costs less than €4 a gram at the middle of the market. The median pharmacy price fell to €3.99 a gram at the end of November, down from €4.79 at the end of August, according to the November report of Grammpreis, a price tracker that follows 650 pharmacies. MMJDaily published the figures on 4 December.",
+    "The drop is happening as supply keeps climbing. The Federal Institute for Drugs and Medical Devices (BfArM) told the International Narcotics Control Board in October that it now expects 346.4 tonnes of cannabis imports for medical and scientific use in 2026, up from 251.4 tonnes in September, Krautinvest reported on 4 December. That follows the record 91.8 tonnes imported in the second quarter, as we reported on 3 December.",
+    "## How far prices have fallen",
+    "Grammpreis builds its headline figure from the cheapest offer for each product, so part of the fall comes from new, cheaper products entering the market. Comparing only identical products, prices fell 3.6% in November and 7.6% since August. Since 30 July, statutory health insurers have generally stopped paying for cannabis flower, so most patients with a prescription and statutory insurance now pay the pharmacy price themselves.",
+    "The steepest falls are at the top of the potency range. Identical products with 30% THC or more lost 10.4% since August and 4.5% in November alone. Their median price is now €4.68 a gram, down from €5.39 in August, against a 7.7% fall for the 25% to 30% class.",
+    "The cheapest offers are falling fastest. For 1,393 identical products, the lowest pharmacy price fell 10.7% since August and the highest only 5.4%. For products with at least three offers, the most expensive pharmacy now sits a median 80% above the cheapest, up from 70% in August. Grammpreis founder Florian Berger said comparing prices has become more worthwhile for self-paying patients.",
+    "> Germany's medical market is starting to behave like a commodity market, with the price set by the cheapest pharmacy and the newest import.",
+    "## Canada still sets the shelf",
+    "Canada supplies 1,844 of the 3,218 flower products in the report, at a median of €4.19 a gram, 20 cents above the overall median. Portuguese and North Macedonian flower sit at €3.99. German and Czech flower are the dearest of the main origins, at €4.83 and €4.85, though the products being compared differ. Since August, identical products fell for all five main origins, from 14.2% for North Macedonia to 3.6% for Germany.",
+    "New listings are not bringing in higher prices. The 425 products Grammpreis recorded for the first time in November had a median of €3.98 a gram and 26% THC. Of the 376 with a price on 30 November, 55% came from Canada and 15% from Portugal, with Germany and Thailand at 4% each, from 55 manufacturers led by Remexian Pharma, Cansativa and DEMECAN.",
+    "## Import volumes keep rising",
+    "Krautinvest's figures show 159.1 tonnes imported in the first half of 2026, 75.7 tonnes of it from Canada. On our arithmetic, BfArM's new 346.4-tonne estimate implies about 187 tonnes in the second half, an average of roughly 94 tonnes a quarter, slightly above the second-quarter record. BfArM expects domestic production of just 13.7 tonnes this year, so imports would be about 25 times German output.",
+    "Upstream prices are falling too. Market analyst Arnau Valdovinos, cited by Krautinvest, put the wholesale price of Canadian exports to Germany at €1,760 a kilogram, 15% lower than a year earlier, and read it as a sign of stock-building and discounting. On a rough comparison of different product mixes, the pharmacy median is a little over twice the declared Canadian export price.",
+    "BfArM's reporting is slow. It took five months after the second quarter ended to update those figures, and third-quarter data were still not public two months after the quarter closed, Krautinvest noted. BfArM revised its first-quarter figure up 33.7% to 67.6 tonnes in August, citing late reports from importers.",
+    "## What to watch",
+    "Watch for BfArM's third-quarter import figures, Grammpreis's December report and the progress of the health ministry's proposal to tighten the Medical Cannabis Act, which it has justified by pointing to rising imports. For Canadian exporters, Israel's new provisional duties could push more product toward Germany just as prices there fall."
+  ],
+  "sources": [
+    {
+      "name": "MMJDaily: German pharmacy price for medical cannabis flower drops below €4 per gram (4 December 2026)",
+      "url": "https://www.mmjdaily.com/article/9899756/german-pharmacy-price-for-medical-cannabis-flower-drops-below-eur4-per-gram/"
+    },
+    {
+      "name": "Grammpreis (pharmacy price tracker)",
+      "url": "https://grammpreis.de"
+    },
+    {
+      "name": "Krautinvest: BfArM erwartet 2026 346,4 Tonnen Cannabis-Importe (4 December 2026)",
+      "url": "https://krautinvest.de/bfarm-erwartet-2026-3464-tonnen-cannabis-importe/"
+    },
+    {
+      "name": "MetaFlora News: Germany imported a record 91.8 tonnes in Q2 2026 (3 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/03/germany-medical-cannabis-imports-record-91-8-tonnes-q2-2026-bfarm/"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "vals": [
+      0.9,
+      0.85,
+      0.75,
+      0.6,
+      0.5,
+      0.4
+    ],
+    "big": "€3.99",
+    "label": "Median German pharmacy price per gram, November"
+  },
+  "banner": {
+    "title": "German Flower Drops Below €4",
+    "highlight": [
+      "€4"
+    ],
+    "sub": "Pharmacy median hits €3.99 a gram as imports climb",
+    "divider": "Europe desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "Down from €4.79 in August"
+      },
+      {
+        "icon": "globe",
+        "text": "346.4 t imports expected"
+      },
+      {
+        "icon": "leaf",
+        "text": "Canada: 1,844 products"
+      }
+    ],
+    "corner": [
+      "GERMANY",
+      "PRICES",
+      "PHARMACY",
+      "IMPORTS"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Germany",
+    "Medical cannabis",
+    "Canada",
+    "Exports",
+    "Market data",
+    "Europe"
+  ],
+  "image_prompt": "Premium product still life: an amber pharmacy dispensing jar of cannabis flower beside a small stack of euro coins on a white pharmacy counter, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A pharmacy jar of cannabis flower next to a short stack of euro coins."
+}

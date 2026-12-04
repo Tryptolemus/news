@@ -1,0 +1,102 @@
+{
+  "id": "chicago-atlantic-acquires-cannabis-benchmarks-wholesale-price-index-capi",
+  "edition": "2026-12-04-pm",
+  "rank": 8,
+  "published": "2026-12-04T18:13:00+02:00",
+  "cat": "Markets",
+  "headline": "Chicago Atlantic buys Cannabis Benchmarks, the wholesale price index",
+  "dek": "Lender Chicago Atlantic bought Cannabis Benchmarks from New Leaf Data Services; its U.S. Spot Index becomes the Chicago Atlantic Cannabis Price Index (CAPI).",
+  "key_points": [
+    "Chicago Atlantic Data Services bought the assets of Cannabis Benchmarks from New Leaf Data Services, announced on 2 December; terms were not disclosed.",
+    "The U.S. Spot Index, the industry's main wholesale flower benchmark, is renamed CAPI and becomes the platform's flagship.",
+    "New Leaf founder Jonathan Rubin says Hemp Benchmarks was also sold, and the methodology, contributor network and subscriptions carry on unchanged.",
+    "A lender with more than $4.4 billion in closed credit facilities now owns the price series many lenders and investors use to value cannabis."
+  ],
+  "body": [
+    "The most widely cited source of US wholesale cannabis prices has a new owner. Chicago Atlantic Data Services, an arm of the private lender Chicago Atlantic, which lends to cannabis companies, said on 2 December that it had acquired the assets of Cannabis Benchmarks from New Leaf Data Services. The service is now called Chicago Atlantic Cannabis Benchmarks. Financial terms were not disclosed.",
+    "The flagship U.S. Spot Index, a weekly national price for a pound of wholesale flower, will be renamed the Chicago Atlantic Cannabis Price Index, or CAPI. (Chicago Atlantic's press release calls it the Chicago Atlantic Cannabis Wholesale Price Index; New Leaf's note to clients uses the shorter name. Both use CAPI.)",
+    "## What changes hands",
+    "In a note to subscribers posted by Cannabis Law Report, New Leaf's Jonathan Rubin said Chicago Atlantic had bought both Cannabis Benchmarks and Hemp Benchmarks, which become Chicago Atlantic Cannabis Benchmarks and Chicago Atlantic Hemp Benchmarks. He said the wholesale cannabis and hemp spot price series would continue, along with the methodology, the Price Contributor Network, report subscriptions and data licences, and that clients need take no action. Rubin said he would stay involved during the transition.",
+    "Cannabis Benchmarks launched its spot price benchmarks in April 2015 and covers wholesale flower in 22 markets, according to its published methodology as summarised by MyCannabis. It does not track retail prices. The national index is a weekly pre-tax price paid to growers and wholesalers for a pound of generic flower, with THC and CBD potency standardised. Prices come from field reporters, contributor network members and partners such as brokers and marketplaces; when a benchmark has fewer than 60 completed trades, midpoints of bids and offers are added.",
+    "## Why a lender wants the index",
+    "Chicago Atlantic says it has closed more than $4.4 billion in credit facilities since it was founded and employs over 110 people in Chicago, Miami, New York and London. Managing partner Peter Sack said reliable, independent pricing data is foundational to a maturing industry and that the firm would bring institutional analytics to the platform.",
+    "For a lender, wholesale price data is not a side business. Cultivators' revenue, inventory values and loan covenants all move with the wholesale price of flower. Owning the reference series gives Chicago Atlantic direct insight into the market it lends into, and a product it can sell to operators, investors and other lenders.",
+    "> When a lender to the market owns the price index, the index's methodology becomes part of the credit story.",
+    "## The independence question",
+    "That is also the deal's main open question. Benchmarks are trusted because users believe the publisher has no stake in where the number lands. Chicago Atlantic's own release stresses independence and transparency, and New Leaf says the methodology and contributor network continue. Users will want to see how that is protected now that the owner is also a creditor to companies whose finances depend on wholesale prices: for example, published governance, a separation between the data unit and the lending business, and a clear process for changing the methodology.",
+    "## A market under price pressure",
+    "The deal lands when wholesale prices are a live concern. Equipment suppliers at MJBizCon in Las Vegas this week described growers who face declining wholesale prices, take longer to decide on purchases and favour retrofits over new square footage, MMJDaily reported. Abroad, Canadian flower is meeting falling prices in Germany and new duties in Israel. Reliable price data matters more in a falling market, for borrowers and lenders alike.",
+    "## What to watch",
+    "Watch for the first CAPI publication under the new name, any changes to methodology documents or governance disclosures, and whether Chicago Atlantic bundles the data with its lending business. For hemp, watch whether Hemp Benchmarks' price series reflects the 11 December federal product cap."
+  ],
+  "sources": [
+    {
+      "name": "Business Wire: Chicago Atlantic acquires Cannabis Benchmarks (2 December 2026)",
+      "url": "https://www.businesswire.com/news/home/20261202858888/en/Chicago-Atlantic-Acquires-Cannabis-Benchmarks-Becoming-New-Steward-of-Industrys-Leading-Wholesale-Price-Data-and-Analytics"
+    },
+    {
+      "name": "Chicago Atlantic: Press releases",
+      "url": "https://www.chicagoatlantic.com/type/press-releases/"
+    },
+    {
+      "name": "Cannabis Law Report: Chicago Atlantic buys Cannabis Benchmarks and Hemp Benchmarks",
+      "url": "https://cannabislaw.report/chicago-atlantic-buys-cannabis-benchmarks-and-hemp-benchmarks-from-new-leaf-data/"
+    },
+    {
+      "name": "MyCannabis: Chicago Atlantic buys Cannabis Benchmarks and sets new index name",
+      "url": "https://www.mycannabis.com/es/chicago-atlantic-buys-cannabis-benchmarks-and-sets-new-index-name/"
+    },
+    {
+      "name": "Cannabis Benchmarks",
+      "url": "https://www.cannabisbenchmarks.com"
+    },
+    {
+      "name": "MMJDaily: MJBizCon 26, growers still willing to invest (3 December 2026)",
+      "url": "https://www.mmjdaily.com/article/9899293/mjbizcon-26-growers-are-still-willing-to-invest-when-there-s-a-clear-financial-benefit/"
+    }
+  ],
+  "visual": {
+    "motif": "merge",
+    "a": "CA",
+    "b": "CB",
+    "big": "22",
+    "label": "Wholesale markets covered by Cannabis Benchmarks"
+  },
+  "banner": {
+    "title": "Lender Buys Price Index",
+    "highlight": [
+      "Price Index"
+    ],
+    "sub": "Chicago Atlantic takes over Cannabis Benchmarks",
+    "divider": "Markets desk",
+    "points": [
+      {
+        "icon": "handshake",
+        "text": "Terms not disclosed"
+      },
+      {
+        "icon": "chart",
+        "text": "Spot Index renamed CAPI"
+      },
+      {
+        "icon": "leaf",
+        "text": "Hemp Benchmarks included"
+      }
+    ],
+    "corner": [
+      "MARKETS",
+      "PRICES",
+      "DATA",
+      "M&A"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Market data",
+    "M&A",
+    "Cannabis banking",
+    "Hemp"
+  ],
+  "image_prompt": "Premium product still life: a vacuum-sealed one-pound bag of cannabis flower on a polished steel trading-floor desk beside a small brass balance scale, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A sealed pound of cannabis flower beside a brass balance scale on a steel desk."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "iarc-cannabis-smoking-probably-carcinogenic-group-2a-lancet-oncology",
+  "edition": "2026-12-04-pm",
+  "rank": 2,
+  "published": "2026-12-04T18:13:00+02:00",
+  "cat": "Science",
+  "headline": "WHO cancer agency IARC rates cannabis smoking 'probably carcinogenic'",
+  "dek": "IARC put cannabis smoking in Group 2A on 4 December, citing limited evidence on testicular cancer and strong evidence on inflammation. Vapes were not assessed.",
+  "key_points": [
+    "The International Agency for Research on Cancer classified cannabis smoking as probably carcinogenic to humans (Group 2A), its second-highest category, in The Lancet Oncology on 4 December.",
+    "The human evidence was rated limited and concerned only testicular germ cell tumours; evidence for lung, head and neck and all other cancers was rated inadequate.",
+    "Cannabis smoked with tobacco falls under Group 1, carcinogenic to humans, because tobacco smoking already sits there.",
+    "Edibles, vaping, oils, extracts and synthetic cannabinoids were outside the review, and IARC stresses the label measures hazard, not risk."
+  ],
+  "body": [
+    "The World Health Organization's cancer research agency has classified cannabis smoking as \"probably carcinogenic to humans\". The International Agency for Research on Cancer (IARC) published the conclusion of its Monographs meeting 143 in The Lancet Oncology on Friday, 4 December. Cannabis smoking now sits in Group 2A, the second-highest of IARC's four evidence groups.",
+    "The ruling is narrower than the headline suggests. It covers burning and inhaling minimally processed plant material, meaning dried flower and resin smoked in joints, pipes or water pipes, whatever its THC content or legal status. It does not cover edibles, vaping, oils, extracts or synthetic cannabinoids, which the working group did not assess. And the human evidence that tipped the decision concerns one cancer: testicular germ cell tumours.",
+    "## How IARC reached Group 2A",
+    "According to IARC's press release, a working group of 20 experts from 10 countries, including one invited specialist, met in Lyon from 3 to 10 November. (IARC's separate question-and-answer document gives the number as 21.) The group rated the evidence in humans as limited, the evidence in experimental animals as inadequate, and the mechanistic evidence as strong.",
+    "Group 2A can be reached in several ways. In this case it came from the combination of limited human evidence with strong mechanistic evidence. IARC said there was consistent evidence that cannabis smoking causes chronic inflammation in people, supported by laboratory work, and consistent evidence of immune suppression in experimental systems, supported by studies of human samples. It described the evidence for genotoxicity, epigenetic change and oxidative stress as suggestive.",
+    "The testicular cancer finding rests on five studies, according to the Q&A: one prospective cohort of Swedish military conscripts and four case-control studies, one recent study from France and three from the United States. All reported higher risk among people who smoked cannabis more often or for longer. IARC noted that in the case-control studies, use was recorded after diagnosis. For lung cancer, head and neck cancer and every other cancer type reviewed, the evidence was rated inadequate, meaning it could not support a conclusion either way. Evidence on parents' cannabis smoking and childhood cancer was also judged inadequate.",
+    "> The classification is about the smoke, not the plant. That distinction is now a regulatory fact, not a marketing line.",
+    "## Tobacco mixes are Group 1",
+    "IARC drew a hard line on mixing. Because tobacco smoking in any form has been in Group 1 since IARC's 2009 review, cannabis smoked together with tobacco \"must be considered\" carcinogenic to humans. That matters most in Europe, where spliffs mixed with tobacco are common. In Germany, 9.8% of adults aged 18 to 64 reported past-year cannabis use in 2024, up from 8.8% in 2021 and 4.5% in 2012, according to the national addiction survey cited by Deutschlandfunk.",
+    "IARC said that among people who use cannabis, more than 70% report smoking it in nearly every country with data, and that past-year use ranges from about 1% to roughly 30% of adults depending on the country. Cannabis smoke contains thousands of chemicals, several already classified in Group 1.",
+    "## Hazard, not risk",
+    "IARC is explicit that its groups describe the strength of evidence that something can cause cancer, not how likely cancer is at a given level of use. Group 2A already includes very different exposures: Deutschlandfunk listed glyphosate, acrylamide, wood smoke, night-shift work and red meat among its members. The agency gave no estimate of how much cancer risk cannabis smoking adds.",
+    "The Q&A also addresses medical use directly. The classification applies to smoking regardless of why someone uses cannabis, and IARC notes that several medical and public health bodies already discourage smoking as a way of taking medical cannabis.",
+    "## What it means for the market",
+    "For operators, the most practical effect is on product format. Flower and pre-rolls are the products covered by the finding. Edibles, beverages, tinctures and vaporised products were not evaluated, so the classification gives regulators and health agencies a new reference point for combustion specifically. Expect it to be cited in debates over warning labels, smoking in public places, consumption lounges and medical flower, including in Germany, where flower dominates medical imports.",
+    "The full scientific assessment will appear as Volume 143 of the IARC Monographs, which IARC expects to publish 12 to 16 months after the November meeting.",
+    "## What to watch",
+    "Watch for responses from national health agencies and cannabis regulators, especially those that write product warnings, and for industry groups that may challenge how the testicular cancer studies were weighed. The full Volume 143, due in late 2027 or early 2028 on IARC's timetable, will set out the study-by-study reasoning."
+  ],
+  "sources": [
+    {
+      "name": "IARC: Press release No. 390, cannabis smoking evaluation (4 December 2026)",
+      "url": "https://www.iarc.who.int/wp-content/uploads/2026/11/pr390_E.pdf"
+    },
+    {
+      "name": "IARC: Volume 143 questions and answers",
+      "url": "https://www.iarc.who.int/wp-content/uploads/2026/11/QA-Mono-Vol143.pdf"
+    },
+    {
+      "name": "IARC: Monographs evaluation of cannabis smoking",
+      "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking/"
+    },
+    {
+      "name": "Samet JM et al. Carcinogenicity of cannabis smoking. Lancet Oncology (DOI)",
+      "url": "https://doi.org/10.1016/S1470-2045(26)00669-8"
+    },
+    {
+      "name": "Deutschlandfunk: Cannabis wahrscheinlich krebserregend (4 December 2026)",
+      "url": "https://www.deutschlandfunk.de/cannabis-wahrscheinlich-krebserregend-100.html"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "2A",
+    "label": "IARC group: probably carcinogenic to humans"
+  },
+  "banner": {
+    "title": "IARC Flags Cannabis Smoking",
+    "highlight": [
+      "Smoking"
+    ],
+    "sub": "Rated probably carcinogenic; edibles and vapes not assessed",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Group 2A classification"
+      },
+      {
+        "icon": "doc",
+        "text": "Limited human evidence"
+      },
+      {
+        "icon": "shield",
+        "text": "With tobacco: Group 1"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "CANCER",
+      "SMOKE",
+      "IARC"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Product safety",
+    "Medical cannabis",
+    "Germany"
+  ],
+  "image_prompt": "Premium product still life: a heavy glass ashtray holding a single unlit pre-rolled cone beside a clear laboratory petri dish on a dark slate surface, thin wisp of smoke rising, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "An unlit pre-roll in a glass ashtray beside a laboratory petri dish.",
+  "x_post": "WHO's cancer agency IARC now rates cannabis smoking 'probably carcinogenic' (Group 2A). The human evidence is limited and concerns testicular cancer. Edibles and vapes were not assessed. With tobacco: Group 1."
+}

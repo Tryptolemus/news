@@ -1,0 +1,103 @@
+{
+  "id": "usda-weighs-extending-dea-registered-lab-hemp-testing-deadline-31-december",
+  "edition": "2026-12-04-pm",
+  "rank": 6,
+  "published": "2026-12-04T18:13:00+02:00",
+  "cat": "Hemp",
+  "headline": "USDA weighs another delay to DEA lab rule for hemp testing",
+  "dek": "USDA says it is reviewing whether to extend its 31 December deadline for hemp to be tested only at DEA-registered labs, a rule first delayed in February 2020.",
+  "key_points": [
+    "USDA's Agricultural Marketing Service told The Marijuana Herald on 4 December it is reviewing whether to extend the deadline for hemp compliance testing at DEA-registered laboratories.",
+    "Current guidance lets growers use labs without DEA registration until 31 December 2026; enforcement would start on 1 January 2027.",
+    "USDA has extended the deadline in December 2023, November 2024 and December 2025, each time citing too few registered labs.",
+    "The lab rule is separate from the 11 December hemp product cap, which an extension would not delay."
+  ],
+  "body": [
+    "The U.S. Department of Agriculture is considering another delay to a rule that would require all federally regulated hemp to be tested at laboratories registered with the Drug Enforcement Administration. A spokesperson for USDA's Agricultural Marketing Service (AMS) told The Marijuana Herald on 4 December that the department \"is currently reviewing the option to extend the deadline\", and that it would post a stakeholder notice on the AMS website once it decides.",
+    "Under current USDA guidance, growers can use labs that are not DEA-registered until 31 December 2026. If nothing changes, enforcement starts on 1 January 2027, and any lab without DEA registration could no longer run the pre-harvest THC tests that decide whether a crop is legal hemp.",
+    "## A rule on hold for years",
+    "The requirement is written into USDA's hemp regulations at 7 CFR 990.3, which say that after 31 December 2022, states and tribes must require that only DEA-registered labs conduct compliance testing, Hemp Law Watch noted. It has never been enforced. USDA first announced a delay in February 2020, The Marijuana Herald reported, and has issued notices since then on 19 December 2023, 14 November 2024 and 23 December 2025.",
+    "Each extension gave the same reason. In its December 2025 notice, USDA said there was not enough DEA-registered testing capacity and that labs had reported delays in completing DEA registration, citing feedback from state and tribal governments and third-party labs. It let growers keep using unregistered labs through the 2026 season, provided they meet every other testing requirement.",
+    "> A safety rule that has been postponed every year since 2020 is less a deadline than a measure of how slowly the DEA registers labs.",
+    "## What the testing rule does",
+    "Federal rules require a sampling agent, not the grower, to collect samples within 30 days before the expected harvest. The test must account for THCA converting to THC and report total THC on a dry-weight basis. A result above the legal limit is conclusive evidence that the lot is out of compliance, and it must be destroyed or remediated. Labs file results through USDA's Hemp eManagement Platform.",
+    "The DEA registration requirement adds a federal registration on top of those standards; USDA directs labs to the DEA's Diversion Control Division to apply. For growers, the practical risk of enforcement on 1 January is a shortage of eligible labs in the weeks before the 2027 planting and harvest calendar starts.",
+    "## Separate from the 11 December change",
+    "USDA's lab rule should not be confused with the change Congress made to the definition of hemp, which takes effect on 11 December and caps finished hemp products at 0.4 milligrams of total THC per container. The Marijuana Herald noted that an extension of the lab deadline would not delay that change. The two rules work at different points: the lab rule governs how plants are tested in the field, and the new definition governs which finished products count as hemp at all.",
+    "Together, though, they pile on hemp growers at the same moment. Farmers in 13 states wrote to Congress on 1 December saying they need to know there will be buyers before they plant, MMJDaily reported. A grower facing a collapse in demand for THC products would also face a narrower list of labs if USDA lets the deadline pass.",
+    "## What to watch",
+    "Watch the AMS hemp pages for a stakeholder notice before 31 December. In each of the last three years USDA announced the extension in November or December. If it does not extend, watch for state hemp programmes to publish lists of DEA-registered labs, and for DEA registration numbers to become a selling point for testing companies."
+  ],
+  "sources": [
+    {
+      "name": "The Marijuana Herald: USDA considering extending December 31 hemp testing deadline (4 December 2026)",
+      "url": "https://themarijuanaherald.com/2026/12/usda-hemp-deadline/"
+    },
+    {
+      "name": "USDA AMS: USDA extends enforcement deadline for DEA-registered lab testing (23 December 2025)",
+      "url": "https://www.ams.usda.gov/content/usda-extends-enforcement-deadline-hemp-be-tested-dea-registered-laboratories-2"
+    },
+    {
+      "name": "USDA AMS: Information for hemp testing laboratories",
+      "url": "https://www.ams.usda.gov/rules-regulations/hemp/information-laboratories"
+    },
+    {
+      "name": "Hemp Law Watch: USDA set to enforce DEA-registered lab rule from 1 January",
+      "url": "https://hemplawwatch.com/article/6afb6571542560da83df3a6c"
+    },
+    {
+      "name": "MMJDaily: Farmers, veterans and hemp businesses urge Congress to regulate",
+      "url": "https://www.mmjdaily.com/article/9899694/farmers-veterans-and-hemp-businesses-urge-congress-to-regulate-not-eliminate-hemp/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "USDA",
+    "sub": "LAB RULE",
+    "big": "31 Dec",
+    "label": "End of USDA's current lab-rule enforcement delay"
+  },
+  "banner": {
+    "title": "USDA Eyes Lab Rule Delay",
+    "highlight": [
+      "Lab Rule"
+    ],
+    "sub": "Hemp may still use non-DEA labs if USDA extends",
+    "divider": "Hemp desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Deadline 31 December"
+      },
+      {
+        "icon": "doc",
+        "text": "Delayed since 2020"
+      },
+      {
+        "icon": "leaf",
+        "text": "Separate from 11 Dec cap"
+      }
+    ],
+    "corner": [
+      "HEMP",
+      "USDA",
+      "LABS",
+      "TESTING"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-31",
+      "text": "USDA's enforcement delay on DEA-registered hemp testing labs ends unless extended"
+    }
+  ],
+  "tags": [
+    "USDA",
+    "Hemp",
+    "DEA",
+    "Testing",
+    "Total THC"
+  ],
+  "image_prompt": "Premium product still life: a row of clear sample bags holding green hemp leaves and seed heads beside a laboratory test tube rack on a white bench, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "Bags of hemp samples beside a rack of laboratory test tubes."
+}

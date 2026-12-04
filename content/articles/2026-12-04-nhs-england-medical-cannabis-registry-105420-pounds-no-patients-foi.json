@@ -1,0 +1,90 @@
+{
+  "id": "nhs-england-medical-cannabis-registry-105420-pounds-no-patients-foi",
+  "edition": "2026-12-04-pm",
+  "rank": 7,
+  "published": "2026-12-04T18:13:00+02:00",
+  "cat": "Europe",
+  "headline": "UK: NHS England paid £105,420 for a cannabis registry with no patients",
+  "dek": "FOI replies show NHS England paid £105,420 since 2023 for a medical cannabis registry that has never recorded a patient, and is weighing closing it.",
+  "key_points": [
+    "NHS England paid £105,420 over three financial years for a medical cannabis patient registry, and forecasts another £35,210 for 2026/27, according to FOI replies reported by Leafie on 3 December.",
+    "NHS England confirmed in October that no patients had been entered; an internal 2025 briefing says nobody has been allowed to submit data.",
+    "The registry was set up in April 2021 to collect evidence on prescribed cannabis, and has no route for private clinics, where most prescribing happens.",
+    "An internal briefing recommends deciding whether to close it, as the drugs advisory council prepares a review of the 2018 law due by the end of 2026."
+  ],
+  "body": [
+    "The NHS in England has paid for a medical cannabis patient registry for more than five years without recording a single patient in it. Freedom of information replies to campaigner Lara Smith show NHS England paid £105,420 over three financial years, and expects to spend another £35,210 this year, Leafie reported on 3 December. NHS England told her in October: \"There are no individual patients entered onto the registry.\"",
+    "The registry was meant to help judge the 2018 law change that allowed cannabis medicines to be prescribed, by collecting consistent records of prescribing and patient outcomes. Instead, the only structured records come from separate registries that some private providers built for themselves, as the internal briefing notes.",
+    "## Where the money went",
+    "According to the FOI response, NHS England paid £35,000 in 2023/24 and £35,210 in each of 2024/25 and 2025/26, all to the Arden and Greater East Midlands Commissioning Support Unit, which was commissioned to build and run the registry. A further £35,210 is forecast for 2026/27 as internal NHS England spending. The reply gave no figures for the registry's first two years. On our arithmetic, the known and forecast spending together comes to £140,630.",
+    "The registry was set up in April 2021 to cover patients prescribed cannabis medicines in the NHS, including licensed products such as Sativex and Epidyolex as well as unlicensed ones. A December 2022 letter to NHS trusts said reporting had been mandatory under direct commissioning contracts since April 2022 and asked clinicians to start making entries.",
+    "## Why nothing was recorded",
+    "An internal NHS England briefing from July 2025, released with the October reply, gives the reason. It records 84 pending requests for user access, all from the NHS in England, and says an operational problem prevented data collection. A proposed public statement in the briefing said no one had been permitted to submit to the registry to date, and the document warned of an ongoing reputational risk.",
+    "The briefing says the absence of data was not known until May 2025. But Cannabis Health reported in February 2023 that an earlier FOI reply had already confirmed no patients were enrolled.",
+    "> A registry that has never been allowed to take a record cannot be the reason there is not enough evidence.",
+    "## The private market is missing entirely",
+    "Most medical cannabis in the UK is prescribed privately, which the internal briefing acknowledges. In its response to the Advisory Council on the Misuse of Drugs (ACMD), the government accepted a recommendation to support the registry, and in 2022 NHS England announced work on how to capture private prescriptions. Asked for any reports, decisions or plans arising from that work, NHS England told Smith it held no such information, and said in October that \"no mechanism was ever established\" for private providers to contribute.",
+    "The private market has kept growing without it. Boots launched a high-street medical cannabis prescribing service in November, as we reported on 16 November. Private clinic registries exist, but the briefing flags unresolved questions over data sharing and who would pay for a combined system.",
+    "## Closure under review",
+    "The July 2025 briefing recommends that officials decide whether to close the registry, citing very limited NHS prescribing of unlicensed cannabis products, thin evidence on their quality, safety and value, and the fact that licensed medicines already have safety monitoring. In October, NHS England said the registry's future remained under review in light of NHS England's own proposed abolition, and that no decision had been taken.",
+    "Smith, a former paediatric nurse who pays about £600 a month for prescribed cannabis, says she was repeatedly told there was not enough evidence for NHS funding. She has started a parliamentary petition calling for the registry to work and to include private prescriptions.",
+    "## What to watch",
+    "The ACMD is reviewing whether the 2018 rescheduling worked and whether it had unintended effects, with its report expected by the end of 2026. The council had asked for an update on the registry as part of that review. Watch whether the report addresses the missing data, whether NHS England closes or relaunches the registry, and whether the petition reaches the thresholds for a government response or a debate."
+  ],
+  "sources": [
+    {
+      "name": "Leafie: The NHS spent more than £105,000 on a cannabis registry it hasn't used (3 December 2026)",
+      "url": "https://www.leafie.co.uk/cannabis/nhs-cannabis-registry-hasnt-used/"
+    },
+    {
+      "name": "Marijuana Moment: Newsletter, 4 December 2026",
+      "url": "https://www.marijuanamoment.net/cannabis-companies-should-withdraw-dea-applications-industry-group-says-newsletter-december-4-2026"
+    },
+    {
+      "name": "MetaFlora News: Boots launches SureLeaf medical cannabis service (16 November 2026)",
+      "url": "https://news.metaflora.xyz/2026/11/16/boots-sureleaf-medical-cannabis-uk/"
+    }
+  ],
+  "visual": {
+    "motif": "leaf",
+    "big": "£105K",
+    "label": "NHS England paid for a registry with no patients"
+  },
+  "banner": {
+    "title": "NHS Registry Has No Patients",
+    "highlight": [
+      "No Patients"
+    ],
+    "sub": "£105,420 paid since 2023 for an unused cannabis registry",
+    "divider": "Europe desk",
+    "points": [
+      {
+        "icon": "coin",
+        "text": "£35,210 forecast this year"
+      },
+      {
+        "icon": "doc",
+        "text": "84 access requests stuck"
+      },
+      {
+        "icon": "shield",
+        "text": "Closure under review"
+      }
+    ],
+    "corner": [
+      "UK",
+      "NHS",
+      "MEDICAL",
+      "DATA"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "United Kingdom",
+    "Medical cannabis",
+    "Research",
+    "Europe"
+  ],
+  "image_prompt": "Premium product still life: an empty open hardback ledger with blank pages beside a single amber prescription bottle of cannabis oil on a white desk, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A blank open ledger beside an amber bottle of cannabis oil."
+}
