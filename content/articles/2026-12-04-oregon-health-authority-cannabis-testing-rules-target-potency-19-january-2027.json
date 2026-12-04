@@ -1,0 +1,104 @@
+{
+  "id": "oregon-health-authority-cannabis-testing-rules-target-potency-19-january-2027",
+  "edition": "2026-12-04-am",
+  "rank": 2,
+  "published": "2026-12-04T06:12:00+02:00",
+  "cat": "States",
+  "headline": "Oregon tightens cannabis testing rules from 19 January 2027",
+  "dek": "Oregon Health Authority order PH 38-2026 lets producers retest off-target potency, ends a 10% cushion over THC caps and bans lab data tricks from 19 January.",
+  "key_points": [
+    "The Oregon Health Authority approved permanent order PH 38-2026 on 1 December and filed it on 2 December; it amends 22 testing and lab rules and takes effect on 19 January 2027.",
+    "Producers may declare a target potency before sampling and request reanalysis when results miss it by more than 10%, but must first investigate and document the gap.",
+    "A batch now fails if any single sample breaks the THC package limit or any contaminant action limit, closing the old 10% allowance over the cap.",
+    "Labs must adopt written bans on data falsification and audit-trail tampering, and new report requirements follow on 1 March 2027."
+  ],
+  "body": [
+    "Oregon has finished rewriting how cannabis is tested before it reaches shelves. The Oregon Health Authority (OHA) approved a permanent administrative order on 1 December 2026 and filed it with the Secretary of State on 2 December. Order PH 38-2026, filed under the caption \"Marijuana, hemp, and psilocybin testing\", amends 22 rules across the state's cannabis testing and laboratory accreditation chapters and takes effect on 19 January 2027.",
+    "The order gives producers one new tool and takes away one old margin. Businesses will be able to set a target potency for a product and ask for a retest when lab results come in well off that target. At the same time, a batch will fail if any single sample goes over the THC limit allowed in a package, without the 10% cushion the old rule allowed. Labs face new written rules against data manipulation. The changes were first proposed in a notice filed on 30 September.",
+    "## Target potency and the right to a retest",
+    "The headline change for manufacturers is a new, optional \"target potency\". According to the order, the business must give the lab the weight or mass of every serving size the product is meant to have when it orders a test, and may add the potency it intends each product to carry. The Marijuana Herald, summarising the final rules, reports that if results differ from that target by more than 10%, the business may ask for reanalysis, provided the product otherwise meets potency requirements.",
+    "The retest is not free of conditions. Before asking for one, a manufacturer must investigate the discrepancy and document what it found and what it changed, and keep that record available for regulators. The order also requires that enough sample be taken at the start to cover any reanalysis that may later be requested.",
+    "For edible and vape makers, this is a practical fix. An off-target potency result can force relabelling or a failed batch even when the cause is sampling variation rather than a bad product. The new process gives operators a documented path to challenge a single result instead of absorbing the loss.",
+    "## No more cushion over the THC cap",
+    "The trade-off sits in OAR 333-007-0430. Under the current wording, a process lot fails potency testing when a sample exceeds the package concentration limits set by the Oregon Liquor and Cannabis Commission (OLCC) by more than 10%. The amended rule, according to the order's summary, fails a lot if any sample increment exceeds the maximum concentration permitted in a package. The 10% allowance goes.",
+    "The same \"any sample\" logic now runs through the contaminant rules. A product fails if a pesticide, solvent, heavy metal or mycotoxin is detected at or above its action limit in any sample, including duplicate and replicate samples. The order also says that trailing zeros in action limits count as significant figures, a technical change that removes room for rounding a borderline result into a pass.",
+    "> Oregon is trading a softer potency test for a harder ceiling: producers get a retest, labs and THC caps lose their wiggle room.",
+    "## Rules for the labs",
+    "Laboratories get the most new paperwork. The order adds a list of prohibited activities during testing and requires labs to train staff on them as part of data-integrity training. The Marijuana Herald lists the conduct covered: falsifying data, improperly manipulating equipment or software, disabling electronic audit functions and hiding analytical problems. Labs must also follow new steps when they find an error after reporting a result that requires correcting the state's Cannabis Tracking System.",
+    "Test reports will change too. The order adds required items such as a clear statement of compliance, how averaged potency is reported for flower, and the relative percent difference and relative standard deviation of primary, duplicate and replicate samples. According to the Herald, those reporting requirements, including flagging failed tests on the first page of a report, start on 1 March 2027.",
+    "## Why now",
+    "The rewrite lands after a hard autumn for Oregon testing. As we reported on 24 November, the OLCC ordered a recall of vapes and edibles made with extract that later tested positive for the pesticide bifenthrin. Several batches had passed their first compliance tests and failed on retest; by our count the recall list covered 8,108 package tags and 464 retail locations. The new order does not mention that recall, and it was proposed weeks before it, but it addresses the same weak points: single passing results, duplicate samples and how labs handle errors after a result is in the system.",
+    "## What it means for operators",
+    "Manufacturers should expect to send serving-size data with every product test order and decide whether to declare a target potency. Products formulated close to the package THC limit will have less room, because one hot sample now fails the lot. Processors that rely on labs with weak quality systems face more retests and more failed batches as labs tighten their own controls. Labs will need written policies and training records in place before 19 January.",
+    "## What to watch",
+    "The rules take effect on 19 January 2027, and the extra lab reporting duties follow on 1 March 2027. Watch how often producers use the new reanalysis route, and whether failure rates rise once the 10% potency cushion is gone. The OLCC enforces package concentration limits, so any change to its own limits in OAR chapter 845 would now feed straight into the testing pass line."
+  ],
+  "sources": [
+    {
+      "name": "Oregon Health Authority: Permanent Administrative Order PH 38-2026 (tracked changes, filed 2 December 2026)",
+      "url": "https://www.oregon.gov/oha/PH/DISEASESCONDITIONS/CHRONICDISEASE/MEDICALMARIJUANAPROGRAM/Documents/rules/PH_38-2026TrackedChanges.pdf"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/oregon-finalizes-new-marijuana-testing-regulations-effective-january-19/"
+    },
+    {
+      "name": "MetaFlora News: Oregon recalls cannabis vapes and edibles over bifenthrin pesticide (24 November 2026)",
+      "url": "https://news.metaflora.xyz/2026/11/24/oregon-olcc-bifenthrin-recall-vapes-edibles-464-stores/"
+    }
+  ],
+  "visual": {
+    "motif": "calendar",
+    "mon": "JAN",
+    "day": "19",
+    "big": "10%",
+    "label": "THC cushion removed from Oregon's potency test"
+  },
+  "banner": {
+    "title": "Oregon Tightens Cannabis Testing",
+    "highlight": [
+      "Testing"
+    ],
+    "sub": "OHA order PH 38-2026 takes effect 19 January 2027",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Retest off-target potency"
+      },
+      {
+        "icon": "shield",
+        "text": "No 10% cushion over THC cap"
+      },
+      {
+        "icon": "doc",
+        "text": "Lab data rules from 1 March"
+      }
+    ],
+    "corner": [
+      "OREGON",
+      "TESTING",
+      "LABS",
+      "RULES"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-19",
+      "text": "Oregon's revised cannabis testing rules (order PH 38-2026) take effect"
+    },
+    {
+      "date": "2027-03-01",
+      "text": "New Oregon lab report requirements start"
+    }
+  ],
+  "tags": [
+    "Oregon",
+    "Testing",
+    "Product safety",
+    "Licensing"
+  ],
+  "image_prompt": "Premium product still life: a row of clear glass laboratory test vials with amber cannabis extract in a chrome rack beside a single green cannabis leaf on a white lab bench, cool studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "Glass test vials of cannabis extract in a lab rack beside a cannabis leaf.",
+  "x_post": "Oregon just rewrote its cannabis testing rules. From 19 January, producers can retest off-target potency, but one hot sample over the THC cap fails the whole lot. The old 10% cushion is gone."
+}
