@@ -1,0 +1,106 @@
+{
+  "id": "terrascend-280e-tax-refund-lawsuit-doj-extension-4-january-2027",
+  "rank": 4,
+  "cat": "Federal",
+  "headline": "TerrAscend 280E tax refund case slips to 4 January 2027 after DOJ delay",
+  "dek": "The Justice Department took an automatic extension in its suit to recover an $8.36 million refund TerrAscend got after reclaiming 280E deductions.",
+  "key_points": [
+    "The Justice Department invoked an automatic extension on 2 December, moving the motion day in United States v. TerrAscend USA to 4 January 2027.",
+    "The government now owes its response to TerrAscend's renewed motion to dismiss by 21 December, with the company's reply due 28 December.",
+    "The suit seeks to claw back an $8.36 million IRS refund issued after TerrAscend amended its 2020 return to claim about $64.6 million of deductions barred by Section 280E.",
+    "The case is one of the first tests of how courts treat refund claims for tax years before medical marijuana's move to Schedule III."
+  ],
+  "body": [
+    "The federal government's attempt to recover a cannabis company's tax refund will not be decided this year. In a letter filed on 2 December with the US District Court for the District of New Jersey, Justice Department tax lawyers invoked a local rule that grants an automatic extension, moving the motion day for TerrAscend's renewed motion to dismiss to 4 January 2027, The Marijuana Herald reported.",
+    "Under the new schedule, the government's opposition is due on 21 December and TerrAscend's reply on 28 December, unless the court changes it. The case is United States v. TerrAscend USA, Inc., No. 2:26-cv-05640, before Judge Esther Salas.",
+    "## What the government wants back",
+    "The Justice Department sued in May to recover an $8,360,683 refund the IRS paid after TerrAscend amended its 2020 federal return. The amendment claimed about $64.6 million of ordinary business deductions that the company had first left out because of Section 280E of the tax code, which bars deductions and credits for any business trafficking in Schedule I or II controlled substances. Congress added the provision in 1982, and it applies to expenses paid in tax years ending after that law took effect, long before any state licensed cannabis sales.",
+    "The government says the refund was issued in error and wants it repaid with interest. TerrAscend has disclosed that the total sought is about $9.53 million, including roughly $1.17 million of estimated interest. By MetaFlora's calculation, the refund equals about 12.9% of the deductions claimed, which gives a sense of what 280E costs a large operator in a single year.",
+    "## Procedure first, 280E later",
+    "TerrAscend's dismissal arguments do not yet challenge the government's reading of 280E. In its first motion, filed on 17 September, the company argued that the government sued an entity that does not exist, \"TerrAscend USA, Inc. & Subsidiaries\", which it says is a label for a consolidated tax return rather than a company that can be sued. It also argued that New Jersey is the wrong venue and that the court lacks personal jurisdiction, because TerrAscend USA is a Delaware company whose Union City address is only a mail service.",
+    "The company also pointed out that the government acknowledged it did not send the refund to Congress's Joint Committee on Taxation for review before paying it, a step federal law required. TerrAscend's filing says the refund cheque was dated 18 June 2024 and deposited on 26 June. It also argued that more than 40 days passed between federal lawyers learning the identity of its correct registered agent and serving it. In October, Judge Salas gave the government a 45-day extension to answer that first motion. After the government filed an amended complaint on 8 October, the judge denied the first motion as moot, and TerrAscend filed a renewed motion on 23 November.",
+    "> The fight over who was sued is really a fight over whether the pre-rescheduling years can be reopened at all.",
+    "## Why the wider industry is watching",
+    "Many cannabis companies have taken the position that 280E should not apply to them, and some have filed amended returns or claimed refunds. A ruling that lets the government claw back a paid refund would raise the risk for those positions; a dismissal on procedural grounds would leave the bigger question open.",
+    "Rescheduling changes the picture going forward but not necessarily backward. The DEA's April 2026 order moved state-licensed medical marijuana to Schedule III, which takes medical sales outside 280E's reach from that point. TerrAscend said in its latest SEC filing that, taking rescheduling into account and after advice from its lawyers and tax advisers, it does not believe a loss is probable, and it had recorded no liability for the suit as of 30 September. The 2020 tax year at issue, though, predates rescheduling by six years.",
+    "## What to watch",
+    "Watch for the government's opposition by 21 December and TerrAscend's reply by 28 December, with the motion day on 4 January 2027. The court can decide on the papers. Watch also for whether the government keeps seeking extensions, and whether other operators with similar refund claims disclose new IRS or Justice Department action in their next filings."
+  ],
+  "sources": [
+    {
+      "name": "US Department of Justice letter to the court, United States v. TerrAscend USA, No. 2:26-cv-05640 (2 December 2026)",
+      "url": "https://themarijuanaherald.com/wp-content/uploads/2026/12/Microsoft-Word-12.2.26-Letter-to-Court-re_-L.R.-7.1d5-Extension26101552.1.pdf"
+    },
+    {
+      "name": "The Marijuana Herald: DOJ again extends response deadline in TerrAscend refund lawsuit",
+      "url": "https://themarijuanaherald.com/2026/12/doj-again-extends-response-deadline-in-terrascend-8-36-million-marijuana-tax-refund-lawsuit-pushing-proceedings-into-2027/"
+    },
+    {
+      "name": "Cornell LII: 26 U.S. Code § 280E",
+      "url": "https://www.law.cornell.edu/uscode/text/26/280E"
+    },
+    {
+      "name": "The Marijuana Herald: TerrAscend moves to dismiss federal lawsuit (18 September 2026)",
+      "url": "https://themarijuanaherald.com/2026/09/terrascend-moves-to-dismiss-federal-lawsuit-seeking-return-of-8-36-million-marijuana-tax-refund/"
+    },
+    {
+      "name": "CourtListener: Docket, United States v. TerrAscend USA, 2:26-cv-05640 (D.N.J.)",
+      "url": "https://www.courtlistener.com/docket/73355343/united-states-v-terrascend-usa-inc-subsidiaries/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "$8.36M",
+    "label": "IRS refund the Justice Department wants back"
+  },
+  "banner": {
+    "title": "280E Refund Fight Slips",
+    "highlight": [
+      "280E"
+    ],
+    "sub": "DOJ extension pushes TerrAscend case into 2027",
+    "divider": "Tax desk",
+    "points": [
+      {
+        "icon": "coin",
+        "text": "$8.36M refund at stake"
+      },
+      {
+        "icon": "gavel",
+        "text": "Motion day 4 January"
+      },
+      {
+        "icon": "doc",
+        "text": "2020 tax year"
+      }
+    ],
+    "corner": [
+      "TAX",
+      "COURTS",
+      "280E",
+      "REFUND"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-21",
+      "text": "DOJ response due on TerrAscend's motion to dismiss"
+    },
+    {
+      "date": "2027-01-04",
+      "text": "Motion day in United States v. TerrAscend USA"
+    }
+  ],
+  "tags": [
+    "Section 280E",
+    "Courts",
+    "TerrAscend",
+    "Rescheduling",
+    "New Jersey"
+  ],
+  "image_prompt": "Premium product still life: a wooden judge's gavel resting on a closed leather ledger beside a single cannabis leaf on a dark walnut desk, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A wooden gavel on a leather ledger beside a cannabis leaf.",
+  "breaking": false,
+  "edition": "2026-12-05-am",
+  "published": "2026-12-05T10:24:00+02:00"
+}
