@@ -1,0 +1,104 @@
+{
+  "id": "cannabis-research-uc-san-diego-6-million-nih-grant-thc-cbd-brain-immune-cells-hiv",
+  "edition": "2026-12-05-pm",
+  "rank": 6,
+  "published": "2026-12-05T18:11:00+02:00",
+  "cat": "Science",
+  "headline": "UC San Diego wins $6M NIH grant on THC, CBD and brain immune cells",
+  "dek": "A five-year NIH grant will test whether THC and CBD reprogram immune cells linked to brain inflammation, in people with and without HIV, using trial samples.",
+  "key_points": [
+    "UC San Diego School of Medicine researchers received about $6 million over five years from the National Institute on Drug Abuse, announced on 3 December 2026.",
+    "The project will test whether THC and CBD change the molecular programming of immune cells tied to brain inflammation, in people with and without HIV.",
+    "It uses samples from a randomized trial in which the same participants receive THC and CBD in separate two-week periods.",
+    "The team aims to move from earlier associations between cannabis use and lower inflammation to proof of cause; no treatment claims are being made."
+  ],
+  "body": [
+    "US federal money for cannabis biology is still rare enough to be news. On 3 December the University of California San Diego said researchers at its School of Medicine have been awarded a National Institutes of Health grant of about $6 million over five years to study how cannabinoids affect immune cells in the brain and spinal cord.",
+    "The question is narrow and mechanical: can THC and CBD reprogram immune cells at the molecular level, and do those changes touch pathways linked to brain health and ageing? The team will look at people living with HIV and people without it, to see whether any effects are specific to HIV-related inflammation or shared more widely.",
+    "## Who is running it, and with what money",
+    "The study, titled \"Epigenetics of the Neuroimmune Axis in HIV and Cannabis Use\", is funded by the National Institute on Drug Abuse under award R01DA066096. The co-principal investigators are Michael Corley, an associate professor of medicine and member of UC San Diego's Stein Institute for Research on Aging, and Ronald Ellis, a professor of neurosciences. Co-investigators include Jennifer Iudicello and Raymond Suhandynata of UC San Diego and Maria Cecilia Marcondes of the San Diego Biomedical Research Institute.",
+    "Corley's university profile lists the award as running from 1 September 2026 to 30 June 2031. The same profile lists a second, separate NIDA grant on which he is co-principal investigator, focused on cannabinoid anti-inflammatory mechanisms and HIV-associated premature ageing, over the same period.",
+    "The NIH's own RePORTER record adds detail the announcement leaves out. It lists Ellis as contact principal investigator, an award notice dated 24 August 2026, and first-year funding of $1,233,586, of which $872,384 is direct costs and $361,202 indirect. On our arithmetic, five years at that level would come to about $6.2 million, in line with the university's figure. The record says the project draws on stored spinal-fluid cell samples from 220 participants in earlier NIDA-funded UC San Diego studies, plus brain tissue from the National NeuroAIDS Tissue Consortium.",
+    "## How the study works",
+    "The researchers will use samples from a randomized clinical trial in which participants receive THC and CBD in separate two-week treatment periods. Because each person gets both compounds, the team can compare molecular effects within the same individual rather than across different groups, which removes much of the noise that weakens observational cannabis studies.",
+    "They will use single-cell technologies to measure gene expression and epigenetic regulation in thousands of individual immune cells at once. They will also study donated human brain tissue, focusing on the choroid plexus, the structure that produces cerebrospinal fluid and helps govern traffic between the immune system and the central nervous system. A lab \"brain-on-a-chip\" model of that barrier will let them watch how cerebrospinal fluid exposed to cannabinoids affects immune cell behaviour and barrier integrity.",
+    "> The value of this grant is its design: the same people get THC and CBD, so any change can be pinned on a compound, not on who uses cannabis.",
+    "## What came before",
+    "The project builds on earlier UC San Diego work finding that cannabis use among people with HIV is associated with lower levels of inflammatory proteins in blood and cerebrospinal fluid. Associations like that cannot show cause: people who use cannabis may differ in many other ways. Corley said the field of cannabinoid neuroimmunology is still early and that the team hopes to help it move from association to mechanism.",
+    "Chronic inflammation in the brain is increasingly seen as a contributor to cognitive decline, neurodegenerative disease and ageing, and neuroinflammation is a hallmark of HIV infection. Ellis said cerebrospinal fluid gives a rare view of brain-related immune activity in living people.",
+    "## What it does and does not mean",
+    "This is a funded study, not a result. It does not show that cannabis protects the brain, treats HIV-related cognitive problems or slows ageing, and the university does not claim it does. What it offers is a test designed to tell whether earlier associations reflect a direct effect of THC or CBD, and whether the two compounds act differently.",
+    "For the cannabis industry, the significance is mostly about evidence quality. Much of the public debate this month, from the WHO cancer agency's assessment of smoked cannabis to Florida's lawsuit over medical marketing claims, turns on what cannabis does and does not do in the body. Mechanistic studies built on randomized dosing are the kind of work that can settle such questions, in either direction.",
+    "## What to watch",
+    "The grant runs into 2031, so findings will come in stages. Watch for the team's first publications on single-cell changes in trial participants and for results from the brain-on-a-chip model. Watch, too, whether federal cannabinoid research funding grows as rescheduling eases research rules, and whether other groups adopt the same within-person design for THC and CBD."
+  ],
+  "sources": [
+    {
+      "name": "UC San Diego Today: UC San Diego receives $6M to investigate how cannabis affects brain health and aging (3 December 2026)",
+      "url": "https://today.ucsd.edu/story/uc-san-diego-researchers-receive-6-million-to-investigate-how-cannabis-affects-brain-health-and-aging"
+    },
+    {
+      "name": "NIH RePORTER: Epigenetics of the neuroimmune axis in HIV and cannabis use (1R01DA066096-01)",
+      "url": "https://reporter.nih.gov/project-details/11392673"
+    },
+    {
+      "name": "UCSD Profiles: Michael Corley, research funding",
+      "url": "https://profiles.ucsd.edu/michael.corley"
+    },
+    {
+      "name": "FOX 5 San Diego: UC San Diego receives grant to study cannabis impacts on aging, brain health",
+      "url": "https://fox5sandiego.com/science/ucsd-receives-cannabis-aging-grant/"
+    },
+    {
+      "name": "MetaFlora News: WHO cancer agency IARC rates cannabis smoking 'probably carcinogenic' (4 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/04/iarc-cannabis-smoking-probably-carcinogenic-group-2a-lancet-oncology/"
+    },
+    {
+      "name": "MetaFlora News: Florida sues Trulieve, Curaleaf, four others over cannabis marketing (3 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/03/florida-attorney-general-uthmeier-sues-trulieve-curaleaf-six-medical-marijuana-companies/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "$6M",
+    "label": "NIH grant over five years to UC San Diego"
+  },
+  "banner": {
+    "title": "$6M To Map Cannabis In The Brain",
+    "highlight": [
+      "$6M"
+    ],
+    "sub": "UC San Diego tests THC and CBD on brain immune cells",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Five-year NIDA award"
+      },
+      {
+        "icon": "chip",
+        "text": "Single-cell analysis"
+      },
+      {
+        "icon": "doc",
+        "text": "Randomized trial samples"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "NIH",
+      "THC",
+      "CBD"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "CBD",
+    "California",
+    "Medical cannabis"
+  ],
+  "image_prompt": "Premium product still life: a glass laboratory microfluidic chip on a dark slate surface beside a small amber dropper bottle and a single cannabis leaf, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A glass lab chip beside an amber dropper bottle and a cannabis leaf.",
+  "breaking": false
+}
