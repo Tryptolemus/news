@@ -1,0 +1,93 @@
+{
+  "id": "new-mexico-health-department-cannabis-substitution-alcohol-binge-drinking-report-2026",
+  "edition": "2026-12-06-pm",
+  "rank": 7,
+  "published": "2026-12-06T18:08:00+02:00",
+  "cat": "Science",
+  "headline": "New Mexico study ties cannabis substitution to less drinking",
+  "dek": "A New Mexico health department survey found people who used cannabis to replace alcohol cut drinking days by about a third; the authors call it preliminary.",
+  "key_points": [
+    "A report commissioned by the New Mexico Department of Health surveyed 672 cannabis consumers in March to May 2026 and pooled follow-up data from 211 people across 2024 to 2026.",
+    "Among risky drinkers, those who used cannabis to cut or replace alcohol went from 15.7 drinking days a month to 10.0; those who did not went from 12 to 11.",
+    "In the 2026 group, binge-drinking occasions fell from 14.3 to 7.5 a month among substituters, against 8.6 to 6.4 among others.",
+    "The authors stress the findings show association, not cause, rest on small self-reported samples, and need larger studies."
+  ],
+  "body": [
+    "A survey commissioned by New Mexico's health department has found that people who deliberately use cannabis to cut back on alcohol report bigger drops in drinking than people who do not. The 71-page report, Longitudinal Trends in Cannabis and Polysubstance Consumption Among New Mexico Residents, was prepared by Cannabis Public Policy Consulting with Advocates for Human Potential and is dated 30 June 2026. It drew wider attention this week after The Marijuana Herald reported on it on 5 December.",
+    "The authors describe their results as preliminary evidence and call for larger studies. The report is the department's sixth annual survey of medical cannabis patients and people who use cannabis in the state.",
+    "## How the study worked",
+    "The researchers ran a population survey between March and May 2026. Of 1,979 people who started it, 810 finished, and after removing 138 responses for quality problems such as speeding and straight-lining, 672 qualified. Those who met criteria for potentially risky substance use were invited to a follow-up survey; 86 of 210 eligible people completed it in 2026.",
+    "Because each yearly follow-up is small, the authors combined data from 2024, 2025 and 2026, giving 211 people who completed both a baseline and a follow-up survey. They then compared people who said they used cannabis to reduce, replace or stop alcohol with people who did not, adjusting for age, income, anxiety, depression and how often they used cannabis.",
+    "## What it found on alcohol",
+    "In the pooled data, among people who screened positive for risky drinking, those who used cannabis as a substitute cut their drinking days from 15.7 a month to 10.0, a fall of 5.7 days, or about 36%. Those who did not use cannabis this way went from 12 days to 11. The authors report that the difference between the groups was statistically significant.",
+    "In the 2026 group, binge-drinking occasions fell from 14.3 a month to 7.5 among people who used cannabis as a substitute, a drop of almost half, against a fall from 8.6 to 6.4 among others. That difference was also statistically significant this year, after earlier survey waves had shown only a trend.",
+    "The report is candid about one weak spot: in the 2026 group taken alone, the earlier finding on drinking days did not replicate at a significant level, although the direction was the same. The pooled analysis is what carries the headline result.",
+    "> The strongest finding is consistency across three years, not the size of any one effect.",
+    "## Substitution beyond alcohol",
+    "Across all 672 respondents, 26% said they started using cannabis at least partly to reduce, replace or stop another substance. Among those answering questions on substitution, alcohol was the most commonly named at 51%, followed by opioids or pain medicines at 50%, sleep medicines at 46%, tobacco at 44%, anti-anxiety medicines at 43% and stimulants at 42%. Registered medical cannabis patients were more likely than other consumers to report substitution, 35% against 22%.",
+    "The researchers also saw a possible link between substitution and lower opioid use, but it did not reach statistical significance.",
+    "## Limits to keep in mind",
+    "The study relies on self-reported answers from an online survey, and the people who choose to substitute cannabis for alcohol may differ in ways the adjustments do not capture. The substitution group also started from heavier drinking, so part of its larger decline could reflect people moving back toward their usual level. The authors say the results do not establish cause and effect.",
+    "It also sits against other evidence pointing the other way on health risks. As we reported this morning, a separate study tied daily cannabis use to a 35% higher risk of new depression in young adults. Cannabis carries its own risks, and nothing in the New Mexico report shows that switching is safe or advisable for any individual.",
+    "## Why it matters for policy",
+    "Substitution findings feed directly into debates over medical cannabis qualifying conditions and public-health messaging. New Mexico allows adult-use and medical cannabis, and its health department commissions these surveys to inform policy, the report says. Regulators elsewhere weighing alcohol-use disorder as a qualifying condition, or studying how cannabis and alcohol sales interact, will look at studies like this one.",
+    "## What to watch",
+    "Watch for whether the department funds a larger follow-up, as the authors recommend, and whether other states publish similar longitudinal data. Peer-reviewed studies with bigger samples and clinical measures, rather than self-reports, will be needed before substitution findings carry real weight in policy."
+  ],
+  "sources": [
+    {
+      "name": "New Mexico Department of Health: Longitudinal Trends in Cannabis and Polysubstance Consumption (report)",
+      "url": "https://www.nmhealth.org/publication/view/report/9938/"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/new-mexico-health-department-study-links-marijuana-use-to-reductions-in-alcohol-consumption-and-binge-drinking/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/06/cannabis-research-daily-use-new-depression-young-adults-sleep-veterans-vaping/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "-36%",
+    "label": "drinking days among cannabis substituters"
+  },
+  "banner": {
+    "title": "Cannabis Swapped for Drinks",
+    "highlight": [
+      "Swapped"
+    ],
+    "sub": "New Mexico health report: substituters drank on fewer days",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "211 people followed up"
+      },
+      {
+        "icon": "chart",
+        "text": "15.7 to 10.0 days a month"
+      },
+      {
+        "icon": "doc",
+        "text": "Association, not cause"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "ALCOHOL",
+      "SURVEY",
+      "HEALTH"
+    ]
+  },
+  "tags": [
+    "New Mexico",
+    "Research",
+    "Medical cannabis",
+    "Alcohol"
+  ],
+  "image_prompt": "Premium product still life: an empty crystal whiskey tumbler turned upside down on a dark stone surface beside a small glass jar of cannabis flower, a dried red chile pepper lying in front as a New Mexico signal, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "An upturned crystal tumbler beside a small jar of cannabis flower and a red chile on dark stone.",
+  "breaking": false
+}
