@@ -1,0 +1,112 @@
+{
+  "id": "canada-provincial-cannabis-tax-revenue-record-q3-2026-trading-profits-fall",
+  "rank": 5,
+  "cat": "Markets",
+  "headline": "Canada: provincial cannabis tax take hits record C$1.05B annual pace",
+  "dek": "Statistics Canada data show provinces' cannabis tax revenue at a record annualised C$1.052 billion in Q3 2026, while profits from their own stores fell 13%.",
+  "key_points": [
+    "Provinces and territories collected cannabis taxes at a record seasonally adjusted annual rate of C$1.052 billion in the third quarter of 2026, up 4% from a year earlier.",
+    "Trading profits from government-run wholesalers and stores fell to an annualised C$516 million, down from C$592 million in the second quarter.",
+    "Combined, the provinces' cannabis income ran at C$1.568 billion a year, about 4% below the C$1.640 billion peak of the third quarter of 2025.",
+    "Alberta's wholesaler sold C$722.7 million of cannabis in its 2025-26 fiscal year, which works out to about C$3.78 a gram, as Ontario prepares new powers against illegal stores."
+  ],
+  "body": [
+    "Canada's provinces are earning more from cannabis taxes than ever, even as the shops and wholesalers many of them own are earning less. New quarterly figures from Statistics Canada, released on 30 November and analysed by StratCann, show provincial and territorial cannabis tax revenue reached a seasonally adjusted annual rate of C$1.052 billion in the third quarter of 2026, a record.",
+    "Trading profits, the net income of government-run wholesale and retail operations, went the other way. They fell to an annualised C$516 million in the third quarter, from C$592 million in the second quarter and a recent peak of C$652 million in the first. Together, taxes and trading profits gave the provinces C$1.568 billion a year at the third-quarter pace.",
+    "## Taxes up, profits down",
+    "The tax line has risen steadily: from C$1.012 billion annualised in the third quarter of 2025, to C$1.028 billion in the second quarter of 2026, to C$1.052 billion now. That is a 4% gain in a year and 7% over two years. Provinces collect a share of the federal cannabis excise duty as well as their own taxes, so steady growth in legal sales feeds this line.",
+    "Profits are more volatile. By MetaFlora's calculation, the drop from C$592 million to C$516 million is a fall of about 13% in one quarter. Combined cannabis income of C$1.568 billion is about 4% below the C$1.640 billion peak reached in the third quarter of 2025, but almost 7% above the C$1.472 billion of the third quarter of 2024. Taxes now make up about 67% of what the provinces earn from cannabis. Statistics Canada also keeps an annual table of cannabis authorities' net income and government revenue from cannabis sales, last updated on 5 March 2026, which gives the fiscal-year view behind these quarterly rates.",
+    "> Provinces are winning as tax collectors and losing as shopkeepers, and only one of those roles is guaranteed.",
+    "## What the stores are selling",
+    "Retail sales across Canada were about C$493.5 million in September, up 4% from a year earlier, according to the Statistics Canada figures cited by StratCann. Ontario accounted for C$190.3 million, or about 39% of the national total, followed by Alberta at C$79.6 million, British Columbia at C$78.2 million and Quebec at C$66.5 million. Every province and territory grew except Alberta, down 2%, and Yukon, down 1%.",
+    "Alberta's annual report adds detail. The Alberta Gaming, Liquor and Cannabis Commission sold C$722.7 million of cannabis in its fiscal year to 31 March 2026, up 4%, covering 191,104 kilograms. By MetaFlora's calculation, that is an average wholesale price of about C$3.78 a gram. The commission made C$9.8 million in income from those sales, up 39%, while the provincial government collected another C$235 million in cannabis tax, about a third of sales.",
+    "Quebec, where the provincial Société québécoise du cannabis is the only legal retailer, shows the profit model at its fullest. In the fiscal year to 28 March 2026, the SQDC reported sales of C$809.5 million, net income of C$132.4 million and a total contribution of C$331.3 million to the Quebec government.",
+    "## Pressure on the illegal market",
+    "Provinces are also moving against the illegal shops that compete with their own. As we reported on 2 December, Ontario's Bill 143 has passed and received royal assent, giving the Alcohol and Gaming Commission of Ontario power to inspect unlicensed storefronts and online sellers, seize products and equipment, and impose administrative penalties. The cannabis sections only take effect on a date to be set by proclamation and published in The Ontario Gazette.",
+    "Licensed retailers in Ontario have asked for years for that kind of enforcement. Their trade group, the Retail Cannabis Council of Ontario, told StratCann the real test will be whether illegal stores are closed and stay closed.",
+    "## Why it matters",
+    "For licensed producers, the figures confirm the industry's main complaint: governments take a growing, stable share of every sale while producers absorb price pressure. A petition before Parliament asking Ottawa to end the C$1-a-gram cannabis duty, which we covered on 29 November, rests on exactly this argument. For provinces, the record tax line is a reason to protect the current system.",
+    "## What to watch",
+    "Watch Statistics Canada's next quarterly release in early 2027 for whether trading profits recover over the holiday season. Watch for the proclamation date for Ontario's new enforcement powers. Watch the federal response to petition e-7899 on the excise duty, and any provincial markup changes before spring budgets."
+  ],
+  "sources": [
+    {
+      "name": "Statistics Canada Table 36-10-0484-01: Revenue, expenditure and budgetary balance, provincial administration",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610048401"
+    },
+    {
+      "name": "StratCann: Provincial cannabis tax revenues hit new high while trading profits dip",
+      "url": "https://stratcann.com/news/provincial-cannabis-tax-revenues-hit-new-high-in-q3-2026/"
+    },
+    {
+      "name": "StratCann: Provinces coverage, including Alberta 2025-2026 sales and Ontario enforcement powers",
+      "url": "https://stratcann.com/provinces/"
+    },
+    {
+      "name": "Statistics Canada Table 10-10-0165-01: Net income of cannabis authorities and government revenue from the sale of cannabis",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010016501"
+    },
+    {
+      "name": "MetaFlora News: Ontario passes Bill 143",
+      "url": "https://news.metaflora.xyz/2026/12/02/ontario-bill-143-agco-illegal-cannabis-powers-royal-assent/"
+    },
+    {
+      "name": "MetaFlora News: Canada petition e-7899 on the cannabis duty",
+      "url": "https://news.metaflora.xyz/2026/11/29/canada-cannabis-excise-petition-e-7899-flat-10-percent-1-dollar-floor/"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "vals": [
+      0.27,
+      0.56,
+      0.82,
+      0.71,
+      0.93
+    ],
+    "big": "C$1.05B",
+    "label": "provinces' annualised cannabis tax take, Q3 2026"
+  },
+  "banner": {
+    "title": "Record Cannabis Tax Take",
+    "highlight": [
+      "Record"
+    ],
+    "sub": "Provinces collect more; their own stores earn less",
+    "divider": "Canada desk",
+    "points": [
+      {
+        "icon": "coin",
+        "text": "C$1.052B tax pace"
+      },
+      {
+        "icon": "chart",
+        "text": "Store profits down 13%"
+      },
+      {
+        "icon": "pin",
+        "text": "Ontario 39% of sales"
+      }
+    ],
+    "corner": [
+      "CANADA",
+      "TAX",
+      "PROVINCES",
+      "RETAIL"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Canada",
+    "Ontario",
+    "Quebec",
+    "Excise tax",
+    "Market data",
+    "Illicit market"
+  ],
+  "image_prompt": "Premium product still life: a neat stack of plain gold coins beside a single red maple leaf and a small glass jar of cannabis flower on a dark walnut surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "Gold coins, a red maple leaf and a small jar of cannabis on dark wood.",
+  "breaking": false,
+  "edition": "2026-12-06-am",
+  "published": "2026-12-06T08:25:04+02:00"
+}

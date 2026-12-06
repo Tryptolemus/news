@@ -1,0 +1,103 @@
+{
+  "id": "cannabis-research-daily-use-new-depression-young-adults-sleep-veterans-vaping",
+  "rank": 3,
+  "cat": "Science",
+  "headline": "Cannabis research: daily use tied to 35% higher risk of new depression",
+  "dek": "A Southern California cohort links daily use to new depressive symptoms, while studies of sleep, veterans and students add mixed and more specific signals.",
+  "key_points": [
+    "In 2,297 Southern California young adults, daily cannabis use was linked to a 35% higher risk of developing clinically significant depressive symptoms six months later, but not to symptoms persisting.",
+    "A 35-year US study found each extra cannabis-year of lifetime use was tied to 21% higher odds of long night-time waking, measured by wrist monitors, even though people did not rate their sleep as worse.",
+    "A RAND daily-diary study of 74 veterans found patterns that fit neither the self-medication nor the cannabis-causes-depression theory.",
+    "Among 14,248 college students who used cannabis, those who only vaped reported more depression and anxiety than those who only smoked."
+  ],
+  "body": [
+    "Four studies published this week give a more detailed picture of how cannabis use and mental health move together, and how they do not. The strongest finding comes from a Southern California cohort: young adults who used cannabis every day were more likely to develop new, clinically significant depressive symptoms within six months than those who had never used it. Daily use did not, however, predict whether existing symptoms continued.",
+    "None of the four studies can show cause and effect. All are observational, and most rely on self-reported use. Read together, they suggest that how often, how and when people use cannabis matters more than whether they use it at all.",
+    "## Daily use and new depressive symptoms",
+    "The first study, published online on 3 December in the American Journal of Epidemiology, followed 2,297 young adults in Southern California across four survey waves from 2021 to 2023, giving 6,136 observations. The researchers, led by Claire Walsh and colleagues including Adam Leventhal, measured cannabis use frequency at each wave and depressive symptoms six months later, adjusting for other substance use, anxiety and earlier symptoms.",
+    "Across everyone, use frequency was not linked to later depression. The picture changed when the team split people by whether they already had symptoms. Among those without clinically significant symptoms at the start of an interval, daily use compared with never using was linked to a relative risk of 1.35 for developing them, with a 95% confidence interval of 1.06 to 1.72. Among people who already had symptoms, daily use made no difference to whether they persisted, with a relative risk of 0.97.",
+    "The authors conclude that daily use was associated with onset but not persistence. For public-health messaging, that is a narrower and more useful claim than a general link between cannabis and depression.",
+    "## Sleep: the monitor and the user disagree",
+    "The second study, in JAMA Network Open and reported by PsyPost on 4 December, used 35 years of data from the Coronary Artery Risk Development in Young Adults study, which enrolled adults aged 18 to 30 in Birmingham, Chicago, Minneapolis and Oakland in 1985 and 1986. Researchers led by Thanh-Huyen Vu of Northwestern University analysed 1,266 middle-aged participants, 891 of whom wore wrist activity monitors for a week.",
+    "They counted lifetime exposure in cannabis-years, where one cannabis-year equals 365 days of use. Each additional cannabis-year was linked to 10% higher odds of low sleep efficiency and 21% higher odds of spending 30 minutes or more awake after first falling asleep. Recent users slept about 20 minutes longer than never-users but spent about 11 more minutes awake during the night. Yet neither lifetime nor recent use was linked to how people rated their own sleep. Vu described the effects as generally modest.",
+    "> The gap between how cannabis users say they sleep and how they actually sleep is the finding worth remembering.",
+    "## Veterans: neither theory fits",
+    "The third study, in Addictive Behaviors and reported by PsyPost on 5 December, came from a team led by Jordan Davis of RAND. It tracked 74 recently discharged US veterans with elevated PTSD symptoms and problematic cannabis use, who logged their mood and hours spent high twice a day for about three months, covering 4,307 days in total.",
+    "On days when veterans felt more depressed than usual, they spent fewer hours high the next day. On days with more hours high, they reported less depressed mood the next day. That runs against both main explanations: that people use cannabis to self-medicate, and that cannabis use worsens depression. The authors noted the small, mostly male sample and that the day-to-day associations were small.",
+    "## Students: vaping stands out",
+    "The fourth study, in the Journal of Studies on Alcohol and Drugs, analysed 14,248 US college students from the 2024 to 2025 Healthy Minds Study who had used cannabis in the past month. Compared with students who only smoked, those who only vaped scored 1.48 points higher on a standard depression scale and 1.35 points higher on an anxiety scale, after adjustments. Students who used two or more methods also scored higher. Students who only used edibles did not differ from smokers. The differences held after accounting for how often students used.",
+    "## What it means",
+    "For regulators and operators, the research points to frequency and form as the variables that matter. Daily use, heavy lifetime use and vaping each showed up as markers of worse outcomes in at least one study, while occasional use and edibles did not. None of the studies tested a treatment, and none supports a medical claim either way.",
+    "## What to watch",
+    "Watch for the full published versions of these papers, and for longitudinal studies that measure product potency, which none of these four could do in detail. As we reported on 4 December, the International Agency for Research on Cancer has just rated cannabis smoking as probably carcinogenic, which adds another reason for health agencies to look closely at how people consume cannabis, not only how much."
+  ],
+  "sources": [
+    {
+      "name": "American Journal of Epidemiology: Association of cannabis use frequency with subsequent depressive symptoms among young adults (doi:10.1093/aje/kwag307)",
+      "url": "https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag307/9185821"
+    },
+    {
+      "name": "Journal of Studies on Alcohol and Drugs: Exclusive vaping and multimodal cannabis use and depressive and anxiety symptoms (doi:10.15288/jsad.26-00418)",
+      "url": "https://doi.org/10.15288/jsad.26-00418"
+    },
+    {
+      "name": "PsyPost: 35-year study on cannabis use and sleep (JAMA Network Open)",
+      "url": "https://www.psypost.org/people-often-use-cannabis-hoping-for-better-rest-but-a-35-year-study-tells-a-different-story/"
+    },
+    {
+      "name": "PsyPost: Study of veterans finds cannabis and depression linked in unexpected ways (Addictive Behaviors)",
+      "url": "https://www.psypost.org/study-of-veterans-finds-cannabis-and-depression-linked-in-unexpected-ways/"
+    },
+    {
+      "name": "MetaFlora News: WHO cancer agency IARC rates cannabis smoking 'probably carcinogenic'",
+      "url": "https://news.metaflora.xyz/2026/12/04/iarc-cannabis-smoking-probably-carcinogenic-group-2a-lancet-oncology/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "1.35",
+    "label": "relative risk of new depression with daily use"
+  },
+  "banner": {
+    "title": "Daily Use and Depression",
+    "highlight": [
+      "Daily"
+    ],
+    "sub": "Four new studies on mood, sleep, veterans and vaping",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "RR 1.35 for new symptoms"
+      },
+      {
+        "icon": "chart",
+        "text": "35-year sleep data"
+      },
+      {
+        "icon": "doc",
+        "text": "14,248 students studied"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "MOOD",
+      "SLEEP",
+      "VAPING"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Mental health",
+    "Sleep",
+    "Veterans cannabis",
+    "California"
+  ],
+  "image_prompt": "Premium product still life: a glass laboratory beaker holding a single green cannabis leaf next to a small analogue wristwatch lying on a dark slate surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A beaker with a cannabis leaf beside a wristwatch on dark slate.",
+  "x_post": "New study of 2,297 young adults: daily cannabis use was tied to a 35% higher risk of developing depressive symptoms, but not to them lasting. Three more studies this week on sleep, veterans and vaping.",
+  "breaking": false,
+  "edition": "2026-12-06-am",
+  "published": "2026-12-06T08:25:04+02:00"
+}
