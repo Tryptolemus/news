@@ -1,0 +1,109 @@
+{
+  "id": "cannabis-research-legalization-asthma-prescriptions-health-economics-cbd-hexosomes",
+  "edition": "2026-12-07-am",
+  "rank": 4,
+  "published": "2026-12-07T06:07:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: legal states see 7.7% fewer asthma prescriptions",
+  "dek": "A Health Economics study finds adult-use laws were followed by fewer asthma prescriptions and no rise in diagnoses; a lab study keeps CBD stable for weeks.",
+  "key_points": [
+    "A study published in Health Economics on 5 December found adult-use cannabis laws were followed by a 7.7% fall in the share of insured people filling asthma prescriptions.",
+    "The authors found no significant change in asthma diagnoses or outpatient visits, but say they cannot rule out sizeable increases in rare asthma hospital stays.",
+    "They link the result partly to legal-market growth being driven by non-smoked products, and say it hints that some patients may use cannabis for symptoms; the study does not test whether that is effective or safe.",
+    "A separate lab study in Molecular Pharmaceutics, funded in part by a Czech CBD company, kept CBD stable for weeks inside lipid nanoparticles instead of hours."
+  ],
+  "body": [
+    "Two studies published at the end of last week look at cannabis from opposite ends: one at what happens to a whole population's breathing when a state legalises adult use, the other at a lab technique to stop CBD breaking down. Neither is a treatment guide, and both carry limits worth reading as closely as the headline numbers.",
+    "The larger of the two, published online in Health Economics on 5 December, found that states that legalised recreational cannabis saw fewer insured people filling asthma prescriptions afterwards, with no matching rise in asthma diagnoses. It arrives days after the World Health Organization's cancer agency rated smoking cannabis as probably carcinogenic, as we reported on 4 December, which makes the question of how people consume cannabis more pressing.",
+    "## The asthma study",
+    "Jayani Jayawardhana and Jialin Hou of the University of Kentucky College of Public Health and Johanna Catherine Maclean of George Mason University combined commercial insurance claims with survey data from 2008 to 2022. According to the earlier working paper version published by the National Bureau of Economic Research, the claims come from the MarketScan database, cover people aged 0 to 90 with at least a year of continuous enrolment, and are grouped into 3,052 state-quarter observations. The authors compare states before and after adult-use laws with states that did not change, a difference-in-differences design.",
+    "The main result: after a recreational law, the number of enrollees filling asthma-related prescriptions fell by 3.13 per 1,000 against an average of 40.72, a 7.7% decline. The Marijuana Herald, reporting on the published paper, said the figure rose to 8.1% in states with operating dispensaries. Diagnoses did not change significantly. The working paper's estimate there is a 3.8% fall that is not statistically meaningful, and its confidence interval rules out increases larger than about 2%.",
+    "Outpatient visits for asthma were stable. Hospital stays were stable too, but the authors are candid about the limit: asthma admissions are rare, about 0.59 per 1,000 enrollees against 17.72 outpatient visits, so the study cannot rule out meaningful increases in hospital stays. They call this a limitation.",
+    "## Why breathing did not get worse",
+    "The paper's explanation rests on how people consume cannabis. Using survey data, the authors found that the overall rise in use after legalisation was driven by non-smoked products. That, they suggest, may be why they see little sign of worse asthma outcomes even as use goes up.",
+    "> Legalisation did not show up as a population-wide breathing problem, but the data cannot say whether anyone's asthma is better treated.",
+    "The fall in prescriptions with no fall in diagnoses is the part that will draw attention. The authors say it hints that some patients may be using cannabis to manage symptoms instead of prescribed medicine, and they place the size of the drop alongside earlier studies of substitution for opioid, depression, anxiety and sleep drugs. But the study measures prescriptions filled, not whether people took them, and it does not test whether cannabis helps asthma or whether replacing an inhaler is safe. It also relies mainly on commercially insured people, which the authors note may not represent everyone.",
+    "## CBD that lasts weeks, in the lab",
+    "The second study, published in Molecular Pharmaceutics on 4 December by a Czech-led team whose corresponding author is in Olomouc, tackles a practical problem for CBD makers: the compound is hard to dissolve and degrades quickly. The researchers loaded CBD into lipid nanoparticles made from monoolein, known as cubosomes and hexosomes, at about 93 to 108 nanometres across.",
+    "Measured electrochemically in buffer, free CBD broke down within hours while the encapsulated form held steady for several weeks. In human skin cells, free CBD began to reduce cell viability above 5 micromolar, while the hexosome form did so only above 25 micromolar. Under lab conditions designed to mimic eczema-like inflammation, the encapsulated CBD reduced the inflammatory signal IL-6 about as much as free CBD, with a weaker effect on IL-8. In skin-penetration tests, less than 0.01% of the applied dose passed through to the receiving chamber, a similar pattern to free CBD.",
+    "Two cautions apply. This is cell and lab work, not a study in patients. And the paper's conflict-of-interest statement says one author leads several Czech cannabinoid companies, including CB21 Pharma, and that the authors receive financial support from CB21 Pharma.",
+    "## What it means",
+    "For policymakers, the asthma paper adds to a body of claims-data research that looks for population harms after legalisation and, in this case, does not find them in diagnoses or clinic visits. For product makers, the CBD paper points to a formulation route that could improve shelf life in topical products, which matters in markets where regulators scrutinise stability and dosing. Neither finding supports health claims for a product.",
+    "## What to watch",
+    "Watch for replication of the asthma result in Medicaid and Medicare data, where asthma is more common, and for any work that follows patients rather than prescriptions. For the CBD technique, the next step would be stability tests in finished products and studies in people."
+  ],
+  "sources": [
+    {
+      "name": "Health Economics: Cannabis and asthma diagnoses, prescription medications, and healthcare use (doi:10.1002/hec.70187)",
+      "url": "https://doi.org/10.1002/hec.70187"
+    },
+    {
+      "name": "PubMed record 43142722",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142722/"
+    },
+    {
+      "name": "NBER Working Paper 34435: Cannabis and Respiratory Health",
+      "url": "https://www.nber.org/system/files/working_papers/w34435/w34435.pdf"
+    },
+    {
+      "name": "Molecular Pharmaceutics: Hexosomal lipid nanoparticles loaded with cannabidiol (doi:10.1021/acs.molpharmaceut.6c01125)",
+      "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01125"
+    },
+    {
+      "name": "The Marijuana Herald: Legalization linked to reduced asthma medication use",
+      "url": "https://themarijuanaherald.com/2026/12/marijuana-asthma/"
+    },
+    {
+      "name": "The Marijuana Herald: CBD nanoparticle formulation extends half-life",
+      "url": "https://themarijuanaherald.com/2026/12/study-cbd-nanoparticle-formulation-extends-half-life-from-hours-to-weeks-while-preserving-anti-inflammatory-properties/"
+    },
+    {
+      "name": "MetaFlora News: WHO cancer agency IARC rates cannabis smoking 'probably carcinogenic' (4 December 2026)",
+      "url": "https://news.metaflora.xyz/2026/12/04/iarc-cannabis-smoking-probably-carcinogenic-group-2a-lancet-oncology/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "-7.7%",
+    "label": "asthma prescriptions filled after adult-use laws"
+  },
+  "banner": {
+    "title": "Legal States, Fewer Inhalers",
+    "highlight": [
+      "Fewer"
+    ],
+    "sub": "Health Economics study; CBD kept stable for weeks",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "-7.7% asthma prescriptions"
+      },
+      {
+        "icon": "shield",
+        "text": "No rise in diagnoses"
+      },
+      {
+        "icon": "flask",
+        "text": "CBD stable for weeks"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "ASTHMA",
+      "CBD",
+      "POLICY"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Legalization",
+    "CBD",
+    "Medical cannabis"
+  ],
+  "image_prompt": "Premium product still life: a white asthma inhaler lying beside a small glass petri dish holding a single green cannabis leaf on a dark slate surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "An inhaler next to a petri dish with a cannabis leaf on dark slate.",
+  "breaking": false,
+  "push": true
+}
