@@ -1,0 +1,99 @@
+{
+  "id": "missouri-good-day-farm-antitrust-61-dispensaries-control-versus-ownership",
+  "edition": "2026-12-07-pm",
+  "rank": 3,
+  "published": "2026-12-07T18:10:00+02:00",
+  "cat": "States",
+  "headline": "Missouri: Good Day Farm says it controls, not owns, 61 dispensaries",
+  "dek": "Facing two antitrust suits, Good Day Farm argues Missouri caps how many dispensaries a firm owns, not how many it controls; one federal judge has let a claim proceed.",
+  "key_points": [
+    "Arkansas-based Good Day Farm and its affiliates are tied to 61 of Missouri's 224 dispensary licences, more than a quarter of the market, across four separately owned groups.",
+    "Its lawyers say Missouri's 2022 amendment caps ownership at 10% of licences, now 22, but dropped the old limit on common control and management.",
+    "A federal judge in Kansas City has refused to dismiss the antitrust claim in a consumer suit; a Jackson County judge is still weighing dismissal of a suit by two cannabis makers.",
+    "The plaintiffs allege the group buys upwards of 40% of Missouri's wholesale cannabis, which the company has not conceded."
+  ],
+  "body": [
+    "Missouri's biggest cannabis retailer is making an unusual argument in court: that the facts its rivals allege are largely true, and also legal. Good Day Farm, a Little Rock, Arkansas company, is fighting two antitrust lawsuits that accuse it and nearly 50 affiliated companies of running an illegal cartel across 61 Missouri dispensary licences, the Missouri Independent reported on 4 December.",
+    "The company's defence rests on a change in wording. Missouri's constitution limits how many dispensary licences a single entity can own, but, its lawyers argue, no longer limits how many it can control. Regulators have said much the same, and the outcome could decide how far consolidation can go in one of the larger US adult-use markets.",
+    "## How the group is built",
+    "According to a petition filed against Good Day Farm in April, the 61 dispensaries sit in four groups: 21 Good Day Farm stores, 20 Codes stores, 10 Greenlight stores, and a fourth group of six Fresh Karma and four 3Fifteen Primo stores. Missouri has 224 licensed dispensaries, so the group holds about 27% of them by our arithmetic. The Missouri Independent found earlier this year that the next-largest operator owns 16.",
+    "The suits allege the group buys upwards of 40% of all wholesale cannabis sold in Missouri, and that it coordinates prices, product supply and retail operations across brands that do not all carry the Good Day Farm name. They accuse it of price-fixing, supplier-allocation agreements and exclusionary conduct.",
+    "## The defence: separate owners, one manager",
+    "At an October hearing, Good Day Farm attorney Raymond Jacobsen did not dispute the structure. He told the court that Good Day Farm controls the boards of the four groups, sets their business decisions, takes a management fee and shares in the profits, according to the Missouri Independent. What it does not do, he said, is own them on paper.",
+    "The legal hook is the 2022 amendment that legalised adult use. Missouri's original 2018 medical law barred regulators from issuing more than five dispensary licences to entities under substantially common control, ownership or management. The 2022 text for comprehensive licences instead says an entity may not own more than 10% of all dispensary licences, currently 22, and leaves out the words about control and management. Good Day Farm was the largest donor to the 2022 campaign, and its attorneys served on the team that drafted the amendment, the Independent reported.",
+    "The company therefore makes two arguments at once: that the four groups are separate owners for the licence cap, but a single business for antitrust law, which would mean they cannot conspire with each other. Its lawyer Jeffrey Simon said state regulators have reviewed the agreements as licence purchases came through.",
+    "> If control and ownership can be split on paper, Missouri's 10% cap limits paperwork more than market share.",
+    "## What the regulator has said",
+    "The Missouri Department of Health and Senior Services confirmed to the Independent that its Division of Cannabis Regulation stopped collecting affidavits on common control and management when the constitution changed. A spokeswoman said the law and rules do not require that analysis for comprehensive licences; testing labs are the exception.",
+    "The plaintiffs read the constitution differently. Their petition points out that the medical section of the 2022 amendment still contains the common-control language, and that Missouri's market does not separate medical from adult-use supply. VIBE's attorney Robert Hoffman told the court the two run together under the comprehensive licence.",
+    "## One judge has already ruled",
+    "In the second case, brought by a marijuana consumer, US District Judge Stephen Bough of the Western District of Missouri declined to dismiss the antitrust claim. He wrote that the question is whether an agreement joined separate economic actors with separate interests, not whether they later operated as one entity. He also found Good Day Farm had not shown that state approval of licence transfers was enough supervision to shield it from antitrust law. That case will move forward.",
+    "Jackson County Circuit Judge Patrick Edwards has not yet ruled on Good Day Farm's motion to dismiss the Local Cannabis and VIBE case, which he heard in October.",
+    "## Why it matters beyond Missouri",
+    "Many states cap licence ownership to stop a few companies dominating their markets, and management agreements are a common way operators grow past those caps. Missouri's case is a clear test of whether a cap written around ownership alone can hold. If the plaintiffs win, operators elsewhere that rely on management contracts could face similar suits. If Good Day Farm wins, the decisive limits on consolidation may come from antitrust law rather than cannabis rules.",
+    "## What to watch",
+    "Watch for Judge Edwards' ruling on the motion to dismiss in Jackson County, and for the next steps in the federal consumer case now that its antitrust claim has survived. Lawmakers could also try to restore common-control language, though changing a constitutional cap in Missouri would require a vote of the people."
+  ],
+  "sources": [
+    {
+      "name": "Missouri Independent: Marijuana giant defends control of more than a quarter of Missouri dispensaries (4 December 2026)",
+      "url": "https://missouriindependent.com/2026/12/04/marijuana-giant-defends-control-of-more-than-a-quarter-of-missouri-dispensaries/"
+    },
+    {
+      "name": "Missouri Independent: Arkansas marijuana company tied to more than a quarter of Missouri dispensaries (1 May 2026)",
+      "url": "https://missouriindependent.com/2026/05/01/arkansas-marijuana-company-tied-to-more-than-a-quarter-of-missouri-dispensaries/"
+    },
+    {
+      "name": "Petition against Good Day Farm, case 2616-CV14550, filed April 2026 (via FOX4)",
+      "url": "https://fox4kc.com/wp-content/uploads/sites/16/2026/04/2026-04-28-CPC-Missouri-Smithville-v.-Good-Day-Farm-Combined-Petition-Attachments.pdf"
+    },
+    {
+      "name": "MMJ Daily: Good Day Farm antitrust defense hinges on control-versus-ownership distinction (7 December 2026)",
+      "url": "https://www.mmjdaily.com/article/9900118/good-day-farm-antitrust-defense-hinges-on-control-versus-ownership-distinction/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "61",
+    "label": "Missouri dispensary licences tied to Good Day Farm"
+  },
+  "banner": {
+    "title": "Control Is Not Ownership",
+    "highlight": [
+      "CONTROL"
+    ],
+    "sub": "Good Day Farm defends its grip on 61 Missouri stores",
+    "divider": "States desk",
+    "points": [
+      {
+        "icon": "pin",
+        "text": "61 of 224 dispensaries"
+      },
+      {
+        "icon": "gavel",
+        "text": "Two antitrust suits"
+      },
+      {
+        "icon": "doc",
+        "text": "10% ownership cap"
+      }
+    ],
+    "corner": [
+      "MISSOURI",
+      "ANTITRUST",
+      "LICENSING",
+      "COURTS"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Missouri",
+    "Licensing",
+    "Courts",
+    "Market data"
+  ],
+  "image_prompt": "Premium product still life: a dark wooden judge's gavel lying across a neat fan of four stacked brass keys on a black slate surface, a single cannabis leaf beside them, dramatic low studio light with faint violet edge light, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A gavel resting across four stacked keys beside a cannabis leaf on dark slate",
+  "x_post": "Good Day Farm is tied to 61 of Missouri's 224 dispensaries. Its defence in two antitrust suits: Missouri caps how many stores a company owns, not how many it controls. A federal judge has let one claim proceed.",
+  "breaking": false
+}

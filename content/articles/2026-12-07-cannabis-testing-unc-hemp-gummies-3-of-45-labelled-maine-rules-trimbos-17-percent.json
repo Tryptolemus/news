@@ -1,0 +1,58 @@
+{
+  "id": "cannabis-testing-unc-hemp-gummies-3-of-45-labelled-maine-rules-trimbos-17-percent",
+  "edition": "2026-12-07-pm",
+  "rank": 5,
+  "published": "2026-12-07T18:10:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis testing: only 3 of 45 hemp gummies matched labels in UNC study",
+  "dek": "A UNC lab found most North Carolina hemp gummies mislabelled, Maine's new cannabis testing rules took effect on 7 December, and Dutch coffeeshop flower hit 17% THC.",
+  "key_points": [
+    "UNC researchers tested 45 North Carolina-made hemp gummies; only three were labelled correctly, and only 16 of 68 milligram claims were within 20% of the lab result.",
+    "THC turned up in 37 of the 45 products, including 19 whose labels did not mention it; every product with delta-8 THC also contained delta-9.",
+    "Maine's revised adult-use testing rules took effect on 7 December, dropping duplicate contaminant tests for edibles made from already-tested concentrates.",
+    "The Trimbos Institute's 2026 monitor found the most popular Dutch-grown coffeeshop flower averaged 17.0% THC, up from 15.6%."
+  ],
+  "body": [
+    "What is on the label is often not what is in the product. A University of North Carolina study of 45 hemp-derived gummies made in the state found that only three were labelled correctly, and that most packed more cannabinoids than they claimed. The findings, published by the North Carolina Collaboratory and reported by Axios Raleigh, arrive days before a federal cap is due to push most of those gummies off the legal market on 11 December.",
+    "Two other testing stories landed in the same week. Maine's revised testing rules for adult-use cannabis took effect on Monday 7 December, and the Dutch Trimbos Institute's annual monitor found that coffeeshop flower is getting stronger again. Together they show how differently regulated and unregulated markets handle the basic question of what a product contains.",
+    "## What the UNC lab found",
+    "The team, from UNC's Mass Spectrometry Core Lab and its Street Drug Analysis Lab, randomly chose 15 North Carolina manufacturers selling online and three products from each. They measured 10 cannabinoids using liquid chromatography and mass spectrometry, and counted a label as accurate if it was within 20% of the measured amount, a wider margin than the roughly 10% used in studies in other states, the report says.",
+    "Of 68 milligram claims on the packages, only 16, about one in four, matched. When labels were wrong, the gummy usually held more than promised: over-delivery was four times as common as under-delivery, the typical miss was around +58%, and one gummy held more than eight times its labelled amount. Gummies from the same bag often differed from each other by more than 20%.",
+    "THC was found in 37 of the 45 products, and 19 of those labels did not mention it. In one product, unlabelled THC exceeded 13 mg per gummy. Two products that advertised zero THC contained measurable THC. No product contained delta-8 THC without delta-9, which the authors say fits delta-8 being made by chemically converting CBD. The researchers also found that 10 of the 15 manufacturers applied the correct sales tax rate.",
+    "> A label is only as good as the test behind it, and in an unregulated market there often is no test.",
+    "## Maine: fewer duplicate tests, tighter lab rules",
+    "Maine's Office of Cannabis Policy published revised rules for testing adult-use cannabis and certifying testing labs, which took effect on 7 December, The Marijuana Herald reported. The biggest change writes in a state law, effective since 19 April, that ends repeat contaminant testing for edibles made from concentrates that already passed mandatory contaminant tests. Every edible batch must still be tested for THC potency, cannabinoid content and how evenly the cannabinoids are spread through the product.",
+    "The rules also cover potency retesting, which tests apply to finished products, how samples are collected, transported and received, and lab quality control, annual assessments and record keeping. Labs must reject samples that fail acceptance standards. For operators, the edible change should cut testing costs without dropping the potency and uniformity checks that the UNC study found so often failing in unregulated products.",
+    "## The Netherlands: stronger coffeeshop flower",
+    "The Trimbos Institute's 27th THC monitor, published on 1 December for the Dutch health ministry, found that the most popular Dutch-grown flower in coffeeshops averaged 17.0% THC, up from 15.6% a year earlier. Flower sold as the strongest averaged 19.1%, up from 17.4%. Hash made from Dutch-grown plants averaged 35.4%, though the prior year's figure rested on just six samples, according to the Dutch coffeeshop association's breakdown of the report.",
+    "Researchers bought 196 samples anonymously in 49 coffeeshops in December 2025 and January 2026. The average price of the most popular Dutch flower rose from €11.33 to €13.02 a gram, while other categories were statistically unchanged. One sample sold as the strongest flower measured 41.2% THC, and the researchers think cannabis oil may have been added. Because the lab switched methods in 2023, results before then are not compared as a trend. The monitor did not separate products from the government's regulated cultivation experiment from tolerated supply.",
+    "## Why it matters",
+    "The three markets sit at different points. North Carolina's hemp products had almost no state testing rules; Maine's licensed market is fine-tuning a mature regime; and the Netherlands measures what coffeeshops sell without fixing what growers produce. By our reading, labels are most reliable where testing is mandatory and enforced, and least reliable where it is voluntary.",
+    "The UNC authors said their aim was to build in-state capacity so manufacturers can test their supply chains confidentially. Nabarun Dasgupta, who leads the UNC Street Drug Analysis Lab, told Axios that controlling plant variability is part of the industry's responsibility, and that regulation needs resources and testing capacity to help.",
+    "## What to watch",
+    "The federal hemp cap takes effect on 11 December unless Congress acts, which would remove most of the gummies UNC tested from legal sale. In Maine, watch how labs and manufacturers adjust to the new rules. In the Netherlands, separate chemical results for products from the regulated cultivation experiment are due in later research reports."
+  ],
+  "sources": [
+    {"name": "UNC / NC Collaboratory: Price and Composition of NC-made Cannabis Edibles, end-of-project report (October 2026)", "url": "https://collaboratory.unc.edu/wp-content/uploads/sites/476/2026/10/price-and-composition-of-nc-made-cannabis-edible.pdf"},
+    {"name": "Axios Raleigh: THC gummies in North Carolina are not always what they appear (2 December 2026)", "url": "https://www.axios.com/local/raleigh/2026/12/02/thc-gummies-in-north-carolina-often-labeled-incorrectly"},
+    {"name": "The Marijuana Herald: Maine implements new recreational marijuana testing regulations today (7 December 2026)", "url": "https://themarijuanaherald.com/2026/12/maine-implements-new-recreational-marijuana-testing-regulations-today/"},
+    {"name": "Coffeeshopbond: THC-monitor 2025–2026 (1 December 2026)", "url": "https://coffeeshopbond.nl/nieuws/thc-monitor-2025-2026"},
+    {"name": "Cannabisindustrie.nl: THC-gehalte nederwiet 2026 (3 December 2026)", "url": "https://cannabisindustrie.nl/thc-gehalte-nederwiet-2026-thc-monitor/"}
+  ],
+  "visual": {"motif": "molecule", "big": "3 of 45", "label": "NC hemp gummy products labelled correctly"},
+  "banner": {
+    "title": "Labels Miss The Mark",
+    "highlight": ["LABELS"],
+    "sub": "UNC study finds 3 of 45 hemp gummies labelled right",
+    "divider": "Science desk",
+    "points": [{"icon": "flask", "text": "16 of 68 claims accurate"}, {"icon": "shield", "text": "Maine testing rules live"}, {"icon": "globe", "text": "Dutch flower 17% THC"}],
+    "corner": ["TESTING", "HEMP", "SAFETY", "LABELS"]
+  },
+  "watch": [
+    {"date": "2026-12-11", "text": "Federal hemp THC cap would remove most tested gummies from legal sale"}
+  ],
+  "tags": ["Testing", "Product safety", "North Carolina", "Maine", "Netherlands", "Hemp-derived THC", "Research"],
+  "image_prompt": "Premium product still life: three translucent gummy candies on a glass laboratory slide beside a slim glass test tube in a small metal rack, on a dark reflective surface, crisp clinical light with faint violet edge light, subject in the right half, dark empty space on the left, no text, no labels, no logos, no people",
+  "image_alt": "Three gummy candies on a glass slide next to a test tube in a rack",
+  "breaking": false
+}
