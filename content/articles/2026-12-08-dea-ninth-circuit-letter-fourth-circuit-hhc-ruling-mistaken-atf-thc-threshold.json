@@ -1,0 +1,114 @@
+{
+  "id": "dea-ninth-circuit-letter-fourth-circuit-hhc-ruling-mistaken-atf-thc-threshold",
+  "rank": 4,
+  "cat": "Federal",
+  "headline": "DEA tells Ninth Circuit the Fourth Circuit erred in its HHC ruling",
+  "dek": "The DEA told the Ninth Circuit that the Fourth Circuit misread its HHC rule and that the 11 December hemp redefinition will moot a second challenge.",
+  "key_points": [
+    "In a letter to the Ninth Circuit, the DEA said the Fourth Circuit 'mistakenly' treated its May 2026 HHC rule as newly scheduling the compound.",
+    "The Fourth Circuit vacated the rule 2-1 on 2 December in Bluestar Operations v. DEA, holding that HHC from hemp is hemp under the 2018 Farm Bill.",
+    "The DEA argues the new hemp definition taking effect on 11 December will moot IHC Investments' challenge, with argument set for February 2027.",
+    "Separately, the ATF proposed raising the THC line on its job applicant drug form from 0.03% to 0.3%; comments close on 5 February 2027."
+  ],
+  "body": [
+    "The Drug Enforcement Administration is not accepting last week's appeals court defeat over hexahydrocannabinol, or HHC. In a letter to the US Court of Appeals for the Ninth Circuit, the agency said the Fourth Circuit 'mistakenly' read its rule as newly placing HHC in Schedule I, and argued that a separate challenge in the Ninth Circuit should not follow it, Marijuana Moment reported on 8 December.",
+    "The letter matters beyond one cannabinoid. It shows how the DEA plans to use the new federal hemp definition, which takes effect on Friday 11 December, to end litigation over converted cannabinoids.",
+    "## The ruling the DEA is fighting",
+    "On 2 December, a divided Fourth Circuit panel granted a petition from Bluestar Operations, a North Carolina company that makes HHC products, and vacated the DEA's May 2026 rule listing HHC in Schedule I. Chief Judge Diaz wrote for the majority, joined by Judge Heytens; Judge Quattlebaum concurred in part and dissented in part, according to the published opinion. We covered the ruling on 3 December.",
+    "The majority held that the rule 'contravenes the text of the Farm Bill'. Because manufacturers make HHC from THC or CBD extracted from the cannabis plant, the court reasoned, HHC is a derivative of the plant even though the chemistry happens outside it. The court said HHC products with no more than 0.3% delta-9 THC fall within the 2018 definition of hemp.",
+    "## The DEA's answer",
+    "The DEA's letter answers one from IHC Investments, a hemp company challenging the same rule in the Ninth Circuit (No. 26-3739), which flagged the Fourth Circuit decision. The agency makes three arguments, as quoted by Marijuana Moment.",
+    "First, standing. The DEA says no party disputes that HHC was already regulated as a Schedule I THC before the rule; the only question is whether some HHC products count as hemp, and the rule does not decide that. On that view the rule, which created a separate listing and drug code for HHC, caused no injury.",
+    "Second, mootness. The DEA says the amended hemp definition will moot any conceivable challenge, and invites the Ninth Circuit to consider the statute as amended when it hears argument in February 2027.",
+    "Third, the merits. The DEA says the Fourth Circuit did not address its main argument: that a general listing of HHC is lawful even if specific HHC products are exempt as hemp.",
+    "> The DEA's bet is simple: by February, Congress will have changed the question the courts were asked.",
+    "## Why 11 December changes the case",
+    "The November 2025 hemp redefinition excludes synthetic cannabinoids that cannot be naturally produced by the cannabis plant, a piece that took effect on 12 November, and caps finished products at 0.4 mg of total THC per container from 11 December. A legal analysis from Cogent Law notes that the Fourth Circuit ruling does not answer how the amended definition applies to HHC. If the Ninth Circuit agrees with the DEA that the new law controls, HHC sellers' win in the Fourth Circuit may protect little past this week.",
+    "The Ninth Circuit's own history cuts the other way. Its 2022 decision in AK Futures v. Boyd Street Distro found that delta-8 THC products under the delta-9 limit were hemp, and the Fourth Circuit relied partly on it, The Marijuana Herald reported.",
+    "## A second agency resets its THC line",
+    "Another Justice Department agency is moving in the opposite direction. On 7 December, the Bureau of Alcohol, Tobacco, Firearms and Explosives published a 60-day notice in the Federal Register proposing to revise its Drug Activity Questionnaire, ATF Form 8620.12. The form defines 'marijuana and cannabis derivatives' as substances with 0.03% THC or more; the ATF would raise that to 0.3%, saying the change corrects the form to match federal standards.",
+    "The form screens about 3,750 people a year who are tentatively selected for ATF jobs, contracts, task forces and internships. The notice also widens the 'position of public responsibility' category to include firefighters, emergency medical technicians and some state and local employees. By our reading, the old figure was a tenth of the federal hemp line, so it treated some lawful hemp products as marijuana on paper.",
+    "## What to watch",
+    "Watch whether the DEA seeks rehearing in the Fourth Circuit or asks the Supreme Court to review the Bluestar decision. Watch the Ninth Circuit argument in February 2027. Comments on the ATF form close at midnight on 5 February 2027."
+  ],
+  "sources": [
+    {
+      "name": "Marijuana Moment",
+      "url": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/"
+    },
+    {
+      "name": "Bluestar Operations v. DEA, No. 26-1691 (4th Cir.)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca4/26-1691/26-1691-2026-12-02.html"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/dea-pushes-back-against-federal-court-ruling-striking-down-its-schedule-i-classification-of-hemp-derived-hhc/"
+    },
+    {
+      "name": "Cogent Law",
+      "url": "https://cogentlaw.com/latest-news/dea-hhc-schedule-i-rule-vacated-fourth-circuit"
+    },
+    {
+      "name": "Federal Register: ATF Form 8620.12 notice",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24750/agency-information-collection-activities-proposed-collection-comments-requested-revising-a"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/03/fourth-circuit-hhc-legal-hemp-vacates-dea-schedule-i-rule-bluestar/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "Feb '27",
+    "label": "Ninth Circuit argument on the DEA's HHC rule"
+  },
+  "banner": {
+    "title": "DEA Fights HHC Ruling",
+    "highlight": [
+      "HHC"
+    ],
+    "sub": "Agency says the Fourth Circuit misread its rule",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "gavel",
+        "text": "Ninth Circuit case pending"
+      },
+      {
+        "icon": "doc",
+        "text": "New hemp law cited"
+      },
+      {
+        "icon": "shield",
+        "text": "ATF form to use 0.3%"
+      }
+    ],
+    "corner": [
+      "DEA",
+      "COURTS",
+      "HEMP",
+      "HHC"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-11",
+      "text": "New federal hemp definition takes full effect"
+    },
+    {
+      "date": "2027-02-05",
+      "text": "Comment deadline on ATF drug questionnaire THC change"
+    }
+  ],
+  "tags": [
+    "DEA",
+    "Courts",
+    "Hemp",
+    "Hemp-derived THC",
+    "Delta-8 THC"
+  ],
+  "image_prompt": "Premium product still life: a dark wooden judge's gavel lying next to a single small amber glass chemistry vial with a dropper, soft studio light with a faint violet edge glow, subject in the right half, dark space on the left, no text, no people",
+  "image_alt": "A judge's gavel next to an amber glass vial",
+  "edition": "2026-12-08-pm",
+  "published": "2026-12-08T18:13:00+02:00"
+}

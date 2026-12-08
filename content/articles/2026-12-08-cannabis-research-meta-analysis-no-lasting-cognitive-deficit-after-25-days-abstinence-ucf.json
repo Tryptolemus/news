@@ -1,0 +1,96 @@
+{
+  "id": "cannabis-research-meta-analysis-no-lasting-cognitive-deficit-after-25-days-abstinence-ucf",
+  "rank": 8,
+  "cat": "Science",
+  "headline": "Cannabis research: no lasting cognitive deficit after 25 days off",
+  "dek": "A UCF meta-analysis of eight studies found no overall cognitive gap in people who stopped using cannabis, but a small executive-function effect.",
+  "key_points": [
+    "The meta-analysis in the journal Cannabis pooled eight studies comparing people who used cannabis, abstinent for at least 25 days, with non-users.",
+    "It found no significant difference overall or in attention, memory retrieval, learning or verbal skills.",
+    "It did find a small but significant gap in abstraction and executive function, in an analysis the authors call underpowered.",
+    "The authors say limited conclusions can be drawn and that 25 days may be too short to rule out THC still in the body."
+  ],
+  "body": [
+    "Does cannabis leave lasting damage to thinking once people stop? A new meta-analysis from the University of Central Florida says the evidence for that is still weak, while finding one small exception.",
+    "The paper, by Mark Crisafulli, Jessica Flori and Michael Dunn, was published on 12 November in the journal Cannabis and drew wider attention this week after NORML highlighted it on 7 December. It pooled studies that tested people who used cannabis after at least 25 days without it, against people who did not use drugs.",
+    "## What they found",
+    "From 3,611 records, the team found only eight studies that met their criteria, covering more than 1,200 participants, according to NORML. They limited the search to studies published after 2011, to reflect today's stronger products, though one used older data. Six studied adults and two adolescents, and abstinence ran from 28 days to three months.",
+    "Across all cognitive domains, the difference between former users and controls was not significant (effect size 0.17). Nor were the differences in attention (0.22), forgetting and retrieval (0.31), learning (0.29) or verbal and language skills (0.41).",
+    "One domain stood out. In abstraction and executive function, the skills behind planning, decision-making and working memory, the controls did better, with a small but statistically significant effect size of 0.27, based on four studies. The authors stress this should be read with caution because the analysis was underpowered.",
+    "> The honest headline is not 'cannabis is harmless to the brain' but 'the studies we have are too few and too uneven to show lasting harm'.",
+    "## The limits the authors flag",
+    "The paper is unusually frank about its weaknesses. Heterogeneity between studies was very high, and two outliers had to be removed in a second analysis, which still found no overall effect. Eight studies is a small base.",
+    "The selection process shows how thin the field is. Of 170 possibly relevant studies, the most common reasons for exclusion were no prolonged abstinence requirement (27 studies), no standardised behavioural test (23) and no healthy control group (18). The review was pre-registered on the PROSPERO database and searched PsycInfo, PsycArticles, PubMed and Medline. For the executive-function result, a fail-safe test suggested that 10 more studies showing no effect would be enough to cancel it out.",
+    "The authors also question the 25-day cut-off itself. THC is stored in body fat and can be re-released into the blood; it can be detected in fat for up to four weeks after last use, and its half-life in chronic users has been reported at five to 13 days. So some 'residual' effects may simply be THC still in the body.",
+    "They are sharper still about the wider literature. Many studies that describe 'long-term' or 'residual' effects required less than 24 hours of abstinence, they write, which means they measured acute effects and labelled them lasting. Other common flaws: self-reported rather than tested cognition, and no healthy control group. Their own conclusion is measured: the data cannot show that cannabis is free of lasting effects, only that the evidence for them is lacking.",
+    "## Where it fits",
+    "The result echoes Dunn's earlier meta-analysis with Amy Schreiner, published in 2012, which found no evidence of enduring negative effects in studies before that date. NORML's Paul Armentano said the findings should ease fears that acute effects persist long after use.",
+    "The new review measures cognition after a break, not while people are using. It says nothing about impairment while high, driving, or adolescent brain development under ongoing use. Those questions matter for regulators setting age limits, potency caps and impaired-driving rules, and this paper does not answer them.",
+    "For the industry and for policy debates, it is one more data point that long-term cognitive harm in adults who stop is smaller and less certain than often claimed, alongside a clear call for better-designed studies.",
+    "## What to watch",
+    "Watch for larger longitudinal studies with longer verified abstinence and proper controls, which the authors say are needed before firm conclusions can be drawn, and for whether the executive-function signal holds up as more data arrive."
+  ],
+  "sources": [
+    {
+      "name": "Cannabis (journal) via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821439/"
+    },
+    {
+      "name": "DOI: 10.26828/cannabis/2026/000382",
+      "url": "https://doi.org/10.26828/cannabis/2026/000382"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/blog/2026/12/07/meta-analysis-no-differences-in-overall-neurocognitive-performance-between-cannabis-consumers-and-abstainers/"
+    },
+    {
+      "name": "PubMed: Schreiner and Dunn (2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22731735/"
+    },
+    {
+      "name": "Business of Cannabis",
+      "url": "https://businessofcannabis.com/cannabis-news-today-tuesday-8-december-2026-hemp-ban-fight-intensifies-as-farm-b/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "0.27",
+    "label": "only significant effect: executive function"
+  },
+  "banner": {
+    "title": "No Lasting Cognitive Gap Found",
+    "highlight": [
+      "Cognitive"
+    ],
+    "sub": "UCF meta-analysis of eight studies, 25+ days abstinent",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "8 studies pooled"
+      },
+      {
+        "icon": "chart",
+        "text": "Small executive effect"
+      },
+      {
+        "icon": "doc",
+        "text": "Authors urge caution"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "BRAIN",
+      "RESEARCH",
+      "STUDY"
+    ]
+  },
+  "tags": [
+    "Research",
+    "Mental health"
+  ],
+  "image_prompt": "Premium product still life: a translucent glass model of a human brain resting beside a single small cannabis leaf on a dark reflective surface, soft studio light with a faint violet edge glow, subject in the right half, dark space on the left, no text, no people",
+  "image_alt": "A glass brain model beside a cannabis leaf",
+  "edition": "2026-12-08-pm",
+  "published": "2026-12-08T18:13:00+02:00"
+}
