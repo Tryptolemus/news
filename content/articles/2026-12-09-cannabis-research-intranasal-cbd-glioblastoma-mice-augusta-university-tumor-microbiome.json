@@ -1,0 +1,104 @@
+{
+  "id": "cannabis-research-intranasal-cbd-glioblastoma-mice-augusta-university-tumor-microbiome",
+  "edition": "2026-12-09-am",
+  "rank": 7,
+  "published": "2026-12-09T06:08:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: nasal CBD slowed brain tumours in mice, study finds",
+  "dek": "An Augusta University study published on 7 December found nasal CBD slowed glioblastoma and extended survival in mice; human benefit is unproven.",
+  "key_points": [
+    "Researchers gave mice with glioblastoma a daily intranasal synthetic CBD isolate or a vehicle control, across three randomised cohorts of nine animals per arm.",
+    "CBD restricted tumour progression and lengthened median survival, with a log-rank P value of 0.0084, the paper in Biomedicine & Pharmacotherapy reports.",
+    "Treated tumours showed a less even microbial mix, a bacterial genus called Delftia, and broken-down mast cells and eosinophils.",
+    "The authors call the findings exploratory; the work was backed by Medicinal Cannabis of Georgia, which holds an FDA orphan drug designation for CBD in malignant glioma."
+  ],
+  "body": [
+    "A team at Augusta University in Georgia reports that cannabidiol sprayed into the nose slowed the growth of glioblastoma, the most aggressive common brain cancer, and lengthened survival in mice. The paper was published online on Monday 7 December in the journal Biomedicine & Pharmacotherapy, and its industry partner, Medicinal Cannabis of Georgia, announced it the next day.",
+    "The result is preclinical. It was done in a mouse model, the authors describe it as hypothesis-generating, and the company's own release says it does not establish safety or efficacy in people.",
+    "## What the researchers did",
+    "Glioblastoma resists standard treatment partly because its tumour environment suppresses the immune system and partly because the blood-brain barrier keeps many drugs from reaching it, the abstract notes. Delivery through the nose is one way researchers are trying to get around the second problem.",
+    "According to the abstract indexed on PubMed, the team implanted mouse glioblastoma cells (the GL261-Luc2 line) into the brains of immunocompetent mice. Across three randomised cohorts, with nine animals in each arm, mice received either a daily intranasal dose of a synthetic CBD isolate or the same vehicle without CBD.",
+    "An earlier preprint of the work, posted on bioRxiv in July, gives the protocol: a THC-free synthetic isolate dissolved in a mucus-adhesive gel, 2.25 milligrams per mouse per day, given for 12 days starting nine days after the tumours were implanted. The intranasal route is meant to deliver the compound to the brain directly, bypassing much of the blood-brain barrier that blocks many cancer drugs.",
+    "## What they found",
+    "CBD significantly restricted tumour growth and prolonged median survival, with a log-rank P value of 0.0084, the journal abstract says.",
+    "The team also sequenced bacterial DNA from individual tumour cores, seven from treated mice and eight from controls. Treated tumours had a less even microbial mix and a different overall community. A bacterial genus called Delftia made up about 34% of reads in treated tumours, against none in controls. Imaging and flow cytometry showed extensive degranulation of mast cells and eosinophils, two kinds of immune cell, along with signs of their breakdown in the tumour bed.",
+    "The published version is more cautious than the preprint, which described dramatic tumour regression and Delftia reaching 71% of the microbial community. The journal paper frames the microbial and immune changes as exploratory and calls for controlled, germ-free validation studies.",
+    "> A mouse result is a reason to run a trial, not a reason to change treatment.",
+    "## Who paid for it",
+    "The research received seed funding from the Dental College of Georgia and support from Medicinal Cannabis of Georgia, the company said. Three authors, Lei P. Wang, Babak Baban and Jack C. Yu, disclosed their association with the company in the manuscript.",
+    "Medicinal Cannabis of Georgia received FDA orphan drug designation in August 2025 for CBD as a potential treatment for malignant glioma, The Marijuana Herald reported. That status brings development incentives but is not approval. Intranasal CBD remains investigational for glioblastoma, the company's release states.",
+    "## The limits",
+    "Mouse tumour models often fail to predict results in patients. The sample was small, 18 mice in the preprint's description, and the methods describe a single tumour cell line in a single mouse strain. The study cannot yet say whether the microbial and immune changes caused the slower growth or simply accompanied it; the company's notice says no causal link is established. And the dose, given as a concentrated gel into a mouse nose, does not translate directly to any human product.",
+    "Nothing in the study supports using retail CBD products for brain cancer. The formulation was a pharmaceutical-grade synthetic isolate in a purpose-built carrier, given under laboratory conditions.",
+    "## What it means for the industry",
+    "For cannabinoid drug developers, the paper adds to a small but growing body of work on nose-to-brain delivery, a route that could matter for several neurological targets. Investors should read such releases closely, separating peer-reviewed data from the promotional framing that accompanies them.",
+    "## What to watch",
+    "Watch for an investigational new drug filing or a first-in-human study from the company, which would be the real test. Watch for independent groups trying to replicate the survival result. And watch whether follow-up work in germ-free mice confirms or rules out the role of tumour bacteria."
+  ],
+  "sources": [
+    {
+      "name": "Biomedicine & Pharmacotherapy (Wang et al., 2026, via publisher)",
+      "url": "https://authors.elsevier.com/sd/article/S0753-3322(26)01147-9"
+    },
+    {
+      "name": "Unbound MEDLINE (PubMed abstract)",
+      "url": "https://www.unboundmedicine.com/medline/research/hashish"
+    },
+    {
+      "name": "bioRxiv preprint",
+      "url": "https://doi.org/10.64898/2026.07.12.737962"
+    },
+    {
+      "name": "Medicinal Cannabis of Georgia (press release)",
+      "url": "https://www.24-7pressrelease.com/press-release/541130/medicinal-cannabis-of-georgia-announces-promising-preclinical-results-of-intranasal-cannabidiol-in-glioblastoma"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/intranasal-cbd-cancer/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "18 mice",
+    "label": "in the intranasal CBD glioblastoma study"
+  },
+  "banner": {
+    "title": "Nasal CBD Slows Tumours in Mice",
+    "highlight": [
+      "Nasal",
+      "CBD"
+    ],
+    "sub": "Augusta University study; human benefit unproven",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Preclinical mouse study"
+      },
+      {
+        "icon": "chart",
+        "text": "Longer median survival"
+      },
+      {
+        "icon": "doc",
+        "text": "Company-backed research"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "CBD",
+      "BRAIN",
+      "RESEARCH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "CBD",
+    "Medical cannabis",
+    "Georgia"
+  ],
+  "image_prompt": "Premium product still life: a small white pharmaceutical nasal spray bottle with no label standing beside a glass laboratory petri dish holding a few green cannabis leaves, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "An unlabelled nasal spray bottle beside a petri dish holding cannabis leaves",
+  "breaking": false
+}

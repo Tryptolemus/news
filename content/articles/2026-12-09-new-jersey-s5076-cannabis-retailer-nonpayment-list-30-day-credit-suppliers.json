@@ -1,0 +1,111 @@
+{
+  "id": "new-jersey-s5076-cannabis-retailer-nonpayment-list-30-day-credit-suppliers",
+  "edition": "2026-12-09-am",
+  "rank": 4,
+  "published": "2026-12-09T06:08:00+02:00",
+  "cat": "States",
+  "headline": "New Jersey bill would list cannabis retailers that pay suppliers late",
+  "dek": "Senate President Scutari's S5076 caps cannabis trade credit at 30 days and lists late-paying stores; both chambers hold hearings on 10 December.",
+  "key_points": [
+    "Senate President Nicholas Scutari and Assemblymember Annette Quijano introduced S5076 and A5829 on 7 December; both get committee hearings on 10 December.",
+    "Suppliers would report retailer debts unpaid after 30 days; stores that do not pay or dispute within ten business days go on a confidential nonpayment list.",
+    "Listed retailers could buy only cash on delivery or prepaid, and credit extended to them in breach of the rule would be unenforceable.",
+    "Late payment is an industry-wide problem: a US credit bureau for the sector says more than half of reported invoices are paid late."
+  ],
+  "body": [
+    "New Jersey wants to stop cannabis retailers from paying their suppliers late, or not at all. A bill introduced on Monday 7 December by Senate President Nicholas Scutari would cap trade credit to retailers at 30 days and create a state-run list of stores that fall behind, cutting them off from credit until they pay.",
+    "The measure, S5076, and its Assembly twin, A5829 from Assemblymember Annette Quijano, move fast: both are on committee agendas for Thursday 10 December at 10 a.m., three days after introduction, according to the Legislature's calendar.",
+    "## How the nonpayment list would work",
+    "Under the bill text, the Cannabis Regulatory Commission would build or buy a secure electronic system, tied to the state's seed-to-sale tracking, where suppliers report unpaid debts. A 'receiving licensee' is a Class 5 retailer or its affiliate; a 'supplying licensee' is any licence class that sells or delivers to retailers, including distributors and delivery services when they haul on credit.",
+    "A supplier would have to report any obligation still unpaid more than 30 days after delivery, within ten business days of it becoming delinquent. The commission would then notify the retailer, which would have ten business days to pay or file a dispute. If it does neither, it goes on the list. The list would show the store's name, address and the number of delinquent debts, but not the amounts, and only licensees and the commission could see it.",
+    "Removal would be immediate once the debt is paid, the report is found to be wrong, or the commission orders it after a confidential dispute process run with the Office of Administrative Law. The commission would have two years after enactment to launch the system. The vendor would be barred from using the data for credit scoring or any other commercial purpose.",
+    "## Hard limits on credit",
+    "The bill goes further than a blacklist. No supplier could extend credit to any retailer for more than 30 days from delivery, and every invoice would have to show the delivery date and the payment due date. A retailer on the list could buy only cash on delivery or prepaid. Any credit extended to a listed retailer in breach of those rules would be unenforceable as a matter of law, which puts the risk on the supplier that ignores the list.",
+    "Distributors and delivery firms could not haul on credit for a listed store, except for returns, testing, recalls or destruction required by law. Set-offs between unaffiliated companies would be allowed only by prior written agreement disclosed to the commission.",
+    "> New Jersey would borrow alcohol's credit rules because cannabis cannot borrow a bank's.",
+    "## Why lawmakers say it is needed",
+    "The bill's statement says suppliers have little recourse against retailers that do not pay, because federal prohibition keeps state-licensed businesses away from normal banking and credit services, leaving costly debt-collection lawsuits as the main option. It also flags a quieter risk: a supplier that forgives debts in exchange for concessions could gain so much leverage over a retailer that it becomes a de facto owner. The model, it says, is the reporting system already used in the alcohol trade.",
+    "The bill is broader than credit. Its synopsis says it also amends rules on sales, product handling and employee practices; the full text runs to 22 pages, according to the Legislature's bill page.",
+    "New Jersey's market is large enough for the stakes to be real. The Marijuana Herald, citing the Cannabis Regulatory Commission, reports $1.16 billion in sales in 2025 and $540 million in recreational sales in the first half of 2026.",
+    "## A problem across North America",
+    "Suppliers elsewhere are fixing the same problem with their own contracts. In Canada, StratCann reported on 8 December that marketing agencies, recruiters and packaging firms burned by unpaid invoices now demand deposits, retainers and shorter terms. One agency chief said she had laid off staff and given up leases when clients did not pay, and now asks for 50% up front unless a client has earned 30-day terms.",
+    "In the US, Brett Gelfand of the Cannabiz Credit Association told StratCann that more than half of invoices across the tradelines reported to his bureau are paid late, and that his collection arm has processed more than $250 million in delinquent accounts. A big brand, he warned, is not automatically a safe customer.",
+    "## What it means for operators",
+    "For New Jersey cultivators and manufacturers, the bill would turn a private collections fight into a compliance matter, with the regulator holding the list. For retailers running on stretched supplier credit, 30-day terms would tighten cash flow, and landing on the list would force prepayment at the worst moment. Distributors would need systems to check the list before every credit delivery.",
+    "## What to watch",
+    "Watch Thursday's hearings in the Senate Judiciary Committee and the Assembly Oversight, Reform and Federal Relations Committee for amendments to the 30-day cap, the dispute process or the two-year launch window. Watch whether retailer groups push back. And watch other states with similar complaints from growers, as a New Jersey law could become a template."
+  ],
+  "sources": [
+    {
+      "name": "New Jersey Legislature (S5076)",
+      "url": "https://njleg.state.nj.us/bill-search/2026/S5076"
+    },
+    {
+      "name": "New Jersey Legislature (S5076 text)",
+      "url": "https://pub.njleg.gov/Bills/2026/S5500/5076_I1.HTM"
+    },
+    {
+      "name": "New Jersey Legislature (calendar, 10 December)",
+      "url": "https://pub.njleg.state.nj.us/publications/legislative-calendar/120826.htm"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/new-jersey-lawmakers-introduce-bills-to-revise-marijuana-industry-regulations-hearings-set-for-thursday/"
+    },
+    {
+      "name": "StratCann",
+      "url": "https://stratcann.com/news/burned-by-non-payment-cannabis-service-providers-tighten-terms/"
+    }
+  ],
+  "visual": {
+    "motif": "calendar",
+    "mon": "DEC",
+    "day": "10",
+    "big": "30 days",
+    "label": "maximum trade credit to New Jersey retailers"
+  },
+  "banner": {
+    "title": "New Jersey Targets Late Payers",
+    "highlight": [
+      "Late",
+      "Payers"
+    ],
+    "sub": "S5076 would cap cannabis trade credit at 30 days",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "doc",
+        "text": "State nonpayment list"
+      },
+      {
+        "icon": "coin",
+        "text": "Cash on delivery if listed"
+      },
+      {
+        "icon": "gavel",
+        "text": "Hearings 10 December"
+      }
+    ],
+    "corner": [
+      "NEW",
+      "JERSEY",
+      "CREDIT",
+      "RETAIL"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-10",
+      "text": "New Jersey Senate Judiciary and Assembly Oversight committees hear S5076 and A5829"
+    }
+  ],
+  "tags": [
+    "New Jersey",
+    "Licensing",
+    "Cannabis banking",
+    "Canada"
+  ],
+  "image_prompt": "Premium product still life: a neat stack of blank cream paper invoices held by a brass binder clip next to a small closed metal cash box, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "A stack of blank invoices beside a small metal cash box",
+  "breaking": false
+}
