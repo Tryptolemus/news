@@ -1,0 +1,64 @@
+{
+  "id": "cannabis-research-stroke-odds-aha-abstract-brfss-442906-adults-tulane",
+  "edition": "2026-12-09-pm",
+  "rank": 5,
+  "published": "2026-12-09T18:09:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: survey of 442,906 adults ties use to stroke odds",
+  "dek": "A Tulane abstract presented at the American Heart Association meeting links past-month cannabis use to more reported strokes, but not heart attacks.",
+  "key_points": [
+    "Researchers analysed federal BRFSS survey answers from 442,906 U.S. adults collected between 2020 and 2024.",
+    "People who used cannabis on 1 to 5 days a month had 40% higher odds of a reported stroke than non-users; heavy users had 25% higher odds.",
+    "The study found no statistically significant link with heart attack, and no clear rise in risk with more frequent use.",
+    "It is a preliminary, cross-sectional conference abstract based on self-reports, so it shows association, not cause."
+  ],
+  "body": [
+    "A large analysis of U.S. survey data presented at the American Heart Association's Scientific Sessions 2026 has found that adults who use cannabis are more likely to report having had a stroke than those who do not. The work, led by Aabha Divya, an assistant professor of cardiothoracic surgery at Tulane University School of Medicine, drew new coverage on 9 December after its presentation at the Chicago meeting in early November.",
+    "The finding comes with heavy caveats. It is a conference abstract, not a peer-reviewed paper, and it rests on what people told a telephone survey at a single point in time. But its size, and the fact that it separates stroke from heart attack, make it one of the more useful recent data points on cannabis and cardiovascular health.",
+    "## What the researchers did",
+    "The team used the Behavioral Risk Factor Surveillance System, the federal government's large telephone survey of adult health, covering the years 2020 to 2024. Only some states ask the survey's optional cannabis questions, between 16 and 24 a year, so the analysis was limited to those states. In total, 442,906 adults were included.",
+    "Cannabis use was measured as the number of days in the past month a person used it in any form, whether smoked, vaped or eaten. The outcome was whether a health professional had ever told the person they had cardiovascular disease, defined as a heart attack, a stroke or coronary heart disease. The survey did not record potency or amounts.",
+    "## What they found",
+    "Compared with people who did not use cannabis, those who used it on 1 to 5 days a month had 23% higher odds of reporting cardiovascular disease. Those who used it on 16 to 30 days a month, the heaviest group, had 21% higher odds, according to the AHA's release.",
+    "The signal was concentrated in stroke. Low-frequency users had 40% higher odds of a reported stroke, and heavy users 25% higher. There was no statistically significant association with heart attack. The pattern held regardless of whether people smoked, vaped or ate cannabis, Scientific Inquirer reported.",
+    "> The striking result is not the stroke link but its shape: no clear dose effect, and no heart attack signal.",
+    "## Reading the result carefully",
+    "Two features of the data argue for caution. First, the risk did not rise steadily with more frequent use. Light users showed a higher stroke association than heavy users, which is the opposite of what a simple causal story would predict. That could reflect differences between the groups that the survey could not capture, or chance.",
+    "Second, the design cannot show which came first. Someone who had a stroke may have started using cannabis afterwards, for example for symptoms, and both use and diagnoses were self-reported. The authors and the AHA both flagged these limits, and described the results as preliminary until a full paper is published.",
+    "Robert L. Page II, who chaired the writing group for the AHA's 2020 scientific statement on cannabis and was not involved in the study, commented on the findings in the association's release.",
+    "## Why the numbers matter",
+    "Use is rising fast. According to the coverage, about one in six U.S. adults reported cannabis use in the past month in 2024, up from one in ten in 2020. At that scale, even modest increases in the odds of stroke would matter for public health, and for how doctors talk to older patients about cannabis.",
+    "The study also fits a broader pattern of observational work this year. As we reported on 29 November, an analysis of surgical patients found higher odds of heart attack around surgery in people who used cannabis. Today's abstract points the other way on heart attack but adds weight to concerns about stroke, which shows how far the field still is from a settled picture.",
+    "## What it means for the industry",
+    "For operators, studies like this feed directly into labelling and warning debates, especially for products aimed at older consumers and medical patients. Large data sets that separate stroke from heart attack give regulators more specific findings to weigh when they write warning language. None of this changes what is legal to sell, but it shapes how products can be marketed.",
+    "## What to watch",
+    "Watch for the full peer-reviewed paper, which should show how the researchers adjusted for tobacco, alcohol, age and other risk factors. Watch, too, for studies that measure dose and potency directly, which this survey could not, and for any update to the AHA's 2020 position on cannabis."
+  ],
+  "sources": [
+    {"name": "American Heart Association via EurekAlert", "url": "https://www.eurekalert.org/news-releases/1149492"},
+    {"name": "Scientific Inquirer", "url": "https://scientificinquirer.com/2026/12/09/cannabis-use-linked-to-higher-odds-of-stroke-in-survey-of-nearly-half-a-million-americans/"},
+    {"name": "MetaFlora News (surgery and heart attack)", "url": "https://news.metaflora.xyz/2026/11/29/cannabis-research-surgery-heart-attack-risk-46-percent-asa-44312-patients/"}
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "+40%",
+    "label": "stroke odds for light users vs non-users"
+  },
+  "banner": {
+    "title": "Cannabis Use And Stroke Odds",
+    "highlight": ["Stroke"],
+    "sub": "AHA abstract: 442,906 adults, no heart attack link",
+    "divider": "Science desk",
+    "points": [
+      {"icon": "doc", "text": "442,906 survey answers"},
+      {"icon": "chart", "text": "+40% stroke odds, light use"},
+      {"icon": "flask", "text": "Preliminary, not causal"}
+    ],
+    "corner": ["RESEARCH", "HEART", "STROKE", "SURVEY"]
+  },
+  "watch": [],
+  "tags": ["Research", "Medical cannabis"],
+  "image_prompt": "Premium product still life: a glass anatomical heart model on a dark surface beside a small closed glass jar of cannabis flower, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A glass heart model beside a small jar of cannabis flower",
+  "breaking": false
+}

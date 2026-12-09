@@ -1,0 +1,67 @@
+{
+  "id": "california-catalyst-dcc-metrc-lawsuit-diversion-burner-distros-500-million-suit",
+  "edition": "2026-12-09-pm",
+  "rank": 3,
+  "published": "2026-12-09T18:09:00+02:00",
+  "cat": "States",
+  "headline": "California: Catalyst lawsuit says Metrc fails to flag diversion",
+  "dek": "A court ordered California's cannabis regulator to make its Metrc system flag suspicious sales. The DCC has appealed, and a separate $500 million suit is pending.",
+  "key_points": [
+    "Catalyst's parent, HNHPC Inc., won a ruling that California's track-and-trace setup does not flag irregular transactions as state law requires.",
+    "A final judgment on 4 August 2026 gave the Department of Cannabis Control six months to set objective criteria for an irregularity; the DCC has appealed.",
+    "A separate group of licensees sued the DCC in June for $500 million, saying they paid more than $4 million in fees for oversight they never received.",
+    "State figures suggest unlicensed channels supply roughly 60% of the cannabis consumed in California."
+  ],
+  "body": [
+    "California's legal cannabis market is the largest in the country, at roughly $4 billion a year, and a five-year court fight is now testing whether the state's tracking system can do the one job the law gave it: spot product leaking from licensed businesses into the illicit market. A commentary published in Fortune on 9 December by WeedWeek editor Alex Halperin set out the case for a national audience, and it lands as regulators in more than 20 states rely on the same software.",
+    "The dispute pits the dispensary chain Catalyst, through its parent HNHPC Inc., against the Department of Cannabis Control. A judge has already found that the state's Metrc setup falls short of the law. The department has appealed rather than propose a fix, and a second lawsuit from a group of licensees is seeking $500 million.",
+    "## What Catalyst argued",
+    "Catalyst sued in 2021. Its central claim is that California let licensed companies operate so-called burner distros, distribution licences that buy large volumes of cannabis and then divert it to the illicit market before closing. The company argued that the state knew the pattern and chose to look away, and that the Metrc-based system, known as CCTT-Metrc, is a failure the regulator will not admit.",
+    "The legal hook is narrow. Section 26067 of California's Business and Professions Code requires the state's track-and-trace database to be designed to flag irregularities for investigation. Catalyst pointed to obvious red flags the system does not raise, such as a distributor that buys far more than it sells.",
+    "## What the court found",
+    "A lower court first dismissed the case, but the Fourth District Court of Appeal revived it in 2023, according to Cannabis Industry Journal. In Orange County Superior Court, Judge Lee Gabriel then sided with Catalyst. Fortune reported that the judge cited a 2020 internal state document conceding that the system did not flag irregularities, and found that the department's reports lacked objective criteria for suspicious activity.",
+    "Cannabis Industry Journal reported that the final judgment, dated 4 August 2026, found that the system does not flag irregular transactions and that state analysts review data by hand without defined criteria. It gave the department six months to set objective criteria for what counts as an irregularity. By our count, that window would close around 4 February 2027, although an appeal can change the timetable. The order does not require California to replace Metrc, and licensees must keep recording their data in it.",
+    "The department's position, as described by Fortune, is that installing and using Metrc meets its legal duty and that a licensee cannot dictate how it enforces the law. It says it does investigate diversion and has revoked distributor licences. In an earlier filing it described burner distros as hypothetical illegal operations. Catalyst's lawyer, Jeff Augustini, predicted an appeal could add one to two years to the case.",
+    "> A tracking system that records every gram but flags nothing is a ledger, not a control.",
+    "## A $500 million follow-on",
+    "In June, a separate group of California cannabis companies sued the department for $500 million, Fortune reported. They say they paid more than $4 million in application and licensing fees and did not get the oversight those fees were meant to buy, and they call the state's failure to stop diversion catastrophic for their businesses. The department has asked the court to dismiss, arguing that the plaintiffs have not shown the tracking system exists to protect them from the harm they describe. The complaint has been posted publicly.",
+    "## The numbers behind the fight",
+    "The scale of the illicit market is not in dispute. At a legislative hearing in April, DCC director Clint Kellum said only about 40% of the cannabis consumed in California is bought legally. A state-commissioned study by ERA Economics, cited by Cannabis Industry Journal, found that unregulated channels supply about 2.4 million of the 3.8 million pounds consumed in the state. That works out to roughly 63% by our calculation.",
+    "California's Metrc contract is a four-year deal worth $123 million, according to Fortune. Metrc did not respond to Halperin's questions. Its chief executive, Michael Johnson, said in a 2023 interview that the data can be used for enforcement, a point Catalyst's case turns on: the data exists, but the state has not set rules for when it should trigger an investigation.",
+    "## Why it matters beyond California",
+    "Metrc is the dominant track-and-trace vendor in U.S. cannabis, used in more than 20 states, and New York adopted it last year. If California's courts hold that a regulator must actively flag suspicious patterns rather than simply collect data, licensees in other states could test similar arguments, and regulators may face pressure to publish the criteria they use. For operators, objective flags would mean more scrutiny of supply chains that look unbalanced on paper, but also a clearer case that taxes and fees buy real enforcement against competitors who divert.",
+    "## What to watch",
+    "Watch the appeal of the HNHPC judgment and whether the department proposes any irregularity criteria while it is pending. The court's ruling on the motion to dismiss the $500 million suit will show whether licensees can seek damages over weak enforcement. And watch the department's next diversion actions against distributors, which are the clearest sign of whether the tracking data is being put to use."
+  ],
+  "sources": [
+    {"name": "Fortune", "url": "https://fortune.com/2026/12/09/california-cannabis-lawsuit-metrc-diversion-legal-weed"},
+    {"name": "Cannabis Industry Journal", "url": "https://www.cannabisindustryjournal.com/feature_article/california-court-orders-dcc-to-overhaul-cannabis-track-and-trace-system/"},
+    {"name": "California Legislature hearing record (CalMatters Digital Democracy)", "url": "https://calmatters.digitaldemocracy.org/hearings/h-13482"},
+    {"name": "Complaint: licensees v. Department of Cannabis Control", "url": "https://drive.google.com/file/d/1scy4PkbwL2G55Hs02yb1kb6RzSHwi8hF/view?usp=drive_link"}
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "$500M",
+    "label": "damages sought from California's regulator"
+  },
+  "banner": {
+    "title": "Metrc Tracking On Trial",
+    "highlight": ["Metrc"],
+    "sub": "Catalyst v. DCC: court says system fails to flag diversion",
+    "divider": "State desk",
+    "points": [
+      {"icon": "gavel", "text": "DCC has appealed"},
+      {"icon": "coin", "text": "$500M follow-on suit"},
+      {"icon": "chip", "text": "Metrc in 20+ states"}
+    ],
+    "corner": ["CALIFORNIA", "COMPLIANCE", "COURTS", "TRACKING"]
+  },
+  "watch": [
+    {"date": "2027-02-04", "text": "Approximate end of the six-month window for California's DCC to set irregularity criteria, subject to its appeal (MetaFlora calculation)"}
+  ],
+  "tags": ["California", "Courts", "Illicit market", "Licensing"],
+  "image_prompt": "Premium product still life: a barcode-labelled sealed cannabis jar with a blank white label beside a dark wooden judge's gavel, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A sealed jar with a blank label next to a wooden gavel",
+  "x_post": "A California judge found the state's Metrc tracking setup fails to flag suspicious cannabis sales, as the law requires. The regulator has appealed, and licensees have filed a separate $500M suit.",
+  "breaking": false
+}

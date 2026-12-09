@@ -1,0 +1,66 @@
+{
+  "id": "pennsylvania-hemp-shops-cbd-federal-ban-11-december-black-bear-dispensary",
+  "edition": "2026-12-09-pm",
+  "rank": 2,
+  "published": "2026-12-09T18:09:00+02:00",
+  "cat": "States",
+  "headline": "Pennsylvania hemp shops face federal ban with no adult-use market",
+  "dek": "From 11 December, the federal hemp THC cap reaches Pennsylvania stores selling gray-zone products, in a state with no adult-use market to catch them.",
+  "key_points": [
+    "Pennsylvania hemp retailers say the 0.4 mg per container cap that starts on 11 December would make even their CBD tinctures and pet products illegal.",
+    "Black Bear Dispensary, a veteran-owned chain with five stores in western Pennsylvania and about 40 staff, is among the businesses exposed.",
+    "Unlike most of its neighbours, Pennsylvania has no adult-use cannabis market, so adult consumers of hemp THC have no licensed alternative in the state.",
+    "Legalization bills failed in 2025 and 2026; the governor's budget had counted on $729 million in first-year cannabis tax revenue."
+  ],
+  "body": [
+    "Pennsylvania is one of the places where the federal hemp ban will bite hardest. When the 0.4 milligram per container cap on total THC takes effect on Friday 11 December, hemp shops across the state lose the legal footing for most of what they sell, and adults who buy those products have nowhere licensed to go: Pennsylvania still has only a medical marijuana programme.",
+    "A report published on 9 December by the USA Today Network, carried by Keystone Newsroom, followed retailers through the final week. Their message was consistent: the change is not limited to intoxicating drinks and gummies, and it reaches deep into the non-intoxicating CBD products that have been sold openly for years.",
+    "## The gray zone closes",
+    "Since the 2018 Farm Bill, hemp has been defined by its delta-9 THC content: under 0.3% on a dry-weight basis. Products made from hemp, including those with meaningful amounts of THC in a can or a gummy, have lived in what retailers call a gray zone, legal under federal law as long as the dry-weight test was met. The amendment taking effect on Friday replaces that with a cap on total THC per container, which most finished products exceed.",
+    "Black Bear Dispensary, a veteran-owned hemp retailer with five stores in Meadville, Grove City, Clarion, Regent Square and Bridgeville and about 40 employees, is typical of the businesses caught by the change. Co-owner Carrie Worsk told the paper that even CBD tinctures and pet products in the stores would become illegal under the new rule. She runs the business with her husband, chief executive Jesse Worsk.",
+    "Enforcement is the open question. Pennsylvania State Police, asked how they would handle the change, pointed to the Controlled Substances Act, the report said. Jack Weber, who organises Pittsburgh's Cannabis Fest, warned retailers not to expect advance notice. In his words: \"There's not going to be a warning from the state police.\"",
+    "> In a state with no adult-use market, the hemp shop has been the market. From Friday it is not.",
+    "## How big the business is",
+    "The report cited U.S. Department of Agriculture figures showing that the value of hemp production nationally reached $739 million in 2025, up 64% on the year before. Industry estimates put sales of hemp-derived cannabinoid products above $28 billion. The Food and Drug Administration warned in 2022 that it had received more than 100 reports of adverse events linked to delta-8 THC, one of the main gray-zone cannabinoids.",
+    "Pennsylvania's regulated side is large in its own right. Cumulative sales in the medical programme have passed $9.6 billion, according to the report. The two sides are overseen by different agencies: the state Department of Agriculture handles hemp, and the Department of Health runs medical marijuana.",
+    "## Why Pennsylvania is exposed",
+    "Most of Pennsylvania's neighbours, including New York, New Jersey, Maryland, Delaware and Ohio, already allow adult-use sales, so hemp shops there compete with licensed dispensaries. In Pennsylvania the hemp store has been the only legal-looking option for adults without a medical card. That makes the federal cap a sharper break than in states where licensed adult-use products can absorb some of the demand.",
+    "Legalization has repeatedly stalled in Harrisburg. A bipartisan bill to create a state Cannabis Control Board was defeated on final passage in the summer of 2026, and in 2025 the Senate Law and Justice Committee rejected a plan for state-run cannabis stores, the report recalled. Gov. Josh Shapiro's proposed 2026-27 budget estimated $729 million in first-year tax revenue from legalization. As we reported on 8 December, the state Senate has since created a new committee on alcohol, cannabis and tobacco, chaired by Sen. Marty Flynn, which is likely to handle any 2027 legalization bill.",
+    "## Washington's last chance",
+    "The White House has asked Congress to adjust the hemp definition so full-spectrum CBD stays legal, and senators have introduced a bill that would regulate hemp THC rather than ban it, the report noted. But as of 9 December neither the House nor the Senate funding bill included any change. The Senate text released on 8 December extends government funding to 19 March 2027 and leaves the hemp cap in place, as did the House version.",
+    "Pennsylvania industry groups, including the Pennsylvania Cannabis Coalition, led by executive director Meredith Buettner, and the Pennsylvania Hemp and Cannabis Guild, led by president Jake Sitler, appear in the report as the state's main voices on the change.",
+    "## What to watch",
+    "Friday 11 December is when the cap applies. Watch how the State Police and the Department of Agriculture approach shelf stock in the first weeks, whether retailers such as Black Bear cut staff or hours, and whether the shutdown of the gray-zone market adds urgency to legalization talks in the new Senate committee when lawmakers return in January 2027."
+  ],
+  "sources": [
+    {"name": "Keystone Newsroom (USA Today Network)", "url": "https://keystonenewsroom.com/news/cannabis/gray-zone-hemp-products-face-ban-in-pa-under-new-rules/"},
+    {"name": "Senate Appropriations Committee (continuing resolution text)", "url": "https://www.appropriations.senate.gov/imo/media/doc/crfy27b.pdf"},
+    {"name": "The Marijuana Herald", "url": "https://themarijuanaherald.com/2026/12/u-s-senate-releases-government-funding-bill-without-delay-to-federal-hemp-ban-set-to-take-effect-friday/"},
+    {"name": "MetaFlora News (Pennsylvania Senate committee)", "url": "https://news.metaflora.xyz/2026/12/08/pennsylvania-senate-alcohol-cannabis-tobacco-committee-marty-flynn-keystone-cannabis-act/"}
+  ],
+  "visual": {
+    "motif": "pins",
+    "big": "$739M",
+    "label": "US hemp production value in 2025, per USDA"
+  },
+  "banner": {
+    "title": "Pennsylvania Hemp Shops Brace",
+    "highlight": ["Hemp", "Shops"],
+    "sub": "Federal cap hits CBD shelves in a state with no adult-use",
+    "divider": "State desk",
+    "points": [
+      {"icon": "pin", "text": "Five Black Bear stores"},
+      {"icon": "leaf", "text": "CBD and pet products hit"},
+      {"icon": "shield", "text": "Cap starts 11 December"}
+    ],
+    "corner": ["PENNSYLVANIA", "HEMP", "CBD", "RETAIL"]
+  },
+  "watch": [
+    {"date": "2026-12-11", "text": "Federal hemp THC cap applies to Pennsylvania hemp retailers"}
+  ],
+  "tags": ["Pennsylvania", "Hemp THC ban", "Hemp-derived THC", "CBD", "Hemp", "Legalization"],
+  "image_prompt": "Premium product still life: a small amber glass dropper bottle and a closed keystone-shaped wooden box on a dark stone surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "An amber dropper bottle beside a keystone-shaped wooden box",
+  "x_post": "Pennsylvania has no adult-use cannabis market, so its hemp shops have been the market. From 11 December the federal cap reaches even their CBD tinctures and pet products, retailers say.",
+  "breaking": false
+}

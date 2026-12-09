@@ -1,0 +1,69 @@
+{
+  "id": "state-desk-oklahoma-omma-pesticide-recall-alora-metrc-alert-georgia-dispensary-vote",
+  "edition": "2026-12-09-pm",
+  "rank": 4,
+  "published": "2026-12-09T18:09:00+02:00",
+  "cat": "States",
+  "headline": "State desk: Oklahoma pesticide recall adds Metrc alert; Georgia votes",
+  "dek": "Oklahoma recalled pre-rolls from Alora 1112 after a random retest found pesticides and added a recall alert in Metrc. Georgia regulators met on 9 December.",
+  "key_points": [
+    "Oklahoma's OMMA recalled pre-rolls from one batch processed by Alora 1112, L.L.C. after a randomized quality check found pesticides above allowed limits.",
+    "The product had passed its required lab test, so the recall came from OMMA's own retesting programme.",
+    "OMMA now marks recalled batches in Metrc with a warning symbol and a blue administrative recall alert, a tool it will use for future recalls.",
+    "Georgia's medical cannabis commission scheduled a 9 December vote on more dispensary licences, after approving six on 4 November for a total of 28."
+  ],
+  "body": [
+    "Two medical cannabis regulators in the South acted this week in ways that matter for operators: Oklahoma tightened how it pulls failed product off shelves, and Georgia moved to expand access again as its patient registry grows.",
+    "In Oklahoma, the Oklahoma Medical Marijuana Authority issued a recall on Monday 7 December for pre-roll packages from a single production batch processed by Alora 1112, L.L.C. In Georgia, the Access to Medical Cannabis Commission scheduled a virtual meeting for 4 p.m. Eastern on Wednesday 9 December to vote on additional dispensary licences.",
+    "## Oklahoma: a recall from a random retest",
+    "According to OMMA's notice, the recalled pre-rolls passed the laboratory testing required before sale. The problem surfaced later, when the authority's routine randomized quality assurance checks retested the product and found pesticide levels above the allowable limits.",
+    "That detail is the story. A product can clear its compliance test and still fail when the state takes its own sample. For licensees, it means a passing certificate of analysis is not the end of the risk, and that processors are answerable for what reaches shelves even when an accredited lab signed off.",
+    "OMMA told dispensaries to remove the affected products from their shelves immediately. The licensee whose batch is recalled bears the cost of disposal, and businesses that are slow to comply can face licence revocation, suspension or fines under the rule the authority cited, OAC 442:10-8-1(g)(2)(C)(vi). Patients who bought the products were directed to the recall list, which OMMA publishes as a spreadsheet and searchable PDF.",
+    "## A new flag in Metrc",
+    "The recall also introduced a change in how Oklahoma uses its tracking system. Effective immediately, affected production batches and every downstream package now carry a warning symbol and a blue administrative recall alert in Metrc, the state's seed-to-sale platform. OMMA said it will use the same alert for future recalls.",
+    "For dispensaries, that turns a recall from a list to cross-check into a flag that appears on the package record itself, which should make it harder for recalled product to be sold by mistake. It also gives the state a cleaner record of who held what when a recall was issued.",
+    "> Passing the lab test is no longer the finish line in Oklahoma; the state's own retest is.",
+    "Pesticide failures have been a recurring theme in state cannabis testing this autumn. As we reported on 9 November, Los Angeles Times testing of 49 legal products in California found chemicals outside the state's pesticide list in a quarter of them. Oklahoma's move shows regulators leaning on post-market sampling rather than relying only on pre-sale results.",
+    "## Georgia: another round of dispensary licences",
+    "Georgia's commission set its 9 December meeting to vote on issuing more dispensary licences to the state's licensed producers, The Marijuana Herald reported on 30 November. The number of licences up for approval had not been confirmed. Applications were taken in a five-day window from 16 to 20 November, tied to the patient registry approaching 65,000 people.",
+    "The commission last issued licences on 4 November, when it approved six additional locations and brought the statewide total to 28 dispensaries. Two of those went to Trulieve and four to businesses under the True Bliss Dispensary brand, according to the Herald.",
+    "Georgia's programme has been widening on several fronts. Senate Bill 220, the Putting Patients First Act, took effect on 1 July, raising the allowable THC concentration and expanding the product types patients can buy. As we reported on 5 December, the state has also moved its patient card fee to $75. Each new round of dispensary licences follows growth in the registry, so the vote is a direct read on demand.",
+    "The meeting falls after this edition's publication time. We will report the outcome once the commission posts its decision.",
+    "## What it means for operators",
+    "Oklahoma processors should expect more state-run retesting and plan for the cost of recalls that follow a passing test. Dispensaries there should watch for the new Metrc alert on incoming packages. In Georgia, existing producers are the only eligible applicants for dispensary licences, so expansion strengthens incumbents such as Trulieve rather than opening the market to new entrants.",
+    "## What to watch",
+    "Watch for the result of Georgia's 9 December vote and the locations approved, and for whether Oklahoma names further batches in the coming weeks as its randomized checks continue."
+  ],
+  "sources": [
+    {"name": "Oklahoma Medical Marijuana Authority (recall notice)", "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-alora-1112-llc-paaa-n1q3-y3bd.html"},
+    {"name": "Oklahoma Medical Marijuana Authority (recall list, 7 December 2026)", "url": "https://oklahoma.gov/omma/recalls/embargoed-and-recalled-products/product-recall-december-7-2026.html"},
+    {"name": "The Marijuana Herald (Georgia)", "url": "https://themarijuanaherald.com/2026/11/georgia-regulators-schedule-december-9-vote-on-additional-medical-marijuana-dispensary-licenses/"},
+    {"name": "Georgia Access to Medical Cannabis Commission (meetings)", "url": "https://www.gmcc.ga.gov/commission/meetings"},
+    {"name": "MetaFlora News (Georgia card fee)", "url": "https://news.metaflora.xyz/2026/12/05/state-desk-georgia-card-fee-75-north-carolina-hunt-oklahoma-omma-illinois-autism/"},
+    {"name": "MetaFlora News (California pesticide testing)", "url": "https://news.metaflora.xyz/2026/11/09/california-pesticide-testing/"}
+  ],
+  "visual": {
+    "motif": "pins",
+    "big": "28",
+    "label": "Georgia medical dispensaries before the 9 Dec vote"
+  },
+  "banner": {
+    "title": "Oklahoma Recall, Georgia Vote",
+    "highlight": ["Recall"],
+    "sub": "Pesticide retest pulls Alora 1112 pre-rolls",
+    "divider": "State desk",
+    "points": [
+      {"icon": "flask", "text": "Failed random retest"},
+      {"icon": "chip", "text": "New Metrc recall alert"},
+      {"icon": "pin", "text": "Georgia: 28 dispensaries"}
+    ],
+    "corner": ["OKLAHOMA", "GEORGIA", "TESTING", "LICENSING"]
+  },
+  "watch": [
+    {"date": "2026-12-09", "text": "Georgia Access to Medical Cannabis Commission votes on additional dispensary licences, 4 p.m. ET"}
+  ],
+  "tags": ["Oklahoma", "Georgia", "Medical cannabis", "Pesticides", "Product safety", "Testing", "Licensing", "Trulieve"],
+  "image_prompt": "Premium product still life: a row of three plain glass pre-roll tubes on a dark surface with a small laboratory test tube of clear liquid beside them, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "Three glass pre-roll tubes next to a laboratory test tube",
+  "breaking": false
+}
