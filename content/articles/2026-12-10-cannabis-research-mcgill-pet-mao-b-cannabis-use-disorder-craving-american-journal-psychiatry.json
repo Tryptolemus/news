@@ -1,0 +1,94 @@
+{
+  "id": "cannabis-research-mcgill-pet-mao-b-cannabis-use-disorder-craving-american-journal-psychiatry",
+  "rank": 6,
+  "cat": "Science",
+  "headline": "Cannabis research: brain enzyme MAO-B tied to craving in McGill scans",
+  "dek": "A McGill PET study of 25 regular cannabis users and 19 non-users links lower levels of the enzyme MAO-B to stronger craving, a possible drug target.",
+  "key_points": [
+    "McGill researchers used PET scans to measure the enzyme MAO-B in 25 adults who use cannabis regularly, most with cannabis use disorder, and 19 non-users.",
+    "Lower MAO-B levels went with stronger cravings and with starting cannabis at a younger age, the team reported in the American Journal of Psychiatry.",
+    "MAO-B sits mainly in astrocytes, support cells that help regulate the brain chemical glutamate, which makes it a new kind of target for treatment.",
+    "There is no approved medicine for cannabis use disorder; whether changing MAO-B reduces craving is still unknown."
+  ],
+  "body": [
+    "A brain-imaging study from McGill University has found a measurable chemical difference in the brains of people who use cannabis heavily, and the researchers say it may be worth targeting with medicine. The team reported in the American Journal of Psychiatry that people with lower levels of monoamine oxidase B, an enzyme known as MAO-B, reported stronger cravings for cannabis and were more likely to have started using it young.",
+    "The senior author is Dr. Romina Mizrahi, director of the McGill Research Centre for Cannabis and a clinician-scientist at the Douglas Research Centre. The first author is Christian Ramos-Jiménez. The work was described in a McGill release published through Medical Xpress on 9 December.",
+    "## How the study worked",
+    "The team scanned 25 adults who use cannabis regularly, most of whom met the criteria for cannabis use disorder, and 19 people who do not use it. The scans used positron emission tomography (PET), which tracks a radioactive tracer that binds to a target in the brain, and were carried out at the Montreal Neurological Institute.",
+    "MAO-B is involved in breaking down dopamine, a chemical tied to reward. It is found mainly in astrocytes, star-shaped support cells that help regulate glutamate, the brain's main excitatory messenger. That matters because most addiction research has focused on neurons; this study points to the support cells around them.",
+    "## What they found",
+    "The people with lower MAO-B levels reported stronger cravings. Mizrahi said the earlier people started cannabis and the more they used in the past year, the bigger the changes the team saw in brain MAO-B. She said the finding offers a new direction for understanding the disorder and investigating treatment.",
+    "The published summary does not give effect sizes, and the journal page was not accessible to us, so we cannot report the size of the differences. The study title, as listed in the release, describes MAO-B as an astrocytic marker in cannabis use disorder.",
+    "> A target is not a treatment. But a disorder with no approved medicine needs targets first.",
+    "## Why it matters",
+    "There is no approved medicine for cannabis use disorder. The McGill release said about one in 20 Canadians who use cannabis is considered at risk of the disorder. It also noted how much stronger products have become: some sold in certain provinces reach up to 90% THC, compared with about 5% decades ago.",
+    "MAO-B is a familiar drug target in other fields. Medicines that block it are used in Parkinson's disease, so the chemistry of acting on the enzyme is well known. The McGill study does not test any such drug, and the direction of the finding, lower MAO-B in people with more craving, means a treatment might need to raise or support the enzyme's role rather than block it. That is our reading of the reported result, and the researchers did not propose a specific drug.",
+    "The study builds on the team's earlier work showing that cannabis disrupts brain connections in young adults at risk of psychosis.",
+    "## Limits of the study",
+    "The sample is small: 44 people in total. The design compares two groups at one point in time, so it cannot show whether cannabis lowers MAO-B, whether people with lower MAO-B are more likely to use heavily, or both. The finding needs replication in larger and more varied groups, and over time.",
+    "It also fits a broader picture. As we reported on 23 November, a pooled US survey of 415,861 adults linked cannabis use disorder to higher odds of serious suicidal thoughts. Studies like these concern people with the disorder, not most consumers.",
+    "## What it means for the industry",
+    "For licensed operators and medical programmes, the research does not change rules or products. It adds to a growing evidence base on heavy, early use, which regulators cite when they debate potency caps and age limits, and it points to a possible treatment route for the minority of consumers who develop the disorder.",
+    "## What to watch",
+    "Watch for follow-up studies that track MAO-B in the same people over time, especially young adults, and for any early trial testing whether acting on the enzyme can reduce craving. Replication by another imaging group would be the first real test of the finding."
+  ],
+  "sources": [
+    {
+      "name": "American Journal of Psychiatry (DOI 10.1176/appi.ajp.20260412)",
+      "url": "https://doi.org/10.1176/appi.ajp.20260412"
+    },
+    {
+      "name": "Medical Xpress (McGill University release)",
+      "url": "https://medicalxpress.com/news/2026-12-brain-enzyme-treatment-cannabis-disorder.html"
+    },
+    {
+      "name": "MetaFlora News (23 November)",
+      "url": "https://news.metaflora.xyz/2026/11/23/cannabis-research-cannabis-use-disorder-suicidal-thoughts-jsad-2014-2023/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "44",
+    "label": "adults scanned in the McGill PET study"
+  },
+  "banner": {
+    "title": "Brain Enzyme Tied to Craving",
+    "highlight": [
+      "Craving"
+    ],
+    "sub": "McGill PET scans point to a new cannabis disorder target",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "25 users vs 19 non-users"
+      },
+      {
+        "icon": "chip",
+        "text": "PET scans of MAO-B"
+      },
+      {
+        "icon": "doc",
+        "text": "Am. J. Psychiatry"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "BRAIN",
+      "RESEARCH",
+      "CANADA"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Mental health",
+    "Canada",
+    "Cannabis use disorder"
+  ],
+  "image_prompt": "Premium product still life: a translucent glass model of a human brain on a dark pedestal beside a small cannabis leaf, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A translucent glass brain model beside a small cannabis leaf",
+  "edition": "2026-12-10-am",
+  "published": "2026-12-10T08:15:00+02:00",
+  "breaking": false
+}

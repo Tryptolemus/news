@@ -1,0 +1,112 @@
+{
+  "id": "senate-intelligence-hearing-china-linked-crime-illicit-marijuana-urben-cotton-budd-hemp",
+  "rank": 3,
+  "cat": "Federal",
+  "headline": "Senate Intelligence hearing ties China-linked crime to illegal grows",
+  "dek": "At a 9 December hearing, Sen. Tom Cotton and a former DEA agent said China-linked groups dominate illicit US marijuana; senators also pointed at hemp shops.",
+  "key_points": [
+    "The Senate Intelligence Committee held an open hearing on 9 December on China-linked criminal groups, with a focus on the illicit marijuana market.",
+    "Former DEA agent Christopher Urben said these groups moved into illicit cannabis around 2018 and called the 2018 Farm Bill hemp definition a loophole.",
+    "Asked about the hemp ban, Urben said it would help but must come with regulation and a national racketeering task force.",
+    "Sen. Ted Budd cited an Oregon raid and hemp shops near military bases, two days before the federal hemp THC cap begins."
+  ],
+  "body": [
+    "The Senate's intelligence committee spent Wednesday afternoon on illegal marijuana. At an open hearing on 9 December on China-linked transnational criminal organisations, Chairman Tom Cotton of Arkansas said Chinese criminal groups dominate the multibillion-dollar illicit marijuana trade and run thousands of illegal farms, according to The Washington Times.",
+    "The timing was not lost on anyone following the hemp fight. As we reported on 5 December, the hearing was set two days before the federal cap on hemp THC products takes effect on Friday 11 December, and several senators used it to connect hemp and vape shops to the same networks.",
+    "## The witnesses",
+    "The main witness was Christopher Urben, chief executive of Urben Intelligence and a former DEA agent. He told senators that Chinese groups began taking over illicit cannabis around 2018, after becoming the main money launderers for Mexican cartels, and then invested in grow operations as states legalised marijuana and hemp, the Times reported.",
+    "Urben pointed to two policy moments he said these groups exploited: FDA's 2016 move to regulate vapes, and the 2018 Farm Bill's definition of hemp, which he called a loophole. He cited a Treasury finding, through its financial crimes unit FinCEN, that banks flagged about $312 billion in suspicious activity tied to suspected Chinese money laundering networks between 2020 and 2024.",
+    "Peter Mattis, president of the Jamestown Foundation, a Washington research group, told the panel that the Chinese Communist Party sold opium to fund itself during its revolution and that criminal groups face few consequences today.",
+    "## Hemp in the frame",
+    "Sen. Ted Budd of North Carolina, one of the Senate's leading opponents of any hemp delay, displayed a federal search warrant for Hemp Nova, an Oregon company raided in July 2025. He said agents found 8,100 marijuana plants and more than 150 boxes of gummies disguised as hemp. He also said hemp and vape shops have opened outside military bases in his state, and cited a report that as many as 1,200 Marines were removed from Camp Lejeune after failing drug tests.",
+    "Asked whether the federal hemp ban would hinder these groups, Urben said it would help, but that it needed to be paired with regulation and a nationwide task force bringing racketeering charges. He also suggested Chinese intelligence could use hemp and vape shops to control supply and harm troops, though the Times noted he did not set out evidence for that claim.",
+    "> The hearing's own star witness asked for regulation and enforcement, not just a ban.",
+    "## Maine and the limits of state courts",
+    "Sen. Susan Collins of Maine said illegal growers in her state buy houses and gut and rewire them for cultivation. She told the hearing that because Maine legalised marijuana, people arrested there and tried in state court are often charged only with unlicensed growing, WABI reported. Urben said rural states such as Maine lack the law enforcement resources to deal with the problem. Asked whether human trafficking is linked to illegal grows, he replied: \"Absolutely, it's a big component.\"",
+    "Sen. Ron Wyden of Oregon raised funding. He said President Trump's 2026 budget request cuts more than $100 million from the High Intensity Drug Trafficking Areas programme, and Urben agreed that less funding means less enforcement.",
+    "## What it means for licensed operators",
+    "The hearing was about illegal supply, and none of the testimony reported targeted state-licensed businesses. But it adds to a pattern. Opponents of hemp THC have linked the product category to organised crime all autumn, and the same argument is now being made in a national-security setting. For licensed marijuana operators, who pay taxes and track every plant, the case for enforcement against unlicensed grows is a competitive argument too: illicit supply undercuts their prices. For hemp sellers, the testimony hands their opponents fresh material in the week the cap begins.",
+    "The Collins exchange also points to a gap state lawmakers may revisit: where legal states treat large illegal grows mainly as licensing violations, prosecutors have less leverage. Changes there would come from state legislatures, not Congress.",
+    "## What to watch",
+    "Friday 11 December brings the federal hemp THC cap and the government funding deadline. Watch whether senators cite the hearing in the final funding debate, whether the committee publishes a transcript or follow-up questions, and whether proposals for a national task force or racketeering push turn into legislation in the new Congress in January."
+  ],
+  "sources": [
+    {
+      "name": "The Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/9/ex-dea-official-tells-senate-panel-chinese-crime-networks-control/"
+    },
+    {
+      "name": "WABI",
+      "url": "https://wabi.tv/2026/12/10/sen-collins-questions-handling-illegal-marijuana-grows-linked-chinese-nationals"
+    },
+    {
+      "name": "Sen. Tom Cotton: opening remarks at the hearing",
+      "url": "https://www.cotton.senate.gov/news/press-releases/icymi-chairman-cottons-opening-remarks-at-intelligence-committee-hearing-on-china-linked-transnational-criminal-organizations/"
+    },
+    {
+      "name": "MetaFlora News (hearing announced)",
+      "url": "https://news.metaflora.xyz/2026/12/05/senate-intelligence-hearing-china-linked-crime-illicit-marijuana-9-december/"
+    },
+    {
+      "name": "MetaFlora News (lead story)",
+      "url": "https://news.metaflora.xyz/2026/12/10/hemp-ban-house-passes-stopgap-344-74-senate-cloture-vote-after-11-december-cap/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "SENATE",
+    "sub": "INTELLIGENCE",
+    "big": "$312B",
+    "label": "suspicious activity flagged, 2020-2024 (FinCEN)"
+  },
+  "banner": {
+    "title": "Senate Probes Illegal Grows",
+    "highlight": [
+      "Illegal",
+      "Grows"
+    ],
+    "sub": "Cotton hearing links China-tied crime to marijuana",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "shield",
+        "text": "Open hearing, 9 December"
+      },
+      {
+        "icon": "coin",
+        "text": "$312B flagged, 2020-2024"
+      },
+      {
+        "icon": "leaf",
+        "text": "Hemp shops in the frame"
+      }
+    ],
+    "corner": [
+      "SENATE",
+      "ENFORCEMENT",
+      "HEMP",
+      "CHINA"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-11",
+      "text": "Federal hemp THC cap takes effect as the funding deadline hits"
+    }
+  ],
+  "tags": [
+    "Congress",
+    "Illicit market",
+    "Hemp",
+    "Hemp THC ban",
+    "Maine",
+    "Oregon",
+    "North Carolina"
+  ],
+  "image_prompt": "Premium product still life: a single cannabis plant in a terracotta pot under a hanging grow lamp, beside a closed padlock on a dark concrete surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A potted cannabis plant under a grow lamp beside a closed padlock",
+  "x_post": "At a Senate Intelligence hearing, a former DEA agent said China-linked groups moved into illicit US cannabis around 2018. The hemp ban would help, he said, but needs regulation and a task force too.",
+  "edition": "2026-12-10-am",
+  "published": "2026-12-10T08:15:00+02:00",
+  "breaking": false
+}
