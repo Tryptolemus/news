@@ -1,0 +1,61 @@
+{
+  "id": "california-cannabis-sales-363-million-november-4-1-billion-2026-cdtfa-tax",
+  "edition": "2026-12-10-pm",
+  "rank": 6,
+  "published": "2026-12-10T18:08:00+02:00",
+  "cat": "Markets",
+  "headline": "California cannabis sales hit $363M in November, $4.1B for 2026",
+  "dek": "California's licensed stores sold about $363 million of cannabis in November, down 4% on October, leaving 2026 sales roughly 1% ahead of last year at $4.1 billion.",
+  "key_points": [
+    "Licensed California retailers sold about $363 million in November 2026, slightly below November 2025 and about 4% below October, per Department of Cannabis Control data.",
+    "Sales for January to November total about $4.1 billion, up roughly 1% on the same months of 2025.",
+    "The state collected $255.3 million in cannabis taxes from third-quarter 2026 returns, including $148.1 million of excise tax.",
+    "California is still the biggest legal market, but its growth trails New York's 11% and Florida's 23% this year."
+  ],
+  "body": [
+    "California's legal cannabis market is holding its size, not growing. Licensed retailers sold about $363 million of cannabis and cannabis products in November, according to the Department of Cannabis Control's monthly sales report as summarised by The Marijuana Herald. That was slightly below November 2025 and about 4% below October 2026.",
+    "Across the first 11 months of 2026, sales reached roughly $4.1 billion, about 1% ahead of the same period last year. The figures combine adult-use and medical sales at licensed stores. Since January 2020, when the regulator's dashboard begins, licensed retailers have rung up more than $32 billion, a total that leaves out the first two years of adult-use sales after the market opened in January 2018.",
+    "## Reading the November number",
+    "A 4% drop from October puts October at about $378 million on our arithmetic. The 11-month total implies an average of about $373 million a month, so November came in just under the year's typical month. Florida's medical sales fell by a similar 4.6% month on month in November, as we reported on 9 December.",
+    "If December simply matches November, California would finish 2026 at about $4.46 billion. That is our projection, not an official figure, and December often carries holiday trade, so the final number could be higher.",
+    "> California is the biggest market in the country and one of the slowest-growing. Scale without growth is the story operators there have to plan around.",
+    "## The tax side",
+    "The California Department of Tax and Fee Administration reported on 19 November that cannabis retailers remitted $255.3 million in tax for the third quarter of 2026: $148.1 million of cannabis excise tax and $107.2 million of sales tax, from returns processed as of 17 November. It revised the second quarter up slightly to $262 million, made up of $152.2 million of excise and $109.8 million of sales tax, after late and amended returns.",
+    "Since January 2018 the state has collected more than $8.6 billion in cannabis tax revenue, the department said. That includes more than $4.6 billion of excise tax, $3.5 billion of sales tax and $500.6 million of cultivation tax collected before that tax was abolished on 1 July 2022. The excise tax is 15% of gross receipts; it rose to 19% in July 2025 before returning to 15% that October, and sales tax is charged on the price after excise is added.",
+    "## How California compares",
+    "California remains the largest legal cannabis market in the United States by a wide margin. But its growth is flat next to the year's fastest movers. As we reported on 5 December, New York's licensed stores sold about $1.75 billion from January to November, 11% more than a year earlier. Florida's medical market reached $1.856 billion over the same months, up about 23%, according to the Headset data we covered on 9 December.",
+    "Put together, those three markets sold about $7.7 billion in 11 months on our sum. California still accounts for more than half of that, but its share is shrinking as eastern markets mature.",
+    "## Why it matters for operators",
+    "With volume flat, licensed businesses in California have to find growth in margin and basket size rather than in new customers. That makes the state's pending rule changes more important: the Department of Cannabis Control proposed on 9 December to let adult-use concentrates and topicals carry up to 2,000 mg of THC per package and to allow variety packs, as we reported this morning. Larger formats could lift basket size without new customers.",
+    "## What to watch",
+    "December's DCC figures, due in January, will show whether holiday trade lifts California above the 2025 total. The next quarterly tax release from CDTFA will cover the fourth quarter. Comments on the DCC's 2,000 mg proposal close on 24 December. And the federal hemp THC cap that starts on 11 December could push some hemp customers toward licensed dispensaries, a shift that would first show up in early 2027 data."
+  ],
+  "sources": [
+    {"name": "The Marijuana Herald", "url": "https://themarijuanaherald.com/2026/12/california-marijuana-sales-total-363-million-in-november-reach-4-1-billion-in-2026-and-32-billion-since-2020/"},
+    {"name": "California Department of Tax and Fee Administration (Q3 2026 release)", "url": "https://cdtfa.ca.gov/news/26-10.htm"},
+    {"name": "Cannabis Data Project (California data notes)", "url": "https://cannabisdataproject.com/california.html"},
+    {"name": "MetaFlora News (New York and Florida sales)", "url": "https://news.metaflora.xyz/2026/12/05/new-york-cannabis-sales-1-75-billion-november-florida-flower-202-million-grams/"},
+    {"name": "MetaFlora News (Florida medical sales)", "url": "https://news.metaflora.xyz/2026/12/09/florida-medical-marijuana-sales-1-85-billion-november-171-million-2-billion-pace/"},
+    {"name": "MetaFlora News (California 2,000 mg proposal)", "url": "https://news.metaflora.xyz/2026/12/10/california-dcc-2000-mg-thc-concentrates-topicals-variety-packs-comments-24-december/"}
+  ],
+  "visual": {"motif": "leaf", "big": "$363M", "label": "California licensed sales in November 2026"},
+  "banner": {
+    "title": "California Sales Hold Flat",
+    "highlight": ["Flat"],
+    "sub": "$363M in November, about $4.1B so far in 2026",
+    "divider": "Markets desk",
+    "points": [
+      {"icon": "chart", "text": "Down 4% on October"},
+      {"icon": "coin", "text": "Up about 1% year to date"},
+      {"icon": "doc", "text": "$255.3M Q3 tax take"}
+    ],
+    "corner": ["CALIFORNIA", "SALES", "TAX", "MARKETS"]
+  },
+  "watch": [
+    {"date": "2026-12-24", "text": "Comment deadline on California DCC proposal for 2,000 mg adult-use concentrates and variety packs"}
+  ],
+  "tags": ["California", "Market data", "Excise tax"],
+  "image_prompt": "Premium product still life: a row of three glass cannabis jars filled to exactly the same level beside a small brass bear figurine, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "Three cannabis jars filled to the same level beside a small brass bear figurine",
+  "breaking": false
+}

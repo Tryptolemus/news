@@ -1,0 +1,59 @@
+{
+  "id": "new-york-hochul-regulatory-reset-43-cannabis-license-fees-cut-50-percent-ocm",
+  "edition": "2026-12-10-pm",
+  "rank": 3,
+  "published": "2026-12-10T18:08:00+02:00",
+  "cat": "States",
+  "headline": "New York: Hochul proposes cutting 43 cannabis licence fees, most by half",
+  "dek": "Gov. Kathy Hochul's Regulatory Reset would halve most New York cannabis cultivation fees and rework big medical operators' charges, but OCM must write the rules first.",
+  "key_points": [
+    "Hochul's 9 December Regulatory Reset lists 47 items for the Office of Cannabis Management: 43 fee and fine changes and four paperwork rules.",
+    "Most cultivation fees would be halved, from an outdoor tier 1 licence at $1,000 plus $150 per 500 sq ft up to indoor tier 5 at $100,000 plus $2,000 per 500 sq ft.",
+    "Fees of $200,000 and $175,000 paid by the largest medical operators would be rebuilt around activity, store count and grow size rather than simply cut.",
+    "Nothing changes yet: the report is marked preliminary draft, and every cannabis item needs OCM rulemaking."
+  ],
+  "body": [
+    "New York's cannabis growers may soon pay half what they do now for a licence. Gov. Kathy Hochul on 9 December released the latest round of her Regulatory Reset, a package of 516 actions across 42 state agencies, and the Office of Cannabis Management accounts for 47 of them. Forty-three are changes to fees and fines; four are paperwork rules. Most of the fee items carry the same instruction: reduce by 50 percent.",
+    "The cuts are proposals, not law. The version posted by the governor's office is marked preliminary and draft, and every cannabis item lists rulemaking as its route, according to CannabisNews.org's reading of the report. That means OCM must publish proposed regulations, take public comment and adopt final rules before any licensee pays less. Even so, it is the clearest signal yet that Albany sees the cost of a licence as part of the problem in a market where growers say they have carried heavy costs.",
+    "## Which fees would fall",
+    "Most of the cuts target the cultivation licence fees in New York's adult-use rules, across outdoor, mixed-light, indoor and combination grows from tier 1 to tier 5, plus a separate ladder for cooperatives. The range is wide. An outdoor tier 1 licence is listed at $1,000 plus $150 for each 500 square feet of canopy, and an indoor tier 5 licence at $100,000 plus $2,000 per 500 square feet. Both are marked to be halved, as is the most expensive item on the cultivation list, a cooperative mixed-light tier 4 licence at $210,000 plus $1,500 per 500 square feet.",
+    "The transition licence for adult-use conditional cultivators, the farmers who were first into the market, is listed at $19,000 and also marked for a 50 percent cut. So is a processor fee tied to tier 1 and tier 2 cultivators. Two published counts of the 50 percent items differ slightly, at 37 and 38, a sign of how granular the table is, but both agree that halving is the rule rather than the exception.",
+    "On our reading of those figures, an indoor tier 5 grower with 20,000 square feet of canopy now faces a $100,000 base plus $80,000 in canopy charges, or $180,000 in total. A straight halving would bring that to $90,000. For a small outdoor tier 1 farm at 5,000 square feet, the bill would drop from $2,500 to $1,250.",
+    "> For small farms a halved fee is welcome. The bigger tell is that New York now treats licence costs as a lever on market health, not just a revenue line.",
+    "## Distributors, equity applicants and the big medical operators",
+    "Some items are vaguer. The $7,000 per-premises adult-use distributor licence, a $2,500 per-premises distributor fee for processors and a fee of $40,000 plus $800 per 500 square feet for adult-use cultivation operations are marked reduce, with no percentage given. Social and economic equity applicants already get a 50 percent reduction or waiver; that line is also marked for a 50 percent cut, but the report does not spell out what equity applicants would end up paying.",
+    "The state's largest medical operators get a restructuring instead. The $200,000 fee that registered organizations pay each registration period, and the $175,000 per-licence fee for registered organizations with dispensing, known as RONDs, would be rebased on activity, number of locations and size of grow. Depending on the formula OCM chooses, that could cut costs for smaller operators and raise them for the biggest ones.",
+    "## Less paperwork",
+    "The four rule changes are modest but practical. Licensees could remove an owner from a licence by self-attestation under penalty of perjury or electronic notarisation, instead of a notarised letter signed by both sides. Dispensing sites could keep electronic visitor logs. Medical organisations could pay renewal fees online rather than by certified check, and medical dispensary landlords could notify the state by email instead of certified mail before re-entry, eviction or lease expiry.",
+    "Across government, the governor's office says the reset was built with AI-assisted review of 18 million words of state statute and regulation, carried out with Recoding America, U.S. Digital Response and the Stanford RegLab, with every finding vetted by agency staff. It identifies 145 fees to eliminate or reduce statewide.",
+    "## Industry reaction",
+    "Joseph Calderone, president of the Cannabis Farmers Alliance, called halving cultivation fees real, practical relief for farmers and said small and medium farms have carried heavy costs while the legal market found its footing. John Vavalo, president of the Association of New York Cannabis Processors, said lower fees would let members reinvest in their businesses. Both statements were included in the governor's release.",
+    "## What to watch",
+    "The next step is OCM proposed rule text, which has not been published; when it is, it will start a public comment period and show the exact new fee schedule. Watch the RONDs formula closely, because it decides whether the largest medical operators pay more or less. The governor's office says more Regulatory Reset recommendations are due in the coming month."
+  ],
+  "sources": [
+    {"name": "Governor Kathy Hochul (press release, 9 December)", "url": "https://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory"},
+    {"name": "Marijuana Moment", "url": "https://www.marijuanamoment.net/new-york-governor-proposes-cutting-marijuana-business-fees-and-easing-industry-regulations/"},
+    {"name": "CannabisNews.org", "url": "https://www.cannabisnews.org/united-states-cannabis-news/hochul-regulatory-reset-new-york-cannabis-license-fee-cuts/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"}
+  ],
+  "visual": {"motif": "pins", "big": "43", "label": "cannabis fees and fines marked for change"},
+  "banner": {
+    "title": "New York Halves Grow Fees",
+    "highlight": ["Halves", "Fees"],
+    "sub": "Gov. Kathy Hochul proposes 43 cannabis fee changes",
+    "divider": "State desk",
+    "points": [
+      {"icon": "coin", "text": "Most grow fees cut 50%"},
+      {"icon": "doc", "text": "Needs OCM rulemaking"},
+      {"icon": "leaf", "text": "Big medical fees rebased"}
+    ],
+    "corner": ["NEW YORK", "FEES", "LICENSING", "REFORM"]
+  },
+  "watch": [],
+  "tags": ["New York", "Licensing", "Medical cannabis", "Cultivation"],
+  "image_prompt": "Premium product still life: a potted young cannabis plant beside a neat stack of coins cut cleanly in half, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A young cannabis plant beside a stack of coins split in half",
+  "x_post": "New York's governor wants to halve most cannabis cultivation licence fees. An indoor tier 5 licence now costs $100,000 plus $2,000 per 500 sq ft. Nothing changes until regulators write the rules.",
+  "breaking": false
+}

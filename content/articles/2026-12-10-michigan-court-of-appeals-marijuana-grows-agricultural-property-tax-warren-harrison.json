@@ -1,0 +1,57 @@
+{
+  "id": "michigan-court-of-appeals-marijuana-grows-agricultural-property-tax-warren-harrison",
+  "edition": "2026-12-10-pm",
+  "rank": 4,
+  "published": "2026-12-10T18:08:00+02:00",
+  "cat": "States",
+  "headline": "Michigan court rules marijuana grows are agricultural for property tax",
+  "dek": "A published Michigan Court of Appeals opinion on 8 December says cannabis cultivation sites in Warren and Harrison Township are farms, not commercial property, for tax.",
+  "key_points": [
+    "A three-judge panel unanimously held on 8 December that marijuana grow operations fall within Michigan's statutory definition of agricultural operations.",
+    "The ruling upholds Macomb County circuit court decisions that reversed the State Tax Commission, which had classed four sites as commercial in November 2023.",
+    "Agricultural property can be exempt from local school operating taxes of up to 18 mills, about $18,000 a year per $1 million of taxable value.",
+    "The opinion is published and binding on lower courts; the tax commission had 29 marijuana classification appeals in 2026 as of October."
+  ],
+  "body": [
+    "Michigan's appeals court has decided that growing marijuana is farming, at least for the property tax roll. In a published opinion released on 8 December, a unanimous three-judge panel of the Michigan Court of Appeals held that properties used mainly to cultivate cannabis should be classified as agricultural, not commercial, under the state's General Property Tax Act.",
+    "The decision upholds four Macomb County circuit court rulings that overturned the Michigan State Tax Commission. Because the opinion is published, it binds lower courts across the state, and it could cut the property tax bills of cultivators who win reclassification. It does not touch Michigan's marijuana excise tax, and it does not automatically exempt every grow from every property tax.",
+    "## The cases",
+    "The consolidated appeals involved cultivation sites in the City of Warren and Harrison Township. The growers were 2300 E. 10 Mile Road LLC, 41160 Executive Drive LLC, IIP-MI 2 LLC with RJB Enterprises LLC, which does business as Pleasantrees Cannabis Company, and North Country Collection LLC. Each had asked its local board of review to reclassify its property as agricultural and exempt from the ad valorem tax, and each was turned down.",
+    "The growers then petitioned the State Tax Commission. At a meeting on 14 November 2023 the commission voted unanimously to keep the properties commercial. Its letters said the growers had not shown that marijuana is an agricultural, horticultural or floricultural commodity under the statute, and that holding grower licences that allow sales to processors looked more like a commercial purpose. The circuit court reversed, and the cities appealed. Judge Kathleen Feeney wrote the opinion, joined by Judges Christopher Murray and Sima Patel.",
+    "## How the court reasoned",
+    "The panel called the question novel. Michigan law defines agricultural operations to include farming in all its branches, including cultivating soil, and growing and harvesting any agricultural, horticultural or floricultural commodity. The court held that cannabis cultivation fits both phrases. The statute does not name marijuana, the judges noted, but it does not name almost any other plant grown in Michigan either; the Legislature chose broad language rather than a list. On that reading, the statute is not ambiguous.",
+    "The cities argued that packaging cannabis for later distribution made the sites commercial. The court disagreed. Every farm product has to be gathered or packaged before it is sold, the opinion says, so that argument would turn any farm that packs its crop into a commercial business. The commercial category in the statute covers parcels used for wholesale, retail or service purposes, and these sites grew rather than sold. Where a parcel has mixed uses, the law tells assessors to pick the use that most drives its value, which here was growing and harvesting.",
+    "> Michigan has now said in a binding ruling what growers have argued for years: a cannabis grow is a farm. The tax bill is where that idea first pays.",
+    "## What it could be worth",
+    "The Marijuana Herald noted that qualified agricultural property in Michigan can be exempt from local school operating taxes, typically up to 18 mills, which works out to $18,000 a year for every $1 million of taxable value. On that basis, a cultivation facility with $5 million of taxable value could save up to $90,000 a year, if it qualifies for the exemption in full. State law also exempts some equipment used in farming.",
+    "The ruling may also matter well beyond these four sites. According to State Tax Commission documents cited by the Herald, the commission had received 29 property classification appeals involving marijuana operations in 2026 as of October. Bloomberg Tax reported that this was the first time the appeals court had considered how to classify such properties.",
+    "## What it does not do",
+    "The opinion decides classification, not every tax question a grower faces. Facilities must still show they are primarily used for cultivation; retail and processing remain commercial activities, and the statute excludes commercial storage, processing, distribution and marketing from agricultural operations. The state's cannabis excise and sales taxes are unaffected. Growers that combine cultivation with on-site processing will need to show which use drives the value of the parcel.",
+    "## What to watch",
+    "Watch whether Warren or Harrison Township seeks further review, and how the State Tax Commission handles its pending marijuana classification appeals now that a binding appellate opinion exists. Local assessors may face a wave of reclassification requests at the next board of review cycle, and municipalities that host large grows could see a dent in school operating tax revenue. Other states with similar property tax definitions may see growers test the same argument."
+  ],
+  "sources": [
+    {"name": "Michigan Court of Appeals opinion, 2300 E. 10 Mile Road LLC v City of Warren (8 December 2026)", "url": "https://www.courts.michigan.gov/siteassets/case-documents/uploads/opinions/final/coa/20261208_c372157_53_372157.opn.pdf"},
+    {"name": "The Marijuana Herald", "url": "https://themarijuanaherald.com/2026/12/michigan-appeals-court-rules-marijuana-cultivation-facilities-qualify-for-agricultural-property-tax-classification/"},
+    {"name": "Bloomberg Tax", "url": "https://news.bloombergtax.com/daily-tax-report-state/michigan-pot-farms-deemed-tax-exempt-agricultural-properties"},
+    {"name": "Law360", "url": "https://www.law360.com/articles/2564793/mich-court-backs-tax-break-for-cannabis-grow-operations"}
+  ],
+  "visual": {"motif": "gavel", "big": "$18K", "label": "yearly school tax per $1M value farms can skip"},
+  "banner": {
+    "title": "Michigan Grows Ruled Farmland",
+    "highlight": ["Farmland"],
+    "sub": "Court of Appeals backs agricultural tax class",
+    "divider": "State desk",
+    "points": [
+      {"icon": "gavel", "text": "Unanimous, published"},
+      {"icon": "coin", "text": "Up to 18 mills exempt"},
+      {"icon": "doc", "text": "29 appeals pending in 2026"}
+    ],
+    "corner": ["MICHIGAN", "TAX", "COURTS", "CULTIVATION"]
+  },
+  "watch": [],
+  "tags": ["Michigan", "Courts", "Cultivation"],
+  "image_prompt": "Premium product still life: rows of small potted cannabis seedlings in a greenhouse tray beside a wooden judge's gavel resting on a bed of dark soil, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "Cannabis seedlings in a tray next to a wooden gavel on soil",
+  "breaking": false
+}

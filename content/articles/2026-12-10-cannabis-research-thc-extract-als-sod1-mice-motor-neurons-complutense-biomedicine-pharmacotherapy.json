@@ -1,0 +1,59 @@
+{
+  "id": "cannabis-research-thc-extract-als-sod1-mice-motor-neurons-complutense-biomedicine-pharmacotherapy",
+  "edition": "2026-12-10-pm",
+  "rank": 7,
+  "published": "2026-12-10T18:08:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: THC extract slowed ALS-like decline in mice",
+  "dek": "A Madrid study published on 8 December found a THC-rich botanical extract preserved motor neurons in ALS model mice, while a CBD extract did not work.",
+  "key_points": [
+    "Researchers at Complutense University of Madrid, with a Jazz Pharmaceuticals co-author, treated SOD1 mutant mice, a standard ALS model, with cannabis botanical drug extracts.",
+    "The THC-rich extract preserved spinal motor neurons, cleared protein clumps inside them and calmed glial inflammation; the CBD-rich extract was not effective.",
+    "THC outperformed olesoxime, a mitochondria-targeted compound, and combining the two added only limited benefit.",
+    "The work is in mice only; whether any of it carries over to people with ALS needs clinical trials."
+  ],
+  "body": [
+    "A THC-rich cannabis extract slowed the progressive motor decline seen in mice bred to model amyotrophic lateral sclerosis, according to a study published on 8 December in Biomedicine and Pharmacotherapy. The extract protected the motor neurons in the spinal cord that the disease destroys, cleared clumps of misfolded protein inside them and damped down inflammation, the authors report.",
+    "A matching extract rich in cannabidiol, or CBD, did not work under the same conditions. The study comes from the neurochemistry group at Complutense University of Madrid, working with Spain's network centre for neurodegenerative disease research and the Ramón y Cajal health research institute, with one co-author from Jazz Pharmaceuticals in the UK. It is animal research, and nothing in it shows the same effect in people.",
+    "## What the researchers did",
+    "The team used SOD1 G93A mice, which carry a mutant human gene linked to an inherited form of ALS. According to the PubMed abstract, the mice developed progressive motor deterioration together with loss of motor neurons, reactive glial cells, inflammatory signals and protein aggregates in the spinal cord, plus raised expression of genes that mark muscle deterioration.",
+    "The mice received chronic treatment with Δ9-THC in the form of a botanical drug substance, a standardised plant extract, or with a CBD botanical drug substance. A third arm tested olesoxime, an experimental compound aimed at mitochondria, alone and combined with the THC extract.",
+    "## What they found",
+    "The THC extract was strongly active against the neurological deterioration, the authors write. In the spinal cord it preserved motor neurons identified by two separate staining methods, eliminated protein aggregates in those neurons, likely through the cell's autophagy clean-up system, and reduced glial reactivity and inflammatory markers. Expression of several muscle-related genes moved back toward normal.",
+    "The CBD extract was not effective. Olesoxime alone showed less activity than the THC extract, and adding olesoxime to THC brought only a few extra benefits. The authors suggest the protein-clearing effect may run through CB1 cannabinoid receptors, while the anti-inflammatory effect may involve CB2 receptors, which they found strongly increased in activated astrocytes in the spinal cords of the ALS mice.",
+    "> The result that matters most is the negative one: CBD did nothing here. For ALS, the signal in mice keeps pointing at THC and its receptors.",
+    "## How it fits earlier work",
+    "The idea is not new. A 2004 study by Raman and colleagues in the same SOD1 G93A mouse model found that Δ9-THC delayed motor impairment and extended survival whether given before or after symptoms began, and reduced oxidative and excitotoxic damage in spinal cord cultures. The new paper goes further on mechanism, pointing to protein clearance and glial inflammation.",
+    "It also tempers an earlier, more optimistic claim. A European patent granted in 2023 to GW Research Limited, listing members of the same Madrid group among its inventors, covers THC combined with olesoxime for treating ALS. Its example described the combination as showing synergy and restoring motor neuron counts in the mice. The peer-reviewed paper now describes the combination as adding only limited benefit over the THC extract alone, which suggests THC is doing most of the work.",
+    "## What it means",
+    "ALS, also called Lou Gehrig's disease, destroys the nerve cells that control voluntary movement and eventually affects walking, speech, swallowing and breathing. A drug that cleared protein aggregates and dampened glial inflammation would address processes thought to drive the disease, which is why the result draws interest.",
+    "The limits are clear. SOD1 mice model one inherited form of ALS, and results in mice do not reliably predict results in patients. The study did not test dosing, safety or tolerability in humans, and botanical THC extracts carry psychoactive effects that would shape any trial design. Nothing in the paper supports using cannabis products to treat ALS outside a clinical trial.",
+    "## What to watch",
+    "The key signal is whether the researchers or their industry partner move toward a human study of a THC-based extract in ALS, and how such a trial would handle THC's psychoactive effects. Watch also for work that tests CB2-targeted compounds, which could aim at the inflammation effect without the high."
+  ],
+  "sources": [
+    {"name": "Biomedicine & Pharmacotherapy (DOI 10.1016/j.biopha.2026.120087)", "url": "https://doi.org/10.1016/j.biopha.2026.120087"},
+    {"name": "PubMed record 43154077", "url": "https://pubmed.ncbi.nlm.nih.gov/43154077/"},
+    {"name": "The Marijuana Herald", "url": "https://themarijuanaherald.com/2026/12/study-thc-extract-slows-als-related-neurological-deterioration-preserves-motor-neurons/"},
+    {"name": "PubMed (Raman et al., 2004)", "url": "https://pubmed.ncbi.nlm.nih.gov/15204022/"},
+    {"name": "European Patent Office (EP3651760B1)", "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3651760NWB1/document.html"}
+  ],
+  "visual": {"motif": "molecule", "big": "CB1+CB2", "label": "receptors the authors link to THC's effects"},
+  "banner": {
+    "title": "THC Extract Slows ALS In Mice",
+    "highlight": ["ALS"],
+    "sub": "Madrid study finds CBD extract had no effect",
+    "divider": "Science desk",
+    "points": [
+      {"icon": "flask", "text": "Motor neurons preserved"},
+      {"icon": "drop", "text": "CBD extract not effective"},
+      {"icon": "doc", "text": "Mouse study only"}
+    ],
+    "corner": ["RESEARCH", "ALS", "THC", "NEUROLOGY"]
+  },
+  "watch": [],
+  "tags": ["Research", "Medical cannabis"],
+  "image_prompt": "Premium product still life: a small amber glass dropper bottle of cannabis extract beside a clear glass laboratory petri dish holding a single green cannabis leaf, soft studio light with a faint violet edge glow, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "An amber dropper bottle next to a petri dish holding a cannabis leaf",
+  "breaking": false
+}
