@@ -1,0 +1,116 @@
+{
+  "id": "fincen-marijuana-banking-guidance-fin-2026-g001-sar-schedule-iii-enforcement-policy",
+  "edition": "2026-12-16-pm",
+  "rank": 2,
+  "published": "2026-12-16T18:06:00+02:00",
+  "cat": "Federal",
+  "headline": "FinCEN: banks need not file SARs on registered medical cannabis firms",
+  "dek": "FinCEN's 10 December guidance replaces the 2014 marijuana memo and adds a three-year enforcement pledge for banks serving DEA-registered medical firms.",
+  "key_points": [
+    "FinCEN guidance FIN-2026-G001, issued on 10 December 2026, replaces the 2014 marijuana banking guidance.",
+    "Banks are not required to file a suspicious activity report solely because a customer handles Schedule III medical marijuana that is authorized under federal and state law.",
+    "A separate statement commits FinCEN to no supervisory or civil enforcement action for three years against eligible banks serving DEA-registered medical businesses.",
+    "Adult-use businesses still fall in the federally prohibited bucket, where SARs remain required, though FinCEN sets out a short-form filing."
+  ],
+  "body": [
+    "The Treasury's anti-money-laundering bureau has rewritten the rules banks use for cannabis customers. On 10 December 2026 the Financial Crimes Enforcement Network issued guidance FIN-2026-G001, which supersedes the February 2014 memo that has shaped marijuana banking for more than a decade. Its core line is short: a bank is not required to file a suspicious activity report, or SAR, solely because a customer engages in marijuana-related activity.",
+    "FinCEN paired the guidance with a two-page statement of enforcement policy. For three years, it will take no supervisory action and bring no civil enforcement case against a bank solely because that bank serves a business holding the right Drug Enforcement Administration registration for FDA-approved marijuana drugs or state-licensed medical marijuana, or processes bona fide fees from such a business. The statement was written in consultation with staff at the Federal Reserve, the FDIC, the National Credit Union Administration and the Office of the Comptroller of the Currency.",
+    "## Why now",
+    "The guidance ties itself directly to April's partial rescheduling. FinCEN notes that on 23 April 2026 the DEA announced an order placing FDA-approved marijuana products and marijuana covered by a state medical licence in Schedule III, published in the Federal Register on 28 April. A business that registers with the DEA can now lawfully make, distribute and dispense those products within the scope of its registration.",
+    "FinCEN also points to the DEA's pending proposal to move all marijuana to Schedule III. It says it is issuing the guidance while that rulemaking continues, and that it will amend the guidance if the legal status of marijuana changes again. By FinCEN's count, about 24 states, three territories and the District of Columbia allow non-medical use.",
+    "## Three buckets for every cannabis customer",
+    "The new guidance tells banks to sort marijuana activity into three groups, and the duties differ for each.",
+    "Activity authorized under both federal and state law, meaning Schedule III medical marijuana handled by a properly registered and licensed business, needs no SAR on that basis alone, as long as the bank reasonably concludes from its due diligence that the customer stays within its authority. A SAR is still due if the bank suspects activity outside the scope of the registration or licence, or other suspicious conduct.",
+    "Activity that is legal under state law but still prohibited federally, which today covers adult-use sales, still triggers a SAR. But FinCEN describes a stripped-down filing for cases where nothing else is suspicious: identifying details and addresses, a statement that the subject is in state-legal but federally prohibited marijuana activity, and a statement that no other suspicious activity was found. Continuing activity can be reported under FinCEN's existing rules for repeat filings.",
+    "Activity illegal under both federal and state law must be reported in full whenever the normal SAR standards are met.",
+    "> The 2026 guidance turns a DEA registration into a banking asset: it is now the line between a routine customer and a standing SAR file.",
+    "## Landlords, vendors and advisers",
+    "One change reaches well beyond licence holders. FinCEN says a bank may serve a customer that sells goods or services to marijuana businesses, naming commercial landlords, equipment suppliers and professional service providers, without treating that customer as a marijuana business, investigating its cannabis clients or filing a SAR, unless something else requires it. Banks are still expected to understand the customer's business model through normal risk-based due diligence.",
+    "## Who qualifies for the enforcement pledge",
+    "The three-year commitment is not automatic. A bank can rely on it only if it is currently complying with its Bank Secrecy Act programme, keeps making reasonable efforts to comply, including filing SARs as the new guidance describes and doing proper customer due diligence, and has not faced a final enforcement action over BSA violations from FinCEN or its main federal regulator in the prior 24 months.",
+    "The pledge also has firm limits. It does not change any other legal duty, and it does not reach criminal investigations or prosecutions, or civil and regulatory matters brought by agencies other than FinCEN.",
+    "## How the banks responded",
+    "The American Bankers Association welcomed the guidance a day later, calling it much-needed clarity, the Marijuana Herald reported; the group has long backed the SAFE Banking Act in Congress. The FDIC told the Herald on 16 December that it follows FinCEN's guidance and has not issued separate marijuana guidance of its own.",
+    "For operators the immediate winners are medical businesses that already hold DEA registrations. As we reported on 9 December, the D.C. Circuit lifted a stay on the DEA's new limits for medical marijuana companies seeking those registrations, so the pace of DEA approvals now shapes who can use the new banking path.",
+    "## What to watch",
+    "Watch whether large banks and credit unions open accounts for registered medical operators in early 2027, and whether payment networks follow. The DEA's rulemaking on moving all marijuana to Schedule III is the next trigger: FinCEN says it will revisit the guidance if that is finalized. And with the 120th Congress opening on 3 January 2027, the case for cannabis banking legislation now rests partly on whether adult-use operators can win the same treatment medical firms just got."
+  ],
+  "sources": [
+    {
+      "name": "FinCEN: Guidance FIN-2026-G001",
+      "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf"
+    },
+    {
+      "name": "FinCEN: Statement of Enforcement Policy",
+      "url": "https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/treasury-marijuana-banking/"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/fdic-confirms-it-follows-fincen-guidance-on-marijuana-banking-following-federal-policy-changes/"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/american-bankers-association-applauds-trump-administrations-updated-marijuana-banking-guidance/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/09/dc-circuit-lifts-stay-dea-timely-applicant-letter-medical-marijuana-supply-chain/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "FINCEN",
+    "sub": "GUIDANCE",
+    "big": "3 yrs",
+    "label": "FinCEN enforcement pledge for eligible banks"
+  },
+  "banner": {
+    "title": "FinCEN Rewrites Cannabis Banking",
+    "highlight": [
+      "FINCEN"
+    ],
+    "sub": "No automatic SARs for DEA-registered medical firms",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "doc",
+        "text": "Replaces 2014 guidance"
+      },
+      {
+        "icon": "shield",
+        "text": "3-year enforcement pledge"
+      },
+      {
+        "icon": "coin",
+        "text": "Vendors need no SAR alone"
+      }
+    ],
+    "corner": [
+      "BANKING",
+      "FEDERAL",
+      "MEDICAL",
+      "COMPLIANCE"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-03",
+      "text": "New Congress opens; cannabis banking bills can be refiled"
+    }
+  ],
+  "tags": [
+    "Cannabis banking",
+    "SAFER Banking",
+    "Rescheduling",
+    "DEA",
+    "Medical cannabis"
+  ],
+  "image_prompt": "Premium product still life: a brushed steel bank vault door slightly ajar on a dark polished surface, a single green cannabis leaf resting in front of it, subject in the right half, Apple-advert studio lighting with a faint violet edge light, dark empty space on the left",
+  "image_alt": "A steel bank vault door slightly open with a cannabis leaf in front",
+  "x_post": "FinCEN has replaced its 2014 marijuana memo. Banks no longer need to file a SAR just because a customer is a DEA-registered medical cannabis firm, with a three-year civil enforcement pledge for eligible banks.",
+  "breaking": false
+}

@@ -1,0 +1,109 @@
+{
+  "id": "cannabis-research-chronic-pain-meta-analysis-ariel-university-1-59-points-sleep-cardia",
+  "edition": "2026-12-16-pm",
+  "rank": 7,
+  "published": "2026-12-16T18:06:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: pain fell 1.59 points in 11,282-patient review",
+  "dek": "An Ariel University meta-analysis pooled real-world cannabis pain studies, as new work links use to broken sleep and higher cognitive scores.",
+  "key_points": [
+    "A meta-analysis published on 7 December pooled 23 prospective studies with 11,282 chronic pain patients and found an average 1.59-point drop on a 0-10 scale after 3-6 months of botanical cannabis.",
+    "The authors say extreme heterogeneity, dropout and uncontrolled designs rule out causal or product-specific conclusions.",
+    "A JAMA Network Open study of 1,266 CARDIA participants linked more lifetime cannabis use to less efficient, more broken sleep measured by wrist monitors, though self-rated sleep did not differ.",
+    "A UK Biobank analysis of 23,970 adults found ever-users scored higher on six of nine cognitive tests, an association the authors say does not show cause."
+  ],
+  "body": [
+    "Three studies published or publicized in the past fortnight add to the evidence on how cannabis behaves in everyday use, outside tightly controlled trials. The largest is a meta-analysis of real-world chronic pain studies from Ariel University in Israel, which found meaningful average improvement but warned that the data cannot say which products work or for whom. Two others look at sleep and cognition in middle-aged and older adults.",
+    "All three are observational. They show associations in people who chose to use cannabis, not effects proven by randomized trials, and the authors of each say so. That matters for patients, doctors and the companies that market medical products.",
+    "## The pain meta-analysis",
+    "Joshua Aviram and Yulia Gendler of Ariel University searched the medical literature through April 2026 for prospective observational studies of cannabis-derived medicines for chronic cancer or non-cancer pain. Their paper, published online on 7 December in the Scandinavian Journal of Pain, covers 70 analyses from 62 publications and 27,539 exposed participants, according to the PubMed record.",
+    "The primary analysis looked at botanical products assessed after three to six months: 25 estimates from 23 studies covering 11,282 people. Average pain fell by 1.59 points on a 0-10 scale, with a 95% confidence interval of 1.04 to 2.14 points. A standardized measure gave the same picture. Longer follow-up was linked to bigger improvement even after adjusting for dropout, while studies with more dropout showed smaller gains.",
+    "The limits are large. Statistical heterogeneity was extreme, with an I-squared of 99.7%, meaning the studies disagreed far more than chance would explain. Most had no control group, product details were incomplete, and 30 studies reported 21,532 adverse event occurrences in ways too inconsistent to say whether cannabis caused them. The authors conclude that causal or product-specific claims are not possible and call for standardized reporting.",
+    "> A 1.59-point average drop is real-world evidence worth having; with 99.7% heterogeneity, it is not evidence for any one product.",
+    "## Sleep: measured worse, felt the same",
+    "A Northwestern University team writing in JAMA Network Open followed 1,266 participants in the CARDIA cohort, which began tracking Black and white young adults in 1985-86, through nearly 35 years of reported cannabis use. In middle age, participants wore wrist sleep monitors for a week and filled in questionnaires.",
+    "More lifetime cannabis use was linked to spending less time in bed actually asleep, more frequent interruptions and longer periods awake after first falling asleep. Recent users also had less efficient sleep than people who had never used and were more likely to sleep longer than eight hours. Yet self-rated sleep quality showed no significant link to cannabis use. Co-author Mercedes Carnethon said the data do not support the idea that cannabis helps as a sleep aid. The study did not record how participants consumed cannabis and cannot show that cannabis causes the sleep changes.",
+    "## Cognition: higher scores, no proof of benefit",
+    "A third paper, in Communications Biology from Georgia State University researchers led by Zening Fu, analysed UK Biobank data on 23,970 middle-aged and older adults. People who had used cannabis at least once scored higher on six of nine cognitive tests, including memory, reasoning and vocabulary, across all age groups studied, Medical Xpress reported. Their brain connectivity patterns were broadly the opposite of those linked to normal ageing.",
+    "The authors describe these as population-level associations, not evidence of causal or dose-dependent effects. Ever-use can mean a single lifetime use, and people who have tried cannabis may differ from never-users in education or other traits that affect test scores.",
+    "## What it means",
+    "Taken together, the studies give operators and clinicians a more careful message than either side of the cannabis debate usually offers. Real-world pain patients report improvement, but the evidence cannot yet separate good products from bad. Cannabis may change sleep in ways users do not notice. And headline findings about brains and cognition in older adults rest on associations that do not prove benefit.",
+    "## What to watch",
+    "Watch for randomized trials of standardized products for chronic pain, which the pain authors' call for standard reporting is meant to make comparable. Regulators reviewing medical cannabis claims, including in markets moving under the DEA's April 2026 Schedule III order, are likely to lean on reviews like this one when weighing what companies may say about pain relief."
+  ],
+  "sources": [
+    {
+      "name": "Scandinavian Journal of Pain (DOI 10.1515/sjpain-2026-0044)",
+      "url": "https://doi.org/10.1515/sjpain-2026-0044"
+    },
+    {
+      "name": "PubMed: PMID 43136167",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136167/"
+    },
+    {
+      "name": "JAMA Network Open (DOI 10.1001/jamanetworkopen.2026.38303)",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.38303"
+    },
+    {
+      "name": "Communications Biology (DOI 10.1038/s42003-026-11191-y)",
+      "url": "https://www.nature.com/articles/s42003-026-11191-y"
+    },
+    {
+      "name": "ScienceDaily (Northwestern University)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+    },
+    {
+      "name": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-older-adults-cannabis-score-higher.html"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/meta-analysis-marijuana-pain/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "-1.59",
+    "label": "average pain change on a 0-10 scale at 3-6 months"
+  },
+  "banner": {
+    "title": "Cannabis And Chronic Pain",
+    "highlight": [
+      "CHRONIC",
+      "PAIN"
+    ],
+    "sub": "Ariel University pools 11,282 real-world patients",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Pain down 1.59 points"
+      },
+      {
+        "icon": "chart",
+        "text": "99.7% heterogeneity"
+      },
+      {
+        "icon": "doc",
+        "text": "Sleep, cognition studies too"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "PAIN",
+      "SLEEP",
+      "RESEARCH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Medical cannabis",
+    "Pain",
+    "Sleep",
+    "Israel"
+  ],
+  "image_prompt": "Premium product still life: a frosted glass medical cannabis oil bottle on a dark polished surface beside a small white pain-scale dial with no markings, a single green leaf resting nearby, subject in the right half, soft studio lighting with a faint violet edge light, dark empty space on the left",
+  "image_alt": "A medical cannabis oil bottle beside a blank dial and a green leaf",
+  "breaking": false
+}

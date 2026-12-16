@@ -1,0 +1,103 @@
+{
+  "id": "new-york-anti-inversion-act-chapter-455-hochul-10000-daily-penalty-ocm",
+  "edition": "2026-12-16-pm",
+  "rank": 4,
+  "published": "2026-12-16T18:06:00+02:00",
+  "cat": "States",
+  "headline": "New York: Hochul signs anti-inversion law with $10,000-a-day fines",
+  "dek": "New York's Anti-Inversion Act, signed 14 December, targets illicit cannabis slipped into licensed shops with daily fines, seizures and 30-day suspensions.",
+  "key_points": [
+    "Gov. Kathy Hochul signed the Cannabis Supply Chain Integrity and Anti-Inversion Act (A10698-B / S8951-B) as Chapter 455 of the Laws of 2026.",
+    "Licensees caught moving illicit product face civil penalties of up to $10,000 a day plus up to five times the revenue from the illicit sales.",
+    "Where electronic inventory records are missing, the burden shifts to the licensee to prove product is not illicit.",
+    "The law takes effect on the 180th day after signing, which by our count falls in mid-June 2027."
+  ],
+  "body": [
+    "New York has given its cannabis regulator a new tool against one of the quieter problems in legal markets: illicit product passed off as licensed. Gov. Kathy Hochul announced on 15 December 2026 that she had signed the Cannabis Supply Chain Integrity and Anti-Inversion Act. The Assembly's bill record shows it was signed the day before as Chapter 455 of the Laws of 2026.",
+    "Inversion is the industry term for moving cannabis from the illicit market into the regulated supply chain, where it can be sold under a licence and a label it never earned. The new law defines the practice, bans it for every licensee, permittee and testing lab, and attaches penalties sized to make it unprofitable. The Office of Cannabis Management's executive director, John Kagia, said it strengthens the office's ability to hold bad actors to account.",
+    "## What the law bans",
+    "The act adds a new section to New York's Cannabis Law defining cannabis inversion as any act or omission involving illicit cannabis by a registered organization, licensee, permittee or lab, or anyone acting for one. According to the bill text, the banned conduct includes using a fraudulent, misleading or materially unreliable certificate of analysis; falsifying inventory, testing, transfer, tracking or chain-of-custody records; holding product without complete chain-of-custody records; and selling or transferring illicit product to another licensee.",
+    "It also widens what counts as illicit cannabis. Product on which required tax has not been paid, product sourced from unlicensed people and imported product all now fall inside the definition.",
+    "## The penalties",
+    "Any violation is grounds for discipline. On top of that, the law sets a civil penalty of up to $10,000 for each day a violation continues, plus either up to five times the revenue from the illicit sale or up to three times the projected revenue for illicit product found in a licensee's possession. Illicit product can be seized, forfeited and destroyed.",
+    "Labs get special treatment. A lab that submits or uses a fraudulent certificate of analysis to help inversion faces a rebuttable presumption that its licence will be revoked.",
+    "> Under the new law, a missing inventory record is no longer a paperwork slip: it is evidence the product may be illicit.",
+    "## Speed and the burden of proof",
+    "Two provisions change how cases will run. First, the OCM can ask the Cannabis Control Board for a summary suspension while it investigates, backed by a written finding of reasonable grounds. The board can impose it with notice for up to 30 days, and may not extend it or issue a fresh one on the same facts. Second, where a licensee's electronic inventory records are missing or inadequate, the licensee carries the burden of proof and may use video or photo evidence to rebut a presumption that the product is illicit. Regulators can also go to court for orders to stop inversion.",
+    "The bill passed the Assembly on 1 June 2026 and the Senate on 2 June, and was delivered to the governor on 4 December. The sponsor's memo describes the fiscal impact as undetermined, with enforcement absorbed within existing resources.",
+    "## How the OCM will find it",
+    "Hochul's office listed the methods the OCM is already using: flagging unusual transactions in Metrc seed-to-sale data, expanding forensic accounting to trace payments between licensees and match them to sales, and making more use of the video surveillance licensees are required to keep. Sen. Jeremy Cooney and Assemblymember Landon Dais sponsored the bill, and several industry groups issued statements of support.",
+    "The law lands in a busy month for New York's market. As we reported on 10 December, Hochul has also proposed cutting 43 cannabis licence fees, most of them by half, as part of a wider regulatory reset.",
+    "## What it means for operators",
+    "For compliant licensees, the law raises the cost of being undercut by competitors selling cheaper illicit supply under a legal banner. For everyone, it raises the stakes of record-keeping: gaps in Metrc data, chain-of-custody files or lab paperwork now carry legal weight. Distributors and labs, which sit at the points where inversion usually happens, face the closest scrutiny.",
+    "## What to watch",
+    "The act takes effect on the 180th day after it became law; counting from the 14 December signing, that is mid-June 2027, by our calculation. Watch for OCM guidance or rules on record-keeping before then, for the first summary suspensions once the law is live, and for whether other states with inversion problems copy New York's per-day penalty model."
+  ],
+  "sources": [
+    {
+      "name": "New York State Assembly: A10698 bill record",
+      "url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&Votes=Y&bn=A10698&term"
+    },
+    {
+      "name": "Office of Gov. Kathy Hochul",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-takes-decisive-action-protect-new-yorks-cannabis-industry-signs-anti-inversion"
+    },
+    {
+      "name": "New York Office of Cannabis Management",
+      "url": "https://cannabis.ny.gov/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/10/new-york-hochul-regulatory-reset-43-cannabis-license-fees-cut-50-percent-ocm/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "$10K",
+    "label": "maximum civil penalty per day of inversion"
+  },
+  "banner": {
+    "title": "New York Cracks Down On Inversion",
+    "highlight": [
+      "INVERSION"
+    ],
+    "sub": "Gov. Kathy Hochul signs Chapter 455 of 2026",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "coin",
+        "text": "Up to $10,000 a day"
+      },
+      {
+        "icon": "gavel",
+        "text": "30-day fast suspensions"
+      },
+      {
+        "icon": "doc",
+        "text": "Burden shifts to licensee"
+      }
+    ],
+    "corner": [
+      "NEW YORK",
+      "ENFORCEMENT",
+      "SUPPLY",
+      "COMPLIANCE"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-06-12",
+      "text": "New York Anti-Inversion Act takes effect (180 days after signing, our count)"
+    }
+  ],
+  "tags": [
+    "New York",
+    "Illicit market",
+    "Licensing",
+    "Testing"
+  ],
+  "image_prompt": "Premium product still life: a sealed cannabis product tin with a broken tamper seal on a dark polished surface beside a small brass apple ornament, subject in the right half, Apple-advert studio lighting with a faint violet edge light, dark empty space on the left",
+  "image_alt": "A cannabis tin with a broken tamper seal beside a small brass apple",
+  "push": true,
+  "breaking": false
+}

@@ -1,0 +1,94 @@
+{
+  "id": "monitoring-the-future-2026-teen-cannabis-use-record-low-eighth-grade-flavored-thc-vaping",
+  "edition": "2026-12-16-pm",
+  "rank": 6,
+  "published": "2026-12-16T18:06:00+02:00",
+  "cat": "Policy",
+  "headline": "Monitoring the Future 2026: teen cannabis use low, 8th-grade vaping up",
+  "dek": "The federally funded survey released on 11 December shows teen cannabis use near record lows, while flavored THC vaping by eighth-graders rose to 3.8% in 2026.",
+  "key_points": [
+    "The 2026 Monitoring the Future survey, released on 11 December, found abstinence from alcohol, nicotine and cannabis at or near record highs in all grades.",
+    "NORML's reading of the data: fewer than 30% of 12th-graders have ever used cannabis, the lowest on record, and 10th-grade lifetime use fell below 20% for the first time.",
+    "Past-year flavored cannabis vaping among eighth-graders reached 3.8%, up from 2.6% in 2025 and 2.2% in 2021, the Washington Times reported.",
+    "Daily cannabis use among eighth-graders was 1.1%, up from 0.9% a year earlier and 0.6% in 2021."
+  ],
+  "body": [
+    "The biggest annual federal survey of teen drug use has delivered a split verdict on cannabis. The 2026 Monitoring the Future results, run by the University of Michigan with National Institute on Drug Abuse funding and released on 11 December 2026, show teen use of cannabis, alcohol and nicotine still near the lowest levels the survey has recorded. Inside those totals, though, a small group of the youngest students is moving the other way, toward flavored THC vapes.",
+    "Both readings are now being used in policy fights. Reform groups point to falling teen use as more states legalize for adults. Prevention groups point to the rise in flavored vaping among 13- and 14-year-olds, and to the fact that the results arrived on the same day the federal hemp THC cap took effect.",
+    "## The headline trend: fewer teens using",
+    "According to the National Institute on Drug Abuse, as quoted by the Washington Times, 91% of eighth-graders reported not currently using alcohol, nicotine or cannabis, and 75% said they had never used any of them. Abstinence among 10th- and 12th-graders was at or near all-time highs. NIDA director Nora Volkow said teen drug use has stayed at the low levels it reached in 2021.",
+    "NORML, which advocates for legalization, drew out the cannabis numbers. It said fewer than 30% of high school seniors have ever used cannabis, the lowest share in the survey's history, compared with more than 60% in 1980. Lifetime use among 10th-graders dropped below 20% for the first time. By NORML's calculations from the survey data, past-year use between 2014 and 2026 fell 40% among 12th-graders, 48% among 10th-graders and 33% among eighth-graders.",
+    "## The exception: flavored THC vapes in eighth grade",
+    "The Washington Times focused on the youngest group, based on the responses of about 8,250 eighth-graders. Past-year flavored cannabis vaping reached 3.8% in 2026, up from 2.6% the year before and 2.2% in 2021. Lifetime flavored cannabis vaping rose to 5.5%, from 4.1% in 2025 and 3.3% in 2021, and past-month use to 2.3%, from 1.4% in 2021. Daily cannabis use among eighth-graders reached 1.1%, up from 0.9% a year earlier and 0.6% in 2021.",
+    "These are small shares of a large population, and they sit inside a group whose overall abstinence is very high. But the direction is clear, and it is the opposite of the trend among older teens.",
+    "> The survey tells two stories at once: older teens are using less, while the youngest are finding flavored THC vapes.",
+    "## Who reads it which way",
+    "Lead investigator Richard Miech said teens who avoid substances are better placed to avoid addiction as adults. NORML deputy director Paul Armentano argued the data do not support claims that legalization drives youth use. Kevin Sabet of Smart Approaches to Marijuana said the youngest students are heading the wrong way on flavored vapes and that the survey likely undercounts, because students who skip school are more likely to use. Stanford's Keith Humphreys said companies have marketed sweet and fruity flavors in ways that appeal to adolescents.",
+    "## Why it matters for the industry",
+    "For licensed operators, the findings strengthen a familiar argument: regulated adult markets, with ID checks, have not pushed overall teen use up. But the vaping data put flavors and product formats in the spotlight. The new federal cap on hemp THC products was sold in part as a youth-protection measure. The survey does not say where eighth-graders got their vapes, licensed dispensaries, hemp shops or illicit sellers, so both sides will claim the numbers.",
+    "There is also a measurement question. The survey asks about flavored cannabis vaping as its own category only since 2021, so the long-run comparisons that show falling teen use come from different questions than the vaping figures do. Prevention groups argue that school-based surveys miss students who are absent, while reform groups note that the same method has tracked teen drug use for decades. Neither caveat changes the basic shape of the 2026 results: broad declines among older students, and a narrow but growing vaping habit among the youngest.",
+    "## What to watch",
+    "Expect the eighth-grade vaping figures to appear in state debates on flavor bans and packaging rules in 2027 sessions, and in North Carolina's design of a regulated market. The next real test of the hemp cap's youth effect is the 2027 survey, the first to be fielded after 11 December 2026. The University of Michigan's full report and data dashboard give grade-by-grade figures for anyone checking claims."
+  ],
+  "sources": [
+    {
+      "name": "Monitoring the Future: data dashboard (University of Michigan)",
+      "url": "https://monitoringthefuture.org/data/bx-by/drug-prevalence/"
+    },
+    {
+      "name": "National Institutes of Health news release",
+      "url": "https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds"
+    },
+    {
+      "name": "The Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/15/federally-funded-survey-finds-increase-flavored-cannabis-vaping-among/"
+    },
+    {
+      "name": "NORML",
+      "url": "https://norml.org/blog/2026/12/11/federal-survey-cannabis-use-by-teens-at-lowest-levels-ever-reported/"
+    }
+  ],
+  "visual": {
+    "motif": "leaf",
+    "big": "3.8%",
+    "label": "8th-graders vaping flavored THC in past year"
+  },
+  "banner": {
+    "title": "Teen Use Low, Vaping Up",
+    "highlight": [
+      "VAPING"
+    ],
+    "sub": "Monitoring the Future 2026 splits along grade lines",
+    "divider": "Policy desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "12th-grade use at record low"
+      },
+      {
+        "icon": "drop",
+        "text": "8th-grade vaping at 3.8%"
+      },
+      {
+        "icon": "doc",
+        "text": "Released 11 December"
+      }
+    ],
+    "corner": [
+      "YOUTH",
+      "DATA",
+      "VAPING",
+      "POLICY"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Legalization",
+    "Product safety",
+    "Hemp-derived THC"
+  ],
+  "image_prompt": "Premium product still life: a sleek unbranded vape pen lying on a dark polished surface beside a single bright fruit slice, a school pencil resting nearby, subject in the right half, soft studio lighting with a faint violet edge light, dark empty space on the left",
+  "image_alt": "An unbranded vape pen beside a fruit slice and a pencil on a dark surface",
+  "breaking": false
+}
