@@ -1,0 +1,106 @@
+{
+  "id": "medicare-hemp-program-sam-reply-brief-dc-circuit-26-5205-lead-model-2027",
+  "edition": "2026-12-17-am",
+  "rank": 5,
+  "published": "2026-12-17T06:11:00+02:00",
+  "cat": "Federal",
+  "headline": "Medicare hemp program: SAM asks D.C. Circuit to revive its lawsuit",
+  "dek": "Smart Approaches to Marijuana filed its reply on 16 December in case 26-5205, weeks before Medicare's $500 hemp benefit reaches a third model.",
+  "key_points": [
+    "Smart Approaches to Marijuana and five co-plaintiffs filed their reply brief at the D.C. Circuit on 16 December in Smart Approaches to Marijuana v. Kennedy, No. 26-5205.",
+    "They want the court to reverse a ruling that they lacked standing and send the case back for a prompt look at a preliminary injunction.",
+    "The CMS incentive lets participating providers give eligible patients up to $500 a year in hemp products, paid for by the providers, not Medicare.",
+    "The benefit expands to the LEAD model on 1 January 2027; CMS's product definition predates the federal 0.4 mg per container THC cap."
+  ],
+  "body": [
+    "Opponents of Medicare's hemp product incentive have made their last written pitch to an appeals court before the program grows. On 16 December 2026, Smart Approaches to Marijuana and its co-plaintiffs filed their reply brief in the U.S. Court of Appeals for the D.C. Circuit in Smart Approaches to Marijuana v. Kennedy, No. 26-5205, The Marijuana Herald reported. Oral argument has not been scheduled.",
+    "They are asking the court to overturn a lower-court ruling that they lacked standing to sue, return the case to the district court, and direct it to reconsider promptly their request for a preliminary injunction that would halt the program while the case goes on.",
+    "## What the program does",
+    "The program is the Substance Access Beneficiary Engagement Incentive, run by the Centers for Medicare and Medicaid Services' Innovation Center. According to CMS, organizations in certain payment models may talk with eligible patients about using hemp products to help control symptoms and may provide them up to $500 a year per patient. Medicare does not pay for the products, and patients are told not to submit claims for them; the participating organization bears the cost.",
+    "Three models are covered: ACO REACH, the Enhancing Oncology Model and the Long-term Enhance ACO Design, or LEAD, model. Participants in the first two could start offering the benefit on 1 April 2026; CMS says it becomes available to eligible LEAD participants on 1 January 2027. Organizations must opt in, file an implementation plan and win CMS approval, and must send the agency quarterly reports.",
+    "Patients generally must be 18 or older, aligned to a participating organization, not pregnant or breastfeeding and free of certain disqualifying conditions, and a physician must decide that use is appropriate and record a shared decision. Products must be furnished directly by a qualified physician affiliated with the participant and tested by a third party for potency and contaminants.",
+    "## Who is suing, and why",
+    "Alongside SAM, the plaintiffs are Cannabis Industry Victims Educating Litigators, the Hillsborough County Anti-Drug Alliance and three MMJ companies: MMJ International Holdings, MMJ BioPharma Cultivation and MMJ BioPharma Labs. The MMJ companies say they have put more than $10 million into standardized cannabinoid medicines, with seven prototype soft-gel formulations, including one with 5 mg of CBD and 2.5 mg of THC, and two investigational new drug applications.",
+    "Their central claim is that CMS created the program without the rulemaking federal law requires. The reply accuses the agency of building what it calls \"a cartel of federally sanctioned cannabinoid dealers.\" The government has argued that the program is exempt from those requirements because it concerns government benefits, an argument the plaintiffs reject on the ground that Medicare pays nothing for the products.",
+    "The standing question has drawn the cannabis industry in on the government's side. As we reported on 4 December, two state-licensed medical companies, MedPharm Iowa and Pennsylvania's Tri-Mountain Pure, asked to file an amicus brief backing the dismissal, arguing that opponents should face the same strict standing rules that reform advocates have faced for decades.",
+    "> The appeal is about who may sue. The bigger question for providers is whether CMS's hemp definition still matches federal law after 11 December.",
+    "## The THC cap the program has not caught up with",
+    "There is a second pressure on the program that the lawsuit does not address. CMS's program page, last updated on 20 March 2026, defines eligible products as federally legal hemp with no more than 0.3% delta-9 THC, excludes anything inhaled, excludes oral products with more than 3 mg per serving of delta-8 THC, delta-10 THC or THCA, and excludes cannabinoids the plant does not make naturally.",
+    "Since 11 December, federal law measures hemp differently: a finished product with more than 0.4 milligrams of total THC per container is no longer hemp. By our reading, a product that passes CMS's per-serving tests could still exceed the new per-container cap. CMS anticipated the change: its page cites Section 781 of the fiscal 2026 agriculture appropriations law and says the agency will adjust its definition if legal limits change. No updated definition appears on the page.",
+    "## What to watch",
+    "The LEAD model joins on 1 January 2027, the clearest near-term test of whether more providers opt in. Watch for a revised CMS product definition that reflects the 0.4 mg cap, and for the D.C. Circuit to set oral argument in No. 26-5205. A reversal on standing would put the preliminary injunction request back before the district court."
+  ],
+  "sources": [
+    {
+      "name": "CMS: Substance Access Beneficiary Engagement Incentive",
+      "url": "https://www.cms.gov/priorities/innovation/substance-access-beneficiary-engagement-incentive"
+    },
+    {
+      "name": "Plaintiffs' reply brief, No. 26-5205 (D.C. Circuit)",
+      "url": "https://themarijuanaherald.com/wp-content/uploads/2026/12/7777.pdf"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/anti-marijuana-group-urges-federal-appeals-court-to-revive-lawsuit-challenging-medicares-500-hemp-and-cbd-program/"
+    },
+    {
+      "name": "U.S. Code: 7 U.S.C. 1639o (hemp definition)",
+      "url": "https://uscode.house.gov/us/usc/119-136/t7/s1639o/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/04/medicare-hemp-program-bud-marys-tri-mountain-amicus-dc-circuit-26-5205/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "word": "CMS",
+    "sub": "MEDICARE",
+    "big": "$500",
+    "label": "yearly hemp product allowance per patient"
+  },
+  "banner": {
+    "title": "Medicare Hemp Fight Returns",
+    "highlight": [
+      "MEDICARE"
+    ],
+    "sub": "SAM asks D.C. Circuit to revive its challenge",
+    "divider": "Federal desk",
+    "points": [
+      {
+        "icon": "gavel",
+        "text": "Case No. 26-5205"
+      },
+      {
+        "icon": "coin",
+        "text": "$500 a year per patient"
+      },
+      {
+        "icon": "leaf",
+        "text": "LEAD model joins 1 January"
+      }
+    ],
+    "corner": [
+      "MEDICARE",
+      "HEMP",
+      "CBD",
+      "COURTS"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-01",
+      "text": "Medicare hemp incentive opens to LEAD model participants"
+    }
+  ],
+  "tags": [
+    "Medicare",
+    "Courts",
+    "CBD",
+    "Hemp",
+    "Total THC"
+  ],
+  "image_prompt": "Premium product still life: a white pharmacy dropper bottle of CBD oil standing beside a classic stethoscope coiled on a dark polished surface, a single small green hemp leaf in front, soft studio light with faint violet edge light, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "A CBD dropper bottle beside a coiled stethoscope and a hemp leaf",
+  "breaking": false
+}
