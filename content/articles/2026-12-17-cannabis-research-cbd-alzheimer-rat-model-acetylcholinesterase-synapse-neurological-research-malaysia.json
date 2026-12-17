@@ -1,0 +1,91 @@
+{
+  "id": "cannabis-research-cbd-alzheimer-rat-model-acetylcholinesterase-synapse-neurological-research-malaysia",
+  "edition": "2026-12-17-pm",
+  "rank": 7,
+  "published": "2026-12-17T18:16:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: CBD eased Alzheimer-like brain changes in rats",
+  "dek": "A Malaysian rat study in Neurological Research, published 16 December, found CBD lowered an enzyme raised in Alzheimer's and restored two synapse proteins.",
+  "key_points": [
+    "Researchers in Malaysia gave CBD at 20, 40 or 80 mg/kg for three weeks to rats with chemically induced Alzheimer-like changes.",
+    "CBD lowered acetylcholinesterase activity, which was 24.25 U/mg in untreated model rats against 14.75 in controls, and raised synapsin I and PSD-95 signals.",
+    "The 40 mg/kg dose showed the largest shifts on several measures, but no formal dose comparison was run and groups had three or four rats.",
+    "Evidence level: preclinical animal study. The authors say it does not show any benefit to memory or thinking."
+  ],
+  "body": [
+    "A new animal study adds to the long list of laboratory signals that cannabidiol, or CBD, acts on brain pathways linked to Alzheimer's disease. Researchers from Universiti Putra Malaysia, MAHSA University and Taylor's University report in the journal Neurological Research, online on 16 December 2026, that CBD lowered the activity of acetylcholinesterase and restored markers of synapses in rats with Alzheimer-like changes in the hippocampus.",
+    "The findings are early and narrow. The authors call them exploratory and state plainly that they do not establish a cognitive benefit or a functional recovery of synapses. The study measured brain chemistry and structure, not behaviour.",
+    "## How the study worked",
+    "The team used male Wistar rats. To mimic features of Alzheimer's disease, the animals received D-galactose at 60 mg/kg by injection and aluminium chloride at 200 mg/kg by mouth for 10 weeks, a combination widely used to model age-related brain damage. The rats were then treated for three weeks with CBD at 20, 40 or 80 mg/kg, or with donepezil at 1 mg/kg, a prescription Alzheimer's drug that works by blocking acetylcholinesterase.",
+    "The researchers then examined the hippocampus, the brain region central to memory. They measured acetylcholinesterase activity in four rats per group, synapsin I with capillary Western analysis in three rats per group, PSD-95 in four rats per group, and the fine structure of synapses with transmission electron microscopy in three rats per group.",
+    "## What they found",
+    "The model rats showed clear damage compared with healthy controls. Acetylcholinesterase activity was 24.25 units per milligram of protein against 14.75 in controls. That enzyme breaks down acetylcholine, a messenger chemical that falls in Alzheimer's disease, which is why blocking it is a standard treatment. Signals for synapsin I, a protein on the sending side of synapses, fell to about 28% to 30% of control levels. The area stained for PSD-95, a protein on the receiving side, fell from 49.25% to 19.68%.",
+    "CBD moved these measures back toward normal. It reduced acetylcholinesterase activity and increased synapsin I and PSD-95 signals relative to the untreated model group, and the differences across groups were statistically significant. Several measures shifted most at the middle dose of 40 mg/kg, though the authors did not run a formal test to compare doses. The microscope images of synapses were assessed qualitatively and, the authors say, offered supporting evidence of structural change.",
+    "> The study shows CBD can move brain chemistry in a rat model. It does not show that a rat, let alone a person, remembers anything better.",
+    "## The limits",
+    "Several cautions apply. The groups were very small, three or four animals per measure, which makes the results fragile. The chemical model reproduces some features of Alzheimer's disease, not the full human disease. The authors did not link the brain measures to the animals' behaviour and did not test whether nerve cells actually communicated better. The doses, in milligrams per kilogram of body weight, do not translate directly to human use.",
+    "Evidence level: preclinical animal study. It is a hypothesis-generating result, not evidence that CBD prevents or treats Alzheimer's disease in people. No approved CBD medicine carries that indication.",
+    "## Why it still matters",
+    "The study's comparison with donepezil is what makes it useful. By measuring CBD against a drug that targets the same enzyme, the researchers set up a clear benchmark for future work. A finding that CBD lowers acetylcholinesterase and supports synapse proteins at the same time gives later studies two specific targets to test, ideally with behavioural tests, larger groups and models closer to human disease.",
+    "Testing three doses also helps. On several measures the middle dose of 40 mg/kg moved the numbers as much as or more than the highest dose of 80 mg/kg. If that pattern holds up in larger studies, it would argue against the assumption that more CBD means more effect, and would help narrow the doses worth testing in later work.",
+    "For the cannabis industry, the paper is a reminder of the gap between laboratory results and product claims. Animal data of this kind can guide research funding and clinical trial design. It cannot support marketing claims about memory or dementia.",
+    "## What to watch",
+    "Watch whether the behavioural results the authors refer to are ever analysed against these brain measures, animal by animal. Watch for controlled human trials of cannabinoids in Alzheimer's disease. And watch for replication of these findings by independent groups using larger samples."
+  ],
+  "sources": [
+    {
+      "name": "Neurological Research (PubMed record, PMID 43196829)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196829/"
+    },
+    {
+      "name": "Neurological Research (DOI)",
+      "url": "https://doi.org/10.1080/01616412.2026.2780073"
+    },
+    {
+      "name": "Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/study-finds-cbd-helps-counter-brain-changes-associated-with-alzheimers-disease/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "40",
+    "label": "mg/kg CBD dose with the largest shifts in rats"
+  },
+  "banner": {
+    "title": "CBD Shifts Brain Markers",
+    "highlight": [
+      "CBD"
+    ],
+    "sub": "Rat study in Neurological Research, 16 December 2026",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Enzyme activity lowered"
+      },
+      {
+        "icon": "chip",
+        "text": "Synapse proteins restored"
+      },
+      {
+        "icon": "shield",
+        "text": "Animal data only"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "CBD",
+      "BRAIN",
+      "RESEARCH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "CBD",
+    "Alzheimer's disease"
+  ],
+  "image_prompt": "Premium product still life: a clear glass dropper bottle of golden CBD oil beside a translucent glass sculpture of a brain glowing faintly from within, on a dark reflective lab surface, faint violet edge light, soft studio lighting, subject in the right half, dark empty space on the left",
+  "image_alt": "A bottle of CBD oil beside a glowing glass brain sculpture",
+  "breaking": false
+}

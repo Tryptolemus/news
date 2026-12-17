@@ -1,0 +1,90 @@
+{
+  "id": "nevada-ccb-r103-26-curbside-onsite-orders-id-scanners-packaging-rules-effective",
+  "edition": "2026-12-17-pm",
+  "rank": 5,
+  "published": "2026-12-17T18:16:00+02:00",
+  "cat": "States",
+  "headline": "Nevada allows on-site curbside cannabis orders, adds ID scan rule",
+  "dek": "Nevada's rule R103-26, filed on 16 December, allows on-the-spot curbside orders and requires electronic ID checks for adult-use cannabis buyers.",
+  "key_points": [
+    "Nevada's R103-26 took effect for nearly all of its 87 pages when it was filed with the Secretary of State on 16 December.",
+    "Dispensaries may now take curbside orders from customers who arrive without ordering ahead, though buyers must stay in their vehicles.",
+    "Adult-use stores must check photo ID by hand at entry and at sale, and verify it with an approved electronic scanner at one of those points.",
+    "Producers must get signed compliance certificates for outside flavorings and terpenes, and child warnings now apply beyond edibles."
+  ],
+  "body": [
+    "Nevada has rewritten a long list of day-to-day rules for its cannabis stores, and the change customers will notice first is at the curb. Under regulation R103-26 from the Nevada Cannabis Compliance Board, dispensaries no longer have to require that curbside orders be placed in advance, and the language that banned in-person or on-site ordering is gone. A customer can now pull up, order and receive the purchase without walking into the store, according to the Marijuana Herald's reading of the adopted text.",
+    "Filing the regulation with the Nevada Secretary of State on 16 December triggered the effective date for nearly all of the 87-page package. The board first proposed the changes in September and held a public hearing on them on 15 October.",
+    "## Curbside, without the pre-order",
+    "Until now, Nevada curbside pickup meant handing over orders placed ahead. The new rule keeps the core safeguards but drops the requirement to order first. Buyers, whether adult-use consumers or medical patients, must stay in their vehicles. A dispensary that offers curbside service still needs regulatory approval and written procedures covering security, designated pickup spots and how transactions are protected.",
+    "For stores, the change opens a faster lane for customers who would rather not queue inside. It also moves more of the identity check, payment and handover into the parking lot, which is why the security procedures matter. Operators will need to staff that lane and make sure the age check happens just as carefully at a car window as at the counter.",
+    "## A double check on ID",
+    "The regulation tightens age verification for adult-use customers. Employees must check a valid government-issued photo ID by hand both when a customer enters and at the point of sale. On top of that, the store must use an approved electronic ID scanner to confirm the ID is valid. Businesses can choose whether to scan at the door or at checkout.",
+    "In practice that means every adult-use store in the state needs approved scanning equipment, if it does not have it already, and procedures that show the manual check happens twice. For stores that already scan at the door, the main change is documenting the second manual check at the register.",
+    "> Nevada is trading a little convenience for a lot of documentation: easier curbside orders, but more proof that every buyer was checked.",
+    "## Flavorings, terpenes and packaging",
+    "R103-26 also reaches into production. Facilities that buy flavorings and terpenes from outside suppliers must make sure those inputs come with a signed certification that they comply with state law. That puts a paper trail on additives that have drawn scrutiny in vape products across the country.",
+    "Packaging rules widen as well. Requirements that used to apply mainly to edibles now extend to marijuana and other marijuana products. Packaging must identify that the product contains marijuana and carry a warning to keep it out of reach of children, unless an attached label already says so. The package also touches licensing, advertising, employee training, inventory management and security.",
+    "For producers, the certification rule moves compliance work upstream. Before an outside flavoring or terpene blend goes into a product, the facility needs a signed statement from the supplier that the input complies with Nevada law, and it will want that paper on file when inspectors ask. Suppliers that cannot or will not sign are likely to lose Nevada customers.",
+    "## Part of a broader reset",
+    "The regulation is the second Nevada rule package this autumn. A separate set approved by state lawmakers in September raised delivery limits and revised lab testing requirements, the Herald reported. Together they amount to a substantial update for a market that has operated under largely stable rules for several years.",
+    "Nevada's adult-use market opened in 2017 and depends heavily on visitors to Las Vegas. Faster curbside service and stricter ID rules both matter in a market where many buyers carry out-of-state identification that staff may not see every day.",
+    "## What to watch",
+    "Watch how quickly stores apply for curbside approval under the new rules, and whether the board issues guidance on which ID scanners count as approved. Watch for the few provisions of R103-26 that did not take effect on filing. And watch for enforcement actions over the double ID check, which are likely to be the first test of how strictly the board reads the new language."
+  ],
+  "sources": [
+    {
+      "name": "Nevada Register: adopted regulation R103-26",
+      "url": "https://www.leg.state.nv.us/Register/2026Register/R103-26AP.pdf"
+    },
+    {
+      "name": "Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/nevada-marijuana-dispensaries-now-allowed-to-take-curbside-orders-onsite-new-id-requirements-take-effect/"
+    }
+  ],
+  "visual": {
+    "motif": "calendar",
+    "mon": "DEC",
+    "day": "16",
+    "big": "87 pp",
+    "label": "Nevada rule package filed and in effect"
+  },
+  "banner": {
+    "title": "Nevada Opens The Curb",
+    "highlight": [
+      "Curb"
+    ],
+    "sub": "Rule R103-26 allows on-site curbside orders, adds ID scans",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "pin",
+        "text": "No pre-order needed"
+      },
+      {
+        "icon": "shield",
+        "text": "Two manual ID checks"
+      },
+      {
+        "icon": "chip",
+        "text": "Electronic scanner required"
+      }
+    ],
+    "corner": [
+      "NEVADA",
+      "RETAIL",
+      "RULES",
+      "COMPLIANCE"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Nevada",
+    "Licensing",
+    "Packaging",
+    "Product safety"
+  ],
+  "image_prompt": "Premium product still life: a small paper cannabis dispensary bag with a folded top resting on the dashboard edge of a car door window frame at night, a sleek handheld card scanner beside it, faint violet edge light, desert-warm rim light, subject in the right half, dark empty space on the left",
+  "image_alt": "A folded dispensary bag on a car window ledge beside a handheld ID scanner",
+  "breaking": false
+}

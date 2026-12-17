@@ -1,0 +1,116 @@
+{
+  "id": "district-of-columbia-medical-cannabis-sales-november-2026-9-9-million-108-8-million-abca",
+  "edition": "2026-12-17-pm",
+  "rank": 4,
+  "published": "2026-12-17T18:16:00+02:00",
+  "cat": "Markets",
+  "headline": "D.C. medical cannabis sales hit $108.8M through November, up 30%",
+  "dek": "D.C.'s November medical cannabis report shows $9.9 million of sales, up 17% on a year earlier, with visitors behind more than a third of store sales.",
+  "key_points": [
+    "D.C.'s combined medical cannabis sales were $9,927,432 in November 2026, up 17.1% from November 2025 and down 8% from October's $10.8 million.",
+    "Sales for the first 11 months reached $108.8 million, up 29.8%, already about $16 million above all of 2025.",
+    "By our calculation, out-of-district patients bought about 37% of dispensary sales, and Virginians held 35% of temporary registrations.",
+    "Registered resident patients rose to 157,682, but only 39,987 unique patients bought from a dispensary in November."
+  ],
+  "body": [
+    "Washington, D.C.'s medical cannabis market is heading for its biggest year. The Alcoholic Beverage and Cannabis Administration's November 2026 program report puts combined medical sales at $9,927,432 for the month, up 17.1% from $8,474,852 in November 2025. That was down 8% from October's $10,785,487, which the Marijuana Herald describes as a record month and which we covered on 19 November.",
+    "For the year to date, the Herald reports sales of $108,781,513 through November, up 29.8% from $83,833,817 in the same period of 2025. That is already almost $16 million more than the district's full 2025 total of $92,921,293, with December still to come.",
+    "## The numbers",
+    "The administration's combined figure adds three channels. Licensed dispensaries sold $6,366,974 in November, up 11.5% from a year earlier. Cultivation centers recorded $1,013,874, up 40.4%, and manufacturers $2,546,584, up 24.8%. The report does not say how much of the grower and manufacturer figures reflects sales to dispensaries, so the dispensary line is the cleanest measure of what patients spent at the counter.",
+    "At dispensaries, flower remained the core product. Stores sold 719 pounds of flower for $3,207,800, just over half of dispensary sales. By our calculation that is about $4,460 a pound, or roughly $9.80 a gram on average. Vape cartridges brought in $1,165,396, infused edibles $791,725 and raw pre-rolls $659,355. Beverages are still a niche: 1,723 sold for $20,622.",
+    "## Visitors keep the market going",
+    "The November report splits dispensary sales by who bought. D.C. residents spent $4,018,785. Self-certified temporary patients from outside the district spent $1,962,788, and patients using other states' cards through reciprocity spent $385,400. By our calculation, out-of-district buyers accounted for about 37% of dispensary sales.",
+    "They also spend more per visit. The average resident sale was $59, against $93 for temporary patients and $106 for reciprocity patients. The district registered 13,157 temporary patients in November. Virginia led with 4,578, about 35% of the total by our count, followed by Maryland with 1,888, North Carolina with 808, Texas with 517 and Florida with 501.",
+    "> More than a third of D.C.'s dispensary sales come from visitors. Virginia's own stores, due in July 2027, are the biggest risk on the district's calendar.",
+    "## Patients on paper and at the counter",
+    "Registered D.C. resident patients rose to 157,682 in November, up 3,854 from October. Yet the number of unique patients served by a registered dispensary fell to 39,987 from 42,298. By our calculation, about one in four registered residents bought from a licensed medical store during the month. The district does not track purchases from unlicensed shops in this report, and many registered patients buy only occasionally, so the gap does not on its own measure illicit demand.",
+    "The number of licensed retailers reached 69, up one from October. Delivery remains a small part of the market: residents spent $305,784 on delivery orders, about 8% of their total.",
+    "On enforcement, the administration recorded 16 scheduled inspections in November, up from 10 in October, with no violations observed. It reported no unlicensed facilities closed during the month and 3,199 pounds of cannabis waste destroyed.",
+    "## What it means",
+    "The district's medical program is growing fast without an adult-use market, because a congressional spending rider has long blocked D.C. from regulating recreational sales. Self-certification lets adults register as patients, which turns the medical system into the district's legal retail market in practice. That model depends heavily on visitors from neighbouring states, and the largest group comes from Virginia, which approved rules this week for adult-use sales to begin on 1 July 2027, as we reported on 17 December.",
+    "Maryland already has adult-use stores, yet Marylanders were still the second-largest group of temporary registrants in November. That suggests convenience and location matter as much as legal status for many buyers. Even so, operators should expect some Virginia demand to move home once stores open across the river.",
+    "## What to watch",
+    "Watch the December report, which will show whether the district finishes 2026 near the roughly $119 million pace the Marijuana Herald projects. Watch the share of temporary registrations from Virginia through the first half of 2027. And watch Congress, where the long-standing rider that bars D.C. from setting up an adult-use market comes up again in each year's spending bills."
+  ],
+  "sources": [
+    {
+      "name": "D.C. ABCA: Medical Cannabis Program Report, November 2026",
+      "url": "https://abca.dc.gov/sites/default/files/dc/sites/abra/documents/MCP%20Report%20-%20November%202026.pdf"
+    },
+    {
+      "name": "D.C. ABCA: Medical cannabis metrics 2026",
+      "url": "https://abca.dc.gov/page/medical-cannabis-metrics-2026"
+    },
+    {
+      "name": "Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/washington-d-c-medical-marijuana-sales-near-109-million-through-november-up-30-from-last-year/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/17/virginia-cca-board-approves-adult-use-rules-163-stores-sales-1-july-2027/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/19/district-of-columbia-medical-cannabis-sales-october-2026/"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "big": "$108.8M",
+    "label": "D.C. medical sales, January to November 2026",
+    "vals": [
+      0.99,
+      0.97,
+      0.98,
+      0.96,
+      0.94,
+      1.0,
+      0.94
+    ]
+  },
+  "banner": {
+    "title": "D.C. Medical Sales Up 30%",
+    "highlight": [
+      "Up",
+      "30%"
+    ],
+    "sub": "$108.8M through November 2026, a record year",
+    "divider": "Markets desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "November: $9.9M"
+      },
+      {
+        "icon": "globe",
+        "text": "Visitors: 37% of sales"
+      },
+      {
+        "icon": "pin",
+        "text": "69 licensed retailers"
+      }
+    ],
+    "corner": [
+      "DC",
+      "MEDICAL",
+      "SALES",
+      "DATA"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-07-01",
+      "text": "Virginia adult-use sales begin; watch D.C. temporary registrations"
+    }
+  ],
+  "tags": [
+    "District of Columbia",
+    "Medical cannabis",
+    "Market data",
+    "Virginia",
+    "Maryland"
+  ],
+  "image_prompt": "Premium product still life: a white pharmacy-style medical cannabis jar with a green cross shape on its lid beside a small marble column fragment, on a dark stone surface, faint violet edge light, soft studio lighting, subject in the right half, dark empty space on the left",
+  "image_alt": "A white medical cannabis jar beside a small marble column fragment",
+  "breaking": false
+}
