@@ -1,0 +1,92 @@
+{
+  "id": "new-jersey-senate-passes-s5076-cannabis-samples-12-month-expiration-nonpayment-list",
+  "rank": 4,
+  "cat": "States",
+  "headline": "New Jersey Senate passes S5076: cannabis samples, 12-month shelf life",
+  "dek": "New Jersey's Senate passed Nicholas Scutari's S5076, which allows business-to-business cannabis samples, doubles shelf life to 12 months and tracks late payers.",
+  "key_points": [
+    "The New Jersey Senate approved S5076, Senate President Nicholas Scutari's cannabis industry overhaul, ten days after it was introduced, The Marijuana Herald reported on 17 December.",
+    "The bill allows limited business-to-business samples, up to 1 ounce of flower, 4 grams of concentrate or 1,000 mg of THC in products a month.",
+    "Default expiration for most products would rise from six to 12 months, and retailers that leave supplier invoices unpaid would go on a confidential nonpayment list.",
+    "A $2.50-an-ounce social equity excise fee in the original text was removed in committee; the identical A5829 awaits an Assembly vote."
+  ],
+  "body": [
+    "New Jersey's attempt to fix the plumbing of its cannabis market is halfway through the legislature. The state Senate has passed S5076, a broad industry bill sponsored by Senate President Nicholas Scutari, The Marijuana Herald reported on 17 December 2026, just ten days after it was introduced. An identical Assembly bill, A5829, sponsored by Assemblymember Annette Quijano, is expected to get a floor vote soon.",
+    "As we reported on 9 December, the bill began as a response to a cash-flow problem: retailers that take product on credit and pay suppliers late, or never. The version the Senate passed goes further, rewriting rules on samples, shelf life, worker credentials and what dispensaries may sell.",
+    "## Samples for the trade, not for shoppers",
+    "The bill would let licensed businesses exchange limited samples for product development, quality assurance and staff training, and designate samples for internal employee evaluation. The monthly allowance would be 1 ounce of usable cannabis, 4 grams of concentrate, resin or oil, and products containing up to 1,000 milligrams of THC in total, according to the Herald. Free samples for consumers would stay banned.",
+    "For brands this is a practical change. Without sampling, a wholesale buyer at a dispensary has to judge a product from a sheet or buy it blind, which favours established brands.",
+    "## Longer shelf life and credit limits",
+    "The default expiration period for most cannabis products, including medical products, would double from six to 12 months. The Cannabis Regulatory Commission could set separate periods for certain liquid products based on scientific evidence. A longer shelf life reduces write-offs for slow-moving stock, which matters in a market with falling prices.",
+    "The payment provisions are the core of the bill. It would create a statewide electronic system for reporting unpaid bills between licensees. Credit beyond 30 days would generally be prohibited, and businesses placed on a confidential nonpayment list would have to pay in advance or on delivery. As we reported earlier, the original text gave retailers ten business days to pay or dispute a debt before listing.",
+    "> New Jersey is trying to do through statute what credit markets do elsewhere: price the risk of a buyer who doesn't pay.",
+    "## Workers, lounges and the CRC",
+    "S5076 would also replace employer-specific cannabis worker credentials with individual occupational licences valid for two years, so staff could move between employers without new paperwork. Retailers, including consumption lounges, could sell packaged food and nonalcoholic drinks, capped at 10% of annual gross revenue.",
+    "The bill would restore Senate confirmation for certain gubernatorial appointments to the Cannabis Regulatory Commission, a governance change that gives the legislature more say over the regulator. Committee amendments approved on 14 December removed a Social Equity Excise Fee of $2.50 an ounce that appeared in the earlier version.",
+    "## How the bill changed on the way",
+    "The bill moved quickly. It was introduced on 7 December, heard in committee on 10 December, amended on 14 December and passed by the full Senate within ten days of introduction. The fastest-moving parts were also the least contested: the sampling and shelf-life provisions are operational fixes, while the excise fee was the one provision that would have added a cost, and it was the one cut.",
+    "By our calculation the sampling caps amount to 12 ounces of flower, 48 grams of concentrate and 12,000 milligrams of THC in products per licensee a year. That is small next to commercial volumes, which suggests the limits were set to keep samples from becoming an untaxed side channel.",
+    "## What it means for operators",
+    "For cultivators and manufacturers, the nonpayment list and 30-day credit ceiling are the most valuable parts: they shift collection risk back toward retailers. For retailers, the bill offers sampling, longer shelf life and a new food-and-drink revenue line, but at the cost of tighter payment terms. For workers, portable licences reduce friction in a market where staff turnover is high.",
+    "## What to watch",
+    "The Assembly must pass A5829 without changes for the bill to reach Governor Mikie Sherrill. Watch the Assembly voting calendar for A5829. If the bill is signed, watch for the Cannabis Regulatory Commission's rules on sampling records and on the nonpayment reporting system, which will decide how the law works in practice."
+  ],
+  "sources": [
+    {
+      "name": "New Jersey Legislature: S5076 bill page",
+      "url": "https://njleg.state.nj.us/bill-search/2026/S5076"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/new-jersey-senate-marijuana-overhaul/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/09/new-jersey-s5076-cannabis-retailer-nonpayment-list-30-day-credit-suppliers/"
+    }
+  ],
+  "visual": {
+    "motif": "ballot",
+    "big": "12 mo",
+    "label": "proposed default shelf life, up from six months"
+  },
+  "banner": {
+    "title": "New Jersey Senate Passes Overhaul",
+    "highlight": [
+      "New Jersey"
+    ],
+    "sub": "S5076 would allow samples and set a 12-month shelf life",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "cube",
+        "text": "Trade samples allowed"
+      },
+      {
+        "icon": "coin",
+        "text": "30-day credit limit"
+      },
+      {
+        "icon": "doc",
+        "text": "Assembly vote next"
+      }
+    ],
+    "corner": [
+      "NEW JERSEY",
+      "SENATE",
+      "SUPPLY",
+      "RETAIL"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "New Jersey",
+    "Licensing",
+    "Cannabis employment",
+    "Packaging"
+  ],
+  "image_prompt": "Premium product still life: three small sealed sample jars of cannabis flower lined up on a polished wooden tray beside a single fountain pen, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "Three small sample jars of cannabis on a wooden tray beside a fountain pen",
+  "edition": "2026-12-18-am",
+  "published": "2026-12-18T06:50:00+02:00"
+}

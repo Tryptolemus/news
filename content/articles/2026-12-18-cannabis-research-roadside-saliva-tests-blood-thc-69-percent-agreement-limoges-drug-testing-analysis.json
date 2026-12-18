@@ -1,0 +1,83 @@
+{
+  "id": "cannabis-research-roadside-saliva-tests-blood-thc-69-percent-agreement-limoges-drug-testing-analysis",
+  "rank": 8,
+  "cat": "Science",
+  "headline": "Cannabis research: roadside saliva tests matched blood THC 69% of time",
+  "dek": "A French study in Drug Testing and Analysis found swab results agreed with blood THC in 69.4% of 72 roadside cases and could not predict blood levels.",
+  "key_points": [
+    "Researchers in Limoges compared 72 paired saliva and blood samples from roadside drug-testing cases, in a study published on 17 December in Drug Testing and Analysis.",
+    "Results agreed in 50 cases, 69.4%; 22 people tested positive for THC in saliva but negative in blood, more than 43% of saliva positives.",
+    "Saliva-to-blood THC ratios ranged from 0.75 to 720, so no reliable conversion factor could be set.",
+    "The authors concluded the swab device documents exposure but is not a reliable stand-in for blood concentrations."
+  ],
+  "body": [
+    "A roadside saliva swab can tell police that a driver has been exposed to cannabis. A new French study suggests it cannot tell them how much THC is in that driver's blood. Researchers from the University of Limoges, Limoges University Hospital and the TOXLAB laboratory compared paired samples taken from people stopped for roadside drug testing, and found that the two measures often disagreed, The Marijuana Herald reported. The study was published on 17 December 2026 in the journal Drug Testing and Analysis.",
+    "The finding matters most in places that set legal limits on THC in a driver's blood, because a saliva screen is often the first step that leads to a blood draw and a prosecution.",
+    "## What the researchers measured",
+    "The team analysed 72 paired oral-fluid and blood samples from roadside drug-testing cases. In 29 pairs, both samples were positive for THC; in 21, both were negative. In 22 pairs, the saliva was positive but the blood was negative. That gives overall agreement of 69.4%, and means that more than 43% of people who tested positive by swab had no THC detected in their blood.",
+    "Where THC appeared in both samples, the correlation between the two was only moderate. The ratio of saliva to blood concentration ranged from 0.75 to 720, a spread of almost a thousandfold, so the researchers could not set any reliable factor for converting a saliva reading into a blood level. They found no link between the disagreements and either the time between the two collections or how long the blood was stored before analysis, two obvious alternative explanations.",
+    "> A saliva swab answers the question 'has this person used cannabis recently?' It does not answer 'is this person over the legal limit?'",
+    "## Why saliva and blood diverge",
+    "The study does not settle the mechanism, but the pattern fits a known feature of cannabis: THC from smoking or vaping can coat the mouth, so oral fluid may carry residue that has little to do with what is circulating in the body. That is consistent with the large share of saliva-positive, blood-negative pairs. The authors' conclusion was cautious: the swab-based device was useful for documenting exposure but not a reliable surrogate for reconstructing blood concentrations of THC, and the same applied to cocaine.",
+    "## What it means for drivers and policy",
+    "Many jurisdictions in Europe and North America use saliva screens at the roadside, then confirm with blood or laboratory oral-fluid tests. This study supports keeping the confirmation step: on its numbers, a positive swab alone would wrongly suggest blood THC in more than four of every ten positive cases. For medical cannabis patients, who may have THC exposure without impairment, the gap between exposure and concentration is the core of their objection to per se driving limits.",
+    "The study has limits. It is a single-centre analysis with a modest sample of 72 pairs, using one swab-based device, and it measured concentrations rather than impairment. It does not show whether drivers were impaired, only that the two tests often tell different stories about the same person.",
+    "## What to watch",
+    "Watch for larger studies comparing different roadside devices, since results may vary by product. Watch for policy reviews in countries that rely on saliva screening as evidence. And watch impaired-driving debates in US states that are weighing per se THC limits, where studies like this one are likely to be cited by both sides."
+  ],
+  "sources": [
+    {
+      "name": "Drug Testing and Analysis (DOI 10.1002/dta.70214)",
+      "url": "https://doi.org/10.1002/dta.70214"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/saliva-tests-blood-thc/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "69.4%",
+    "label": "saliva and blood THC results that agreed"
+  },
+  "banner": {
+    "title": "Saliva Tests Miss Blood THC",
+    "highlight": [
+      "Saliva",
+      "THC"
+    ],
+    "sub": "Limoges study of 72 roadside cases",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "69.4% agreement"
+      },
+      {
+        "icon": "drop",
+        "text": "22 saliva-only positives"
+      },
+      {
+        "icon": "doc",
+        "text": "No conversion factor"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "DRIVING",
+      "TESTING",
+      "THC"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Impaired driving",
+    "Testing",
+    "France"
+  ],
+  "image_prompt": "Premium product still life: a white roadside oral-fluid swab test cassette lying beside a capped glass blood collection tube on a dark glossy surface, a car key resting nearby, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "A saliva drug-test swab beside a blood collection tube and a car key",
+  "edition": "2026-12-18-am",
+  "published": "2026-12-18T06:50:00+02:00"
+}

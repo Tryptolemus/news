@@ -1,0 +1,88 @@
+{
+  "id": "district-of-columbia-council-medical-cannabis-omnibus-b26-259-craft-preparation-thc-drinks-breweries",
+  "rank": 5,
+  "cat": "States",
+  "headline": "D.C. Council passes bill letting dispensaries make edibles and drinks",
+  "dek": "The D.C. Council voted 11-1 on 16 December for Bill 26-259, letting medical cannabis dispensaries make their own edibles and breweries make THC drinks.",
+  "key_points": [
+    "The D.C. Council passed the Medical Cannabis Omnibus Amendment Act of 2026, Bill 26-259, by 11 votes to 1 on second reading on 16 December.",
+    "A new craft preparation endorsement would let licensed medical retailers make edibles, beverages, pre-rolls, lotions, soaps and ointments for patients and caregivers.",
+    "Breweries, wineries and distilleries could partner with licensed manufacturers to make alcohol-free THC drinks, following a proposal Mayor Muriel Bowser made in April.",
+    "The bill goes to Bowser and then faces a 30-day congressional review before it can take effect."
+  ],
+  "body": [
+    "Washington, D.C.'s medical cannabis stores are a step closer to becoming their own kitchens. On 16 December 2026 the D.C. Council approved the Medical Cannabis Omnibus Amendment Act of 2026, Bill 26-259, on second and final reading by 11 votes to 1, The Marijuana Herald reported. Councilmember Elissa Silverman cast the only vote against. The bill had passed first reading on 1 December.",
+    "The measure now goes to Mayor Muriel Bowser. Because the District's laws are subject to Congress, a signed bill must also survive a 30-day congressional review period before taking effect.",
+    "## Dispensaries as makers",
+    "The headline change is a new craft preparation endorsement. Licensed medical cannabis retailers holding it could make edibles, beverages, pre-rolls, lotions, soaps and ointments on site. The products could be sold only to qualifying patients and caregivers, and stores with a delivery endorsement could deliver them. Sales to other cannabis businesses for resale would be banned, so the endorsement creates a retail-only product line rather than a new wholesale channel.",
+    "For a small dispensary, making its own products means higher margins and the ability to offer formats that local manufacturers do not supply. It also means new compliance work: kitchens, recipes, dosing and testing would have to meet whatever standards the Alcoholic Beverage and Cannabis Administration sets in rules.",
+    "## THC drinks from local brewers",
+    "The second change brings in businesses that already know how to make drinks. Breweries, wineries and distilleries could partner with licensed medical cannabis manufacturers to produce THC beverages, provided the drinks contain no alcohol. The bill follows a proposal Bowser announced in April. Brewers bring bottling lines and beverage know-how; licensed manufacturers bring the cannabis and the licence.",
+    "> D.C. is building a medical drinks category at the same moment federal law has pushed hemp THC drinks off shelves nationwide.",
+    "The timing matters. Since 11 December, the federal cap on hemp-derived THC has removed most intoxicating hemp drinks from legal sale, as we have reported. A licensed, tested THC drink sold through dispensaries gives D.C. patients a regulated alternative and gives local beverage makers a new contract-manufacturing line.",
+    "## The smaller provisions",
+    "Manufacturers and cultivation centres could obtain an endorsement to import cannabinoids, but only material with no detectable THC that complies with federal law and is lab-tested for contaminants. Conditional medical cannabis licences would get a one-year extension, giving applicants who have not yet opened more time to do so. The bill also clarifies the grounds on which residents and groups can protest licence applications, and widens regulators' power to close establishments that pose an imminent danger.",
+    "## The market it lands in",
+    "D.C.'s licensed medical market is growing. As we reported on 17 December, combined medical cannabis sales reached $108.8 million in the first 11 months of 2026, up 29.8% on the year, and registered resident patients numbered 157,682, though only 39,987 unique patients bought from a dispensary in November. New product categories made by the stores themselves are one way for licensed retailers to convert more of those registered patients into buyers.",
+    "## What to watch",
+    "Watch for Bowser's signature and the transmittal to Congress, which starts the 30-day review clock. Watch for ABCA rulemaking on the craft preparation endorsement and on brewery partnerships, which will decide how fast products reach shelves. And watch Congress: lawmakers have used appropriations riders to limit D.C. cannabis policy before, and the review period is the window in which any objection would surface."
+  ],
+  "sources": [
+    {
+      "name": "D.C. Council LIMS: Bill 26-259, Medical Cannabis Omnibus Amendment Act of 2026",
+      "url": "https://lims.dccouncil.gov/Legislation/B26-0259"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/d-c-marijuana-breweries/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/17/district-of-columbia-medical-cannabis-sales-november-2026-9-9-million-108-8-million-abca/"
+    }
+  ],
+  "visual": {
+    "motif": "ballot",
+    "big": "11-1",
+    "label": "D.C. Council vote on Bill 26-259"
+  },
+  "banner": {
+    "title": "D.C. Stores Could Make Edibles",
+    "highlight": [
+      "Edibles"
+    ],
+    "sub": "Council passes Bill 26-259; Mayor Bowser to decide",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "ballot",
+        "text": "Passed 11-1"
+      },
+      {
+        "icon": "drop",
+        "text": "Brewery THC drinks"
+      },
+      {
+        "icon": "shield",
+        "text": "30-day Congress review"
+      }
+    ],
+    "corner": [
+      "DC",
+      "MEDICAL",
+      "EDIBLES",
+      "DRINKS"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "District of Columbia",
+    "Medical cannabis",
+    "Licensing",
+    "Hemp-derived THC"
+  ],
+  "image_prompt": "Premium product still life: an unlabelled amber glass bottle of sparkling alcohol-free drink beside a small ceramic dish of cannabis gummies, a single cherry blossom sprig beside them, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "An amber drink bottle and cannabis gummies beside a cherry blossom sprig",
+  "edition": "2026-12-18-am",
+  "published": "2026-12-18T06:50:00+02:00"
+}

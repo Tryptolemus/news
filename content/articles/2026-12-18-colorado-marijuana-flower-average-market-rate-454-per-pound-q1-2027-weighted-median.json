@@ -1,0 +1,105 @@
+{
+  "id": "colorado-marijuana-flower-average-market-rate-454-per-pound-q1-2027-weighted-median",
+  "rank": 3,
+  "cat": "Markets",
+  "headline": "Colorado sets Q1 2027 flower tax value at record-low $454 a pound",
+  "dek": "Colorado's Department of Revenue cut the wholesale flower rate used for its 15% excise tax to $454 a pound from 1 January, down 24.5% under a new formula.",
+  "key_points": [
+    "Colorado's average market rate for bud falls from $601 to $454 a pound for 1 January to 31 March 2027, the lowest since adult-use sales began in 2014.",
+    "Bud allocated for extraction drops from $425 to $15 a pound and trim from $204 to $3, The Marijuana Herald reported.",
+    "The Department of Revenue now uses a weighted median of transfers under an emergency rule, so the cut does not necessarily track actual wholesale price declines.",
+    "At the 15% excise rate, tax on a pound of flower valued at the rate falls from about $90.15 to $68.10."
+  ],
+  "body": [
+    "Colorado has set the lowest tax value on wholesale cannabis flower in the history of its adult-use market. The Department of Revenue's average market rate for bud, the figure that sets the 15% excise tax when no contract price applies, is $454 a pound for the quarter from 1 January to 31 March 2027, according to the department's rate page.",
+    "That is down 24.5% from $601 in the current quarter, The Marijuana Herald reported, and below the previous record low of $574 set in the third quarter of 2026. When retail sales began in January 2014 the same pound was valued at $1,876; by our calculation the new rate is about 76% lower.",
+    "## The new rates, category by category",
+    "The cut reaches well beyond bud. The department lists trim at $3 a pound, bud allocated for extraction at $15, trim allocated for extraction at $92, and concentrate made by physical separation at $928. Indoor fresh frozen material is valued at $110 a pound and outdoor fresh frozen at $25. For the first time the schedule also sets per-unit values for pre-rolls: $2 for a standard pre-roll and $6 for an infused one.",
+    "Some of the moves are dramatic. According to the Herald, bud for extraction fell from $425 a pound to $15, a drop of more than 96%, and trim from $204 to $3. Those figures matter most to processors and to cultivators whose output goes into extracts rather than jars.",
+    "## A new formula, not only a weaker market",
+    "Part of the decline comes from how the number is now calculated. The department says that from 2027 the rate is a weighted median: it orders each quarter's transfers by pounds or units and takes the price at which cumulative volume first reaches half of the total. The Herald reported that the method was adopted under an emergency rule earlier in December and that the new rates do not necessarily mirror actual wholesale price falls.",
+    "The data window is the three months before the rate is set. For the first quarter of 2027 that means transfers recorded in the state's Metrc tracking system from September through November 2026. The Herald counted 58,707 flower transfers in the set. Only transfers from retail cultivators to stores or product manufacturers that were properly recorded in the tracking system are included.",
+    "> A weighted median lets large, cheap transfers set the rate. Big growers moving volume now shape the tax bill for everyone selling without a contract price.",
+    "## What it means for the tax bill",
+    "Colorado levies its 15% excise on the first transfer from a cultivator, using either the contract price or, where none is set, the average market rate. At $454 a pound the tax works out to $68.10, down from $90.15 at $601, a saving of $22.05 a pound, or $22,050 on every 1,000 pounds, the Herald calculated. For operators the change lowers costs on product moved without a contract price, and makes contract-price deals less attractive where those prices are above the new rate.",
+    "For the state, a lower base means lower excise receipts per pound unless volume rises. The new methodology also resets the reference point: future quarters will be compared with a base built from volume-weighted transfers rather than the old calculation.",
+    "## Winners and losers by category",
+    "The category detail shows where the reset bites hardest. By our calculation, the excise on a pound of bud allocated for extraction falls from about $63.75 at the old $425 rate to $2.25 at $15, which all but removes the tax on biomass headed for extraction when no contract price is set. Trim falls from about $30.60 a pound to 45 cents. A standard pre-roll now carries about 30 cents of excise at the $2 unit value, and an infused pre-roll about 90 cents.",
+    "At the other end, physical-separation concentrate valued at $928 a pound carries about $139 of excise per pound, so products such as kief and hash now stand out as the most heavily taxed category per pound. Indoor fresh frozen at $110 a pound carries more than four times the tax of outdoor fresh frozen at $25, a gap that reflects the market's premium for indoor input material.",
+    "For a cultivator transferring 1,000 pounds of flower without a contract price, the quarterly excise falls from about $90,150 to $68,100. Large growers that move volume at low prices also have the most influence on the weighted median, so the formula rewards the operators that are already driving prices down.",
+    "## What to watch",
+    "The rates apply from 1 January to 31 March 2027. Watch for the second-quarter rates, which the department sets the month before they take effect using December to February data, to see whether the weighted median holds near $454 or moves back up. Watch the emergency rule's path to permanent adoption, since emergency rules are temporary. And watch excise collections in early 2027 for the first measure of what the new formula costs the state."
+  ],
+  "sources": [
+    {
+      "name": "Colorado Department of Revenue: Average Market Rate for unprocessed retail marijuana",
+      "url": "https://tax.colorado.gov/average-market-rate"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/colorado-sets-lowest-marijuana-flower-tax-valuation-since-legalization-dropping-24-5-to-454-per-pound-under-new-formula/"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "big": "$454",
+    "label": "Colorado flower tax value per pound, Q1 2027",
+    "vals": [
+      1.0,
+      0.35,
+      0.32,
+      0.31,
+      0.32,
+      0.24
+    ]
+  },
+  "banner": {
+    "title": "Colorado Flower Value Hits $454",
+    "highlight": [
+      "$454"
+    ],
+    "sub": "Lowest excise base since 2014, under a new formula",
+    "divider": "Markets desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "Down 24.5% from $601"
+      },
+      {
+        "icon": "coin",
+        "text": "Tax $68.10 a pound"
+      },
+      {
+        "icon": "doc",
+        "text": "Weighted median rule"
+      }
+    ],
+    "corner": [
+      "COLORADO",
+      "TAX",
+      "PRICES",
+      "WHOLESALE"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-01",
+      "text": "Colorado's $454-a-pound flower rate takes effect for the first quarter"
+    },
+    {
+      "date": "2027-03-31",
+      "text": "Last day of the Q1 2027 average market rates in Colorado"
+    }
+  ],
+  "tags": [
+    "Colorado",
+    "Excise tax",
+    "Market data",
+    "Cultivation"
+  ],
+  "image_prompt": "Premium product still life: a neat stack of vacuum-sealed one-pound bags of cannabis flower on a brushed steel scale whose dish tilts low, a small sprig of Colorado blue spruce beside it, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "Vacuum-sealed pounds of cannabis flower on a steel scale beside a spruce sprig",
+  "x_post": "Colorado will value a pound of wholesale flower at $454 for excise tax from 1 January, down 24.5% and the lowest since 2014. A new weighted-median formula drives part of the drop.",
+  "edition": "2026-12-18-am",
+  "published": "2026-12-18T06:50:00+02:00"
+}

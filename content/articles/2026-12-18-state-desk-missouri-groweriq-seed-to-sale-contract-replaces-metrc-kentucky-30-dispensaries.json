@@ -1,0 +1,102 @@
+{
+  "id": "state-desk-missouri-groweriq-seed-to-sale-contract-replaces-metrc-kentucky-30-dispensaries",
+  "rank": 7,
+  "cat": "Tech",
+  "headline": "State desk: Missouri picks GrowerIQ over Metrc; Kentucky at 30 stores",
+  "dek": "Missouri awarded its seed-to-sale and licensing contract to GrowerIQ on 14 December, ending Metrc's run, as Kentucky reached 30 open medical dispensaries.",
+  "key_points": [
+    "Missouri's Division of Cannabis Regulation awarded its seed-to-sale tracking and licensing contract to Wilcompute Systems Group USA, doing business as GrowerIQ, on 14 December.",
+    "The contract runs for an initial two years with five optional one-year renewals; onboarding is starting, and no contract value or cutover date was published.",
+    "Metrc had run Missouri's tracking system under a contract awarded in April 2019 and extended through 30 June 2026.",
+    "Kentucky Gov. Andy Beshear said 30 medical cannabis dispensaries are open across all 11 licensing regions and more than 30,000 residents hold approval for cards."
+  ],
+  "body": [
+    "Missouri is changing the software that tracks every plant and package in one of the largest cannabis markets in the country. On 14 December 2026 the state's Division of Cannabis Regulation announced that Wilcompute Systems Group USA, which does business as GrowerIQ, had won the state's seed-to-sale and licensing solution contract after a competitive procurement run by the Office of Administration.",
+    "The award ends Metrc's run as Missouri's tracking vendor, a notable loss for the company that dominates state track-and-trace contracts. In Kentucky, meanwhile, the medical programme passed another milestone, with 30 dispensaries now open.",
+    "## Missouri: what GrowerIQ won",
+    "According to the division's release, the contract has an initial term of two years with five optional one-year renewals, so it could run for up to seven years. The request for proposals was issued on 11 March 2026 in anticipation of the expiry of the state's existing agreement. The division said the new system must keep track-and-trace operations running while meeting the needs of the expanded framework under Article XIV, Section 2 of the Missouri Constitution, which covers both medical and adult-use cannabis.",
+    "The release did not give a contract value, a go-live date or a timetable for moving licensees from the old system. It said only that the Office of Administration and the division will begin onboarding GrowerIQ under state transition procedures.",
+    "Metrc's original Missouri agreement was awarded on 5 April 2019, for five years after implementation and acceptance plus two optional one-year renewals, Greenway Magazine reported in April. Both renewals were used, and a further renewal extended service through 30 June 2026. When the state reopened bidding, Greenway noted that the rebid did not by itself require a change of vendor.",
+    "> For operators the vendor change is not a back-office detail: every licence in the state will have to move its inventory records to a new system.",
+    "## Why it matters beyond Missouri",
+    "Seed-to-sale tracking is the backbone of state cannabis regulation. Every transfer, test result and sale runs through it, and tax and enforcement depend on its data. Colorado, for example, uses transfer records from its Metrc system to calculate the wholesale rates on which its excise tax is based. A large adult-use state moving to a different provider shows that regulators are willing to switch, and gives other states a live test of how a migration goes.",
+    "Missouri is also mid-way through licensing growth. As we reported on 17 December, the division issued 42 microbusiness licences on 15 December, the first of a third round in which at least 77 must be issued. Those new licensees will open their books on a system that is about to change, and existing businesses will need integrations with point-of-sale and inventory software that work with GrowerIQ.",
+    "## Kentucky: 30 dispensaries, 30,000 patients",
+    "Kentucky now has 30 medical cannabis dispensaries operating across all 11 of its licensing regions, and more than 30,000 residents have been approved for medical cannabis cards, Gov. Andy Beshear said in his weekly Team Kentucky update, The Marijuana Herald reported on 17 December.",
+    "That is four more dispensaries than in mid-October, when Beshear announced that every region had at least one store open and about 28,000 residents had been approved. Among the newest is Wildcat Cannabis in Morehead, Rowan County, which had a soft opening on 13 November. The governor described the programme as more than halfway to having all approved businesses open.",
+    "Kentucky's programme is young. Senate Bill 47, passed in 2023, legalised medical cannabis from 1 January 2025, and the first licensed dispensary, The Post in Beaver Dam, opened on 13 December 2025. By our calculation the state now has roughly one open dispensary for every 1,000 approved patients.",
+    "## What to watch",
+    "In Missouri, watch for a migration timetable from the division, the first test of how fast licensees must move records into GrowerIQ, and for any response from Metrc. In Kentucky, watch the pace of further openings as remaining licensees build out, and whether the patient count keeps rising in step with store numbers."
+  ],
+  "sources": [
+    {
+      "name": "Missouri Division of Cannabis Regulation: seed-to-sale and licensing contract award",
+      "url": "https://content.govdelivery.com/accounts/MODHSS/bulletins/4365039"
+    },
+    {
+      "name": "Greenway Magazine",
+      "url": "https://mogreenway.com/2026/04/03/missouri-opens-bid-process-for-seed-to-sale-tracking-system-as-metrc-contract-nears-expiration/"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/kentucky-now-has-30-medical-marijuana-dispensaries-open-statewide-over-30000-residents-approved-for-cards/"
+    },
+    {
+      "name": "Kentucky Medical Cannabis Program: dispensary licensing region map",
+      "url": "https://kymedcan.ky.gov/businesses/Documents/KMCP%20Dispensary%20Licensing%20Region%20Map.pdf"
+    },
+    {
+      "name": "Colorado Department of Revenue: Average Market Rate",
+      "url": "https://tax.colorado.gov/average-market-rate"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/17/missouri-dcr-42-microbusiness-licenses-third-round-888-applications-77-minimum/"
+    }
+  ],
+  "visual": {
+    "motif": "pins",
+    "big": "2+5 yrs",
+    "label": "GrowerIQ's Missouri term plus renewal options"
+  },
+  "banner": {
+    "title": "Missouri Swaps Metrc for GrowerIQ",
+    "highlight": [
+      "GrowerIQ"
+    ],
+    "sub": "New seed-to-sale vendor; Kentucky reaches 30 stores",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "chip",
+        "text": "Two-year initial term"
+      },
+      {
+        "icon": "pin",
+        "text": "Kentucky: 30 dispensaries"
+      },
+      {
+        "icon": "shield",
+        "text": "30,000+ KY patients"
+      }
+    ],
+    "corner": [
+      "MISSOURI",
+      "KENTUCKY",
+      "TRACKING",
+      "LICENSING"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Missouri",
+    "Kentucky",
+    "Licensing",
+    "Medical cannabis",
+    "Track and trace"
+  ],
+  "image_prompt": "Premium product still life: a small glass jar of cannabis flower with a blank white RFID tag tied to its lid, resting beside a sleek dark barcode scanner on a matte surface, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no people",
+  "image_alt": "A jar of cannabis with a blank tracking tag beside a barcode scanner",
+  "edition": "2026-12-18-am",
+  "published": "2026-12-18T06:50:00+02:00"
+}
