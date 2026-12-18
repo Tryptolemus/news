@@ -1,0 +1,112 @@
+{
+  "id": "new-jersey-sherrill-signs-s5076-cannabis-samples-12-month-expiration-nonpayment-registry",
+  "rank": 3,
+  "cat": "States",
+  "headline": "New Jersey: Sherrill signs S5076, cannabis shelf life to 12 months",
+  "dek": "Signed on 17 December, the day the Assembly passed it 55-16, the law allows trade samples now and doubles default product expiry from 1 January 2027.",
+  "key_points": [
+    "Gov. Mikie Sherrill signed S5076/A5829 on 17 December, the same day it cleared the Assembly 55 to 16 after a 38 to 0 Senate vote, ten days after introduction.",
+    "Licensed businesses can exchange samples immediately, up to 1 ounce of flower, 4 grams of concentrate or 1,000 mg of THC in products a month; consumer samples stay banned.",
+    "From 1 January 2027 the default expiration for most new cannabis products rises from six months to 12, medical products included.",
+    "A confidential registry of businesses that don't pay their debts and a 30-day limit on trade credit target the unpaid invoices squeezing growers and makers."
+  ],
+  "body": [
+    "New Jersey's cannabis overhaul went from introduction to law in ten days. Gov. Mikie Sherrill signed S5076 on 17 December 2026, the same day the Assembly passed it 55 to 16. The Senate had approved it 38 to 0, as we reported this morning. The governor's office listed the bill, paired with Assembly bill A5829 and sponsored by Senate President Nicholas Scutari and Assemblywoman Annette Quijano, among the measures she signed that day.",
+    "The law is a grab bag of fixes operators have asked for: trade samples, longer shelf life, protection against unpaid invoices, portable worker licences and food sales in shops. Some provisions take effect at once; others depend on the Cannabis Regulatory Commission (CRC) writing rules.",
+    "## Samples, starting now",
+    "Licensed businesses may now give product samples to other licensees, and within their own operations, for product development, quality checks, staff training and purchase decisions. Until the CRC sets permanent limits, the monthly caps are one ounce of usable cannabis, four grams of concentrate, resin or oil, and products with up to 1,000 milligrams of THC in total. The commission has 60 days to issue guidance on permanent limits and tracking. Free samples to consumers stay banned.",
+    "Owners and certified employees aged 21 or over may consume samples to evaluate them, on private property where consumption is allowed. Employees can refuse to try untested samples without penalty, according to The Marijuana Herald's summary of the law.",
+    "## A longer shelf life",
+    "From 1 January 2027 the default expiration period for most newly grown, made or packaged cannabis products, including medical products, doubles from six months to 12. The CRC can still set shorter periods where the science supports them. For manufacturers and retailers holding slow-moving stock, that is a direct cut in write-offs.",
+    "> In a market where wholesale prices are falling, doubling how long a product can sit on a shelf is worth more to many operators than any tax tweak.",
+    "## Getting paid",
+    "The provision growers and processors have pushed hardest for is a confidential electronic registry of businesses that fail to pay their debts. Once the CRC sets it up, trade credit will generally be limited to 30 days, and any business on the nonpayment list will have to pay in advance or on delivery. The registry was one of the bill's central features when we first covered it on 9 December, and it survived the ten-day sprint to the governor's desk intact.",
+    "## Workers, shops and the commission",
+    "The law creates individual occupational licences for cannabis workers, valid for two years and usable across employers, with lower fees for unemployed applicants and those who meet social equity criteria. Retailers and consumption lounges may sell or give away packaged food and non-alcoholic drinks, as long as those make up no more than 10% of annual gross revenue. And it restores Senate confirmation for the governor's three appointees to the five-member CRC.",
+    "## What fell out on the way",
+    "The bill that reached the governor is not the bill Mr Scutari introduced. As we reported this morning, the original text carried a social equity excise fee of $2.50 an ounce, which was removed in committee before the Senate vote. The final Assembly tally of 55 to 16 also shows more resistance in the lower house than the unanimous Senate vote suggested, though not enough to slow the bill. Passing a measure this broad in ten days left little room for amendments from the industry or the commission, so the details of how the registry and sampling rules work in practice will be settled in rulemaking rather than in the statute.",
+    "## What it means",
+    "For operators, the immediate change is sampling, which lets buyers test product before committing and lets brands run quality programmes without workarounds. The financial provisions matter more over time: a 12-month default expiry and a credit registry shift risk away from growers and manufacturers and toward retailers who stretch payments. How fast that happens depends on the CRC, which now has a list of rules to write on top of its normal agenda.",
+    "## What to watch",
+    "The 12-month expiry default takes effect on 1 January 2027. The CRC's guidance on permanent sampling limits and tracking is due within 60 days of signing, by mid-February 2027. Watch also for the commission's timetable for the nonpayment registry and the 30-day credit rule, and for the first Senate confirmation hearings for commissioners under the restored process."
+  ],
+  "sources": [
+    {
+      "name": "Office of the Governor of New Jersey: bills signed (17 December 2026)",
+      "url": "https://nj.gov/governor/news/2026/approved/20261217b.shtml"
+    },
+    {
+      "name": "New Jersey Legislature: S5076 text",
+      "url": "https://pub.njleg.gov/Bills/2026/S5500/5076_R2.HTM"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/new-jersey-governor-signs-sweeping-marijuana-reform-bill-into-law/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/18/new-jersey-senate-passes-s5076-cannabis-samples-12-month-expiration-nonpayment-list/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/09/new-jersey-s5076-cannabis-retailer-nonpayment-list-30-day-credit-suppliers/"
+    }
+  ],
+  "visual": {
+    "motif": "calendar",
+    "mon": "JAN",
+    "day": "1",
+    "big": "12 mo",
+    "label": "new default shelf life for cannabis products"
+  },
+  "banner": {
+    "title": "New Jersey Signs S5076",
+    "highlight": [
+      "S5076"
+    ],
+    "sub": "Gov. Mikie Sherrill signs cannabis overhaul",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "cube",
+        "text": "B2B samples allowed"
+      },
+      {
+        "icon": "doc",
+        "text": "12-month shelf life"
+      },
+      {
+        "icon": "coin",
+        "text": "Nonpayment registry"
+      }
+    ],
+    "corner": [
+      "STATES",
+      "LAW",
+      "RETAIL",
+      "CREDIT"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-01",
+      "text": "New Jersey's 12-month default cannabis product expiration takes effect"
+    },
+    {
+      "date": "2027-02-15",
+      "text": "New Jersey CRC guidance on permanent sampling limits due (60 days after signing)"
+    }
+  ],
+  "tags": [
+    "New Jersey",
+    "Licensing",
+    "Testing",
+    "Packaging"
+  ],
+  "image_prompt": "Premium product still life: two small sealed glass sample jars of cannabis flower standing beside a polished brass desk calendar block, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no numbers, no people",
+  "image_alt": "Two small sample jars of cannabis beside a brass desk calendar",
+  "x_post": "New Jersey's S5076 is law, ten days after it was introduced. Trade samples start now, default shelf life doubles to 12 months on 1 January, and retailers that don't pay suppliers go on a list.",
+  "breaking": false,
+  "edition": "2026-12-18-pm",
+  "published": "2026-12-18T20:04:00+02:00"
+}

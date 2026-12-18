@@ -1,0 +1,96 @@
+{
+  "id": "cannabis-research-cancer-survivors-92-percent-see-benefit-autism-cbd-thc-terpenes-crossover-trial",
+  "rank": 6,
+  "cat": "Science",
+  "headline": "Cannabis research: 92% of cancer survivors see a benefit; autism trial",
+  "dek": "An Oregon survey of 523 cancer survivors found few discuss cannabis with doctors; a 16-child Jerusalem trial tested CBD, low-dose THC and terpenes.",
+  "key_points": [
+    "In a Supportive Care in Cancer survey of 523 people within 18 months of finishing treatment at an Oregon cancer centre, 92% saw at least one benefit in cannabis, most often pain relief.",
+    "51.1% of cannabis users and 6.6% of non-users had talked about cannabis with a medical provider; 45.9% of users also took advice from dispensary staff or peers.",
+    "A preprint from Shaare Zedek Medical Center reports that a CBD, low-dose THC and terpene oil improved social responsiveness scores by 12.7% in children with autism.",
+    "The autism trial had 16 children, 12 completers, no placebo arm and has not been peer reviewed; the survey measured perceptions, not whether cannabis works."
+  ],
+  "body": [
+    "Two new studies this week look at cannabis from opposite ends of medicine: what adults who have just finished cancer treatment believe about it, and whether a specific blend of compounds helps children with autism. Neither proves cannabis works for anything, and their authors say so. Both point to gaps that clinicians and product makers will recognise.",
+    "The first, published online on 17 December 2026 in Supportive Care in Cancer, surveyed cancer survivors in Oregon. The second, posted as a preprint on Preprints.org, reports a small crossover trial in Jerusalem.",
+    "## Cancer survivors: belief runs ahead of conversation",
+    "Shannon Nugent, Benjamin Morasco and colleagues at Oregon Health & Science University surveyed 523 people who were within 18 months of completing cancer treatment at a National Cancer Institute-designated centre in Oregon. Using survey weighting, the sample represents about 7,218 people. The work was funded in part by the National Cancer Institute, according to The Marijuana Herald.",
+    "Ninety-two percent saw at least one benefit in cannabis, most often pain relief, whether or not they used it. Users were less likely to see risks: 66.8% of users named at least one, against 86.8% of non-users. Users worried most about losing a job or harming their careers (47.9%); non-users most often cited being unable to drive (62.3%).",
+    "The gap that matters for clinics is communication. Only 51.1% of users had discussed cannabis with a medical provider, and just 6.6% of non-users had. Oncologists were the preferred source of information for 60.2% of users and 73.2% of non-users, yet 45.9% of users also turned to non-medical sources such as dispensary staff and friends. The authors call integrating cannabis discussions into oncology care urgent.",
+    "> When nearly half of cancer patients who use cannabis are getting advice from the dispensary counter, the counter is part of their care whether medicine likes it or not.",
+    "## Autism: a three-way formula test",
+    "The second study comes from Shaare Zedek Medical Center in Jerusalem. Researchers enrolled 16 children with autism spectrum disorder aged 4 to 10 in a randomised, double-blind crossover trial lasting 14 weeks; 12 finished. After a two-week dose adjustment, each child took three oils for four weeks each: CBD and THC at a 20 to 1 ratio with added terpenes; the same ratio without added terpenes; and CBD with terpenes but no THC.",
+    "The full formula, with CBD, low-dose THC and terpenes, improved scores on the Social Responsiveness Scale, a measure of core autism traits such as social communication difficulties and repetitive behaviour, by an average of 12.7%, a statistically significant gain over both other oils. Irritability fell by 31.3% on the full formula, 20.1% on CBD and THC without terpenes, and 6.5% on CBD and terpenes alone; only the two THC-containing oils produced significant drops from baseline.",
+    "No moderate or serious adverse events were reported among completers. Two-thirds had at least one mild effect, including drowsiness, lower appetite and mood swings. The trial followed lab work in which certain CBD-rich, terpene-containing formulas partly restored impaired activity in neurons grown from cells of children with autism or related conditions.",
+    "## The limits",
+    "Both studies come with heavy caveats. The Oregon survey measured beliefs and conversations; it did not test whether cannabis eased any symptom. The autism study is tiny, short and has no placebo group; effects of one oil may have carried into the next period; and as a preprint it has not been peer reviewed. The authors call for larger placebo-controlled trials with longer follow-up. The results apply to the specific formulas tested, not to cannabis products in general.",
+    "## What it means for the industry",
+    "For medical cannabis operators, the Oregon data describe a patient group that is already interested and under-advised: survivors who see benefit, worry about their jobs, and do not always tell their doctors. Clear labelling and staff training matter more where the dispensary is a primary information source. The autism data, if confirmed, would support the idea that minor components such as terpenes and small amounts of THC change how CBD products perform, which would raise the bar for consistent, well-characterised formulas.",
+    "## What to watch",
+    "Watch for the autism study's peer-reviewed publication and for any larger placebo-controlled trial registered by the Shaare Zedek team. The cancer survey appears in the January 2027 print issue of Supportive Care in Cancer."
+  ],
+  "sources": [
+    {
+      "name": "Supportive Care in Cancer: Perceived benefits and risks of cannabis: cancer survivors' discussions with medical providers (Nugent et al., 2026)",
+      "url": "https://link.springer.com/article/10.1007/s00520-026-11583-0"
+    },
+    {
+      "name": "Preprints.org: CBD, low-dose THC and terpenes in children with autism (Shaare Zedek Medical Center)",
+      "url": "https://www.preprints.org/manuscript/202612.0357"
+    },
+    {
+      "name": "The Marijuana Herald: cancer survivors survey",
+      "url": "https://themarijuanaherald.com/2026/12/federally-funded-study-finds-92-of-cancer-survivors-surveyed-see-benefits-to-marijuana/"
+    },
+    {
+      "name": "The Marijuana Herald: autism trial",
+      "url": "https://themarijuanaherald.com/2026/12/clinical-trial-finds-cbd-combined-with-low-dose-thc-and-terpenes-may-improve-autism-symptoms-in-children/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "92%",
+    "label": "of cancer survivors surveyed saw a cannabis benefit"
+  },
+  "banner": {
+    "title": "Cancer Survivors Weigh Cannabis",
+    "highlight": [
+      "CANNABIS"
+    ],
+    "sub": "Oregon survey of 523; Jerusalem autism trial",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "92% see a benefit"
+      },
+      {
+        "icon": "doc",
+        "text": "51% of users told a doctor"
+      },
+      {
+        "icon": "drop",
+        "text": "Autism: 16-child trial"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "CANCER",
+      "AUTISM",
+      "CBD"
+    ]
+  },
+  "tags": [
+    "Research",
+    "Medical cannabis",
+    "CBD",
+    "Pain",
+    "Israel",
+    "Oregon"
+  ],
+  "image_prompt": "Premium product still life: an amber glass dropper bottle of cannabis oil standing beside a clear laboratory petri dish holding a single green cannabis leaf, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no labels, no people",
+  "image_alt": "A dropper bottle of cannabis oil beside a petri dish with a leaf",
+  "breaking": false,
+  "edition": "2026-12-18-pm",
+  "published": "2026-12-18T20:04:00+02:00"
+}
