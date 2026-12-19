@@ -1,0 +1,91 @@
+{
+  "id": "new-york-court-of-appeals-people-v-mayers-mrta-substituted-marijuana-convictions-appealable",
+  "rank": 4,
+  "cat": "States",
+  "headline": "New York top court: people can appeal swapped marijuana convictions",
+  "dek": "In People v. Mayers, decided 17 December, the Court of Appeals ruled 6-1 that MRTA orders replacing old marijuana convictions with lesser ones are appealable.",
+  "key_points": [
+    "New York's Court of Appeals ruled on 17 December 2026 that orders substituting old marijuana convictions with lesser offences under the MRTA can be appealed as of right.",
+    "Judge Anthony Cannataro wrote for six judges; Judge Michael Garcia dissented and Judge Singas took no part.",
+    "Keston Mayers's 2017 felony was swapped for a lesser felony rather than vacated; his case now returns to the Appellate Division, Second Department.",
+    "The ruling gives people who won only partial relief under the 2021 legalisation law a route to argue for full vacatur."
+  ],
+  "body": [
+    "New York's highest court has opened an appeal route for people whose old marijuana convictions were downgraded rather than wiped out under the state's legalisation law. In People v. Mayers, decided on 17 December 2026, the Court of Appeals held that orders issued under Criminal Procedure Law section 440.46-a, which substitute a conviction under the repealed marijuana statutes with one under the new cannabis article, are appealable as of right.",
+    "The case now goes back to the Appellate Division, Second Department, which had dismissed Keston Mayers's appeal on its own motion in 2025. That court must now hear his argument that his conviction should have been vacated outright. As we reported on 19 November, the outcome turned on whether the 2021 Marihuana Regulation and Taxation Act gave people like Mayers any way to challenge a partial result.",
+    "## The case",
+    "Mayers pleaded guilty in 2017 to second-degree criminal possession of marihuana, a class D felony for more than 16 ounces, and was sentenced to five years of probation and 20 hours of community service, according to the opinion. He completed the community service and was discharged from probation early. After the MRTA took effect in 2021, he asked the trial court to vacate the conviction, saying it was hurting his efforts to find stable work.",
+    "The trial court said he had made a compelling argument but concluded it could not vacate, because his conduct still met the elements of a crime under the new law. It replaced the conviction with second-degree criminal possession of cannabis, a class E felony for more than five pounds, and resentenced him to the same probation term, deemed served. The Appellate Division then dismissed his appeal, finding no statute that let him appeal such an order.",
+    "## What the majority held",
+    "Judge Anthony Cannataro, writing for the majority, reasoned that a substitution order is effectively a new conviction and a new sentence, and therefore a new judgment that can be appealed like any other. Chief Judge Wilson and Judges Rivera, Troutman, Halligan and Moulton joined him. The majority also concluded that blocking these appeals would cut against what the legislature intended when it built record relief into legalisation.",
+    "The opinion notes a related point that matters for future cases. In a 2023 decision, People v. Graubard, the Second Department held that trial courts may vacate rather than substitute even when the facts fit a lesser cannabis offence, and that it is reversible error to skip the question of whether substitution serves the interests of justice. That holding gives Mayers a substantive argument to make on remand.",
+    "> Legalisation promised a clean slate to many people with old marijuana records. This ruling makes sure a judge who hands out a half-clean slate can be second-guessed.",
+    "## The dissent",
+    "Judge Michael Garcia dissented, arguing that the legislature never authorised appeals from these orders and that the majority stretched the meaning of judgment to create one. He pointed out that two bills pending in Albany, Assembly Bill A7422C and Senate Bill S6319B, would add such an appeal right by statute, and argued that the choice belonged to elected lawmakers. Judge Singas took no part, so the vote was six to one.",
+    "## Why it matters",
+    "Under section 440.46-a, a person convicted under the old marijuana article can ask a court to act. If the old conduct would not be a crime under the new cannabis article, the conviction must be vacated; if it would, the judge may instead substitute a lesser cannabis offence unless that is not in the interests of justice. People with larger-quantity convictions, like Mayers, land in that second group. Until now, a person who received substitution in the Second Department had no clear path to a higher court. Every such order is now reviewable as of right.",
+    "The decision does not decide whether Mayers's conviction should be vacated, and it does not create new grounds for relief. It does mean trial courts across the state will have their substitution decisions tested on appeal, and that the Graubard standard requiring an interests-of-justice analysis now has teeth everywhere.",
+    "## What to watch",
+    "Watch the Second Department's ruling on remand, which will test how far trial courts may go in vacating rather than substituting. Watch whether A7422C and S6319B move in the 2027 session to put the appeal right into statute. And watch for a rise in appeals by people whose MRTA motions ended in substitution, now that the court has confirmed they can be heard."
+  ],
+  "sources": [
+    {
+      "name": "New York Court of Appeals: People v. Mayers, No. 107 (decided 17 December 2026, PDF)",
+      "url": "https://www.nycourts.gov/ctapps/Decisions/2026/Dec26/107opn26-Decision.pdf"
+    },
+    {
+      "name": "The Marijuana Herald: New York's highest court rules people have right to appeal reduced marijuana convictions",
+      "url": "https://themarijuanaherald.com/2026/12/new-yorks-highest-court-rules-people-have-right-to-appeal-reduced-marijuana-convictions-under-legalization-law/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/19/courts-desk-new-york-mayers-connecticut-charter-medical-patient/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "6-1",
+    "label": "Court of Appeals vote in People v. Mayers"
+  },
+  "banner": {
+    "title": "New York Opens Record Appeals",
+    "highlight": [
+      "Record",
+      "Appeals"
+    ],
+    "sub": "Court of Appeals rules 6-1 in People v. Mayers",
+    "divider": "Courts desk",
+    "points": [
+      {
+        "icon": "gavel",
+        "text": "Decided 17 December"
+      },
+      {
+        "icon": "doc",
+        "text": "MRTA swaps appealable"
+      },
+      {
+        "icon": "pin",
+        "text": "Back to Second Department"
+      }
+    ],
+    "corner": [
+      "NEW YORK",
+      "COURTS",
+      "RECORDS",
+      "MRTA"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "New York",
+    "Courts",
+    "Cannabis expungement",
+    "Legalization"
+  ],
+  "image_prompt": "Premium product still life: an old manila case file folder tied with red string beside a fresh white folder and a small brass key on a dark desk, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "An old tied case file next to a fresh folder and a brass key",
+  "edition": "2026-12-19-am",
+  "published": "2026-12-19T09:08:00+02:00",
+  "breaking": false
+}

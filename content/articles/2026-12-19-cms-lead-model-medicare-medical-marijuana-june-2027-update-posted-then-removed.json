@@ -1,0 +1,111 @@
+{
+  "id": "cms-lead-model-medicare-medical-marijuana-june-2027-update-posted-then-removed",
+  "rank": 3,
+  "cat": "Federal",
+  "headline": "Medicare: CMS posts, then pulls, June 2027 medical marijuana plan",
+  "dek": "An 18 December update to CMS's LEAD Model page let care groups offer state-licensed medical marijuana from 1 June 2027. By that afternoon it was gone.",
+  "key_points": [
+    "On 18 December 2026 CMS posted an update saying its Substance Access incentive in the LEAD Model would widen to state-licensed medical marijuana from 1 June 2027.",
+    "Later that afternoon the update was no longer on the live LEAD page, WeedPress reported; when MetaFlora checked on the morning of 19 December, the page again mentioned only hemp.",
+    "The posted plan would have required each care group to opt in and get written CMS approval, with Medicare paying nothing for the products.",
+    "CMS has given no public explanation, and a lawsuit by Smart Approaches to Marijuana over the hemp version is still before the D.C. Circuit."
+  ],
+  "body": [
+    "For a few hours on 18 December 2026, the federal government's Medicare innovation centre said it would let participating care organisations give some older patients state-licensed medical marijuana. An update posted to the Centers for Medicare & Medicaid Services page for its Long-term Enhanced ACO Design (LEAD) Model said the Substance Access Beneficiary Engagement Incentive would be broadened from 1 June 2027 to include eligible cannabis products, including state-licensed medical marijuana that complies with the Controlled Substances Act. The Marijuana Herald and other outlets reported it as an expansion of the administration's hemp programme.",
+    "By the afternoon the language had been taken down. WeedPress, which tracks federal documents, reported that the update was no longer on the live LEAD page later on 18 December, that the page's incentive section again referred only to eligible hemp products, and that the page showed a last-modified time of 3:46 p.m. When MetaFlora News checked the LEAD Model page on the morning of 19 December, Bucharest time, its Substance Access section described only eligible hemp products and did not mention medical marijuana or June 2027. CMS has not explained the change in public.",
+    "## What the update said",
+    "The posted text set a two-step schedule, according to WeedPress and The Marijuana Herald. LEAD, a ten-year model that replaces ACO REACH, starts on 1 January 2027. From that date through 31 May, approved accountable care organisations could offer only eligible hemp products, measured against the revised federal hemp definition that took effect on 11 December. From 1 June 2027 the incentive would extend to state-licensed medical marijuana products, citing the DEA's April final order moving those products into Schedule III as the legal basis.",
+    "Nothing would have been automatic. Each LEAD organisation would have had to elect the expanded incentive and obtain written CMS authorisation for a new or revised implementation plan. Products would have had to be legal in the state, and Medicare would not have paid for them: organisations fund the incentive and any dispensing themselves. The update did not say whether the existing $500-a-year cap per beneficiary, the ban on inhaled products or the other safeguards would carry over to marijuana.",
+    "> A federal web page that says medical marijuana in the morning and only hemp by mid-afternoon is not a policy. It is a draft that escaped, or a decision that was reversed. CMS has not said which.",
+    "## The programme as it stands",
+    "The live CMS pages describe a narrower scheme. Participants in ACO REACH and the Enhancing Oncology Model have been able to offer the incentive since 1 April 2026, and LEAD participants can from 1 January 2027. Organisations may furnish eligible hemp products worth up to $500 a year per eligible beneficiary, after a physician decides use is appropriate and documents shared decision-making. CMS says Medicare does not pay the participant for the products and beneficiaries should not file claims for them.",
+    "CMS's own definition of eligible hemp is out of date. Its FAQ page still describes products with no more than 0.3% delta-9 THC, excludes inhalables and oral products above 3 mg of THC per serving, and says CMS will adjust if the law changes. The federal definition did change on 11 December, to a 0.3% total THC standard for plants and a limit of 0.4 mg of total THC per container for finished products. WeedPress noted that the removed update would have bound LEAD groups to that new definition, which shuts out many full-spectrum hemp products that met the old per-serving test.",
+    "## The lawsuit in the background",
+    "The episode lands in the middle of litigation. As we reported on 17 December, Smart Approaches to Marijuana and its co-plaintiffs filed a reply brief on 16 December asking the D.C. Circuit to revive their challenge to the hemp incentive, case No. 26-5205, after a district judge dismissed it in May for lack of standing. They argue CMS created the incentive without notice-and-comment rulemaking and bypassed DEA and FDA oversight. A formal move to put marijuana itself into Medicare care plans would have handed them a larger target.",
+    "It also landed on a crowded federal news day. The same afternoon a DEA judge recommended against moving non-medical marijuana to Schedule III, and the IRS published its Section 280E guidance for medical operators. The removed CMS text tied eligibility to DEA's Schedule III order, which covers medical marijuana held by DEA-registered or timely-applicant businesses, not adult-use products.",
+    "## What it means for operators",
+    "For medical cannabis companies, the posted plan pointed to a new kind of customer: Medicare care organisations buying product to furnish to patients at their own cost, in states where it is legal. That door is not open. Until CMS publishes revised participation documents, the only Medicare-linked channel remains federally legal hemp under a $500 annual cap, and from 1 January that hemp must meet the new 0.4 mg per-container limit.",
+    "## What to watch",
+    "Watch the LEAD Model page and the Substance Access FAQ for a revised notice, and for any CMS statement on whether the June 2027 language was premature or withdrawn. Watch LEAD's 1 January 2027 launch and the first approved implementation plans. And watch the D.C. Circuit in No. 26-5205, where a ruling for the challengers could limit the incentive whatever CMS decides about marijuana."
+  ],
+  "sources": [
+    {
+      "name": "CMS: Long-term Enhanced ACO Design (LEAD) Model page (checked 19 December 2026)",
+      "url": "https://www.cms.gov/priorities/innovation/innovation-models/lead"
+    },
+    {
+      "name": "CMS: Substance Access Beneficiary Engagement Incentive",
+      "url": "https://www.cms.gov/priorities/innovation/substance-access-beneficiary-engagement-incentive"
+    },
+    {
+      "name": "WeedPress: CMS will let approved Medicare care groups offer eligible medical marijuana starting 1 June 2027",
+      "url": "https://weedpress.org/2026/12/18/cms-lead-model-hemp-dec-11-limit-medical-marijuana-june-1-2027/"
+    },
+    {
+      "name": "The Marijuana Herald: Trump administration announces expansion of Medicare hemp program to include medical marijuana",
+      "url": "https://themarijuanaherald.com/2026/12/trump-administration-announces-expansion-of-medicare-hemp-program-to-include-medical-marijuana-starting-june-1/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/17/medicare-hemp-program-sam-reply-brief-dc-circuit-26-5205-lead-model-2027/"
+    }
+  ],
+  "visual": {
+    "motif": "calendar",
+    "mon": "JUN",
+    "day": "1",
+    "big": "$500",
+    "label": "yearly cap per patient in the live hemp version"
+  },
+  "banner": {
+    "title": "Medicare Cannabis Plan Pulled",
+    "highlight": [
+      "Pulled"
+    ],
+    "sub": "CMS update named 1 June 2027, then vanished the same day",
+    "divider": "Health desk",
+    "points": [
+      {
+        "icon": "doc",
+        "text": "Posted 18 December"
+      },
+      {
+        "icon": "shield",
+        "text": "Page now says hemp only"
+      },
+      {
+        "icon": "coin",
+        "text": "Medicare pays nothing"
+      }
+    ],
+    "corner": [
+      "MEDICARE",
+      "CMS",
+      "MEDICAL",
+      "HEMP"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-01",
+      "text": "CMS LEAD Model launches; approved groups may offer eligible hemp under the 0.4 mg rule"
+    },
+    {
+      "date": "2027-06-01",
+      "text": "Date the removed CMS update gave for adding state-licensed medical marijuana"
+    }
+  ],
+  "tags": [
+    "Medicare",
+    "Medical cannabis",
+    "Hemp",
+    "Rescheduling",
+    "Total THC"
+  ],
+  "image_prompt": "Premium product still life: a white pharmacy prescription bag folded shut beside a small amber glass dropper bottle of cannabis oil and a stethoscope coiled on a dark surface, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A folded pharmacy bag, a cannabis oil bottle and a stethoscope",
+  "x_post": "CMS posted a plan on 18 December letting Medicare care groups offer state-licensed medical marijuana from 1 June 2027. By afternoon it was gone and the page said hemp only. CMS hasn't said why.",
+  "edition": "2026-12-19-am",
+  "published": "2026-12-19T09:08:00+02:00",
+  "breaking": false
+}
