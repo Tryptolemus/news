@@ -1,0 +1,100 @@
+{
+  "id": "cannabis-research-trauma-surgery-40-percent-more-opioids-uthealth-cerebellum-connectivity-boys-town",
+  "rank": 3,
+  "cat": "Science",
+  "headline": "Cannabis research: THC-positive trauma patients needed 40% more opioids",
+  "dek": "A UTHealth Houston study of 4,435 trauma surgery patients found more pain but no more complications; a scan study ties heavy use to weaker brain links.",
+  "key_points": [
+    "In 4,435 adult trauma surgery patients, the 1,334 who screened positive for THC needed about 40% more opioids and reported more pain in the first 24 hours, UTHealth Houston researchers reported in Anesthesia & Analgesia.",
+    "The THC-positive patients did not have more major complications or longer hospital stays.",
+    "A separate 45-person brain imaging study in Psychopharmacology found weaker connectivity between the cerebellum and prefrontal and temporal regions in chronic users.",
+    "Both studies are observational and cannot show that cannabis caused the differences."
+  ],
+  "body": [
+    "People who arrive for trauma surgery with THC in their system appear to need considerably more pain medication afterwards, but they do not seem to do worse in other ways. That is the finding of a study by anaesthesiologists at UTHealth Houston, published in Anesthesia & Analgesia and set out in a university release republished on 17 December 2026. Patients who tested positive for THC before surgery needed roughly 40% more opioids for pain control and reported higher pain scores in the first day after their operation.",
+    "A second paper this week looked at the brain rather than the operating room. Researchers led from Boys Town National Research Hospital reported in Psychopharmacology that adults who had used cannabis heavily for years showed weaker communication between the cerebellum and parts of the brain involved in decision-making and emotion. Both studies are useful signals for clinicians and patients, and both come with clear limits.",
+    "## The surgery study",
+    "The UTHealth team studied 4,435 adults who had surgery after traumatic injury. Of those, 1,334, about 30%, tested positive for THC on a urine drug screen before their operation. The researchers compared the two groups on major postoperative complications, length of hospital stay, opioid requirements and pain scores, according to the university's release as published by News-Medical.",
+    "On the outcomes that most worry surgeons, there was no difference: THC-positive patients did not have higher rates of major complications or longer stays. The differences were in pain. THC-positive patients reported more pain during the first 24 hours and needed about 40% more opioid medication to manage it. Alparslan Turan, a professor of anaesthesiology and co-lead author, said clinicians should expect greater pain-management needs in these patients even though their surgical outcomes look similar. Orkun Kopac, a resident in the same department, was the other co-lead author.",
+    "Using a urine screen rather than self-report has an advantage: it does not rely on patients disclosing use. It also has a limit, because a positive screen shows recent exposure, not how much or how often a person uses. The release does not say whether the analysis was prospective or based on existing records.",
+    "> For a surgical team, the practical message is not alarm but planning: THC on the screen means a harder first day of pain control.",
+    "## The brain imaging study",
+    "The Psychopharmacology paper, by Ilenia Salsano, Tony Wilson and colleagues, compared 22 chronic cannabis users with 23 people who used no cannabis or other illicit drugs, PsyPost reported on 17 December. Users had consumed cannabis at least three times a week for three or more years. Participants were aged 20 to 65, with an average age of about 41. Each had a resting-state functional MRI scan lasting just under five minutes, and the team analysed connections between 116 brain regions.",
+    "Chronic users showed weaker connectivity between an area of the right cerebellum known as Crus II and several regions of the prefrontal cortex, and between the right cerebellum and temporal-lobe regions involved in emotional regulation and social understanding. A neighbouring area, Crus I, also showed weaker links to the prefrontal cortex. No connection was stronger in users than in controls.",
+    "The authors' own caveats are substantial. The study is a single snapshot, so it cannot show that cannabis caused the differences. Users reported drinking more alcohol than controls; the researchers adjusted for this, but the adjustment may not remove alcohol's effect entirely. Psychiatric history was self-reported, and the team did not directly test thinking or behaviour, so it is not known whether the connectivity differences matter in daily life.",
+    "## How this fits with other recent work",
+    "Brain studies of cannabis keep pointing in different directions, often because they measure different people. As we reported on 1 December, a UK Biobank analysis of 23,970 middle-aged and older adults in Communications Biology found that people who had ever used cannabis scored higher on six of nine cognitive tests and showed connectivity patterns opposite to those of normal ageing. That study counted anyone who had used cannabis at least once; the Psychopharmacology study looked only at heavy, long-term users, a far smaller and more exposed group. Neither design can settle cause and effect.",
+    "The surgery study did not measure how often patients used cannabis, only whether THC was present. It also does not support the idea that cannabis use makes surgery more dangerous, since complication rates and stays were similar.",
+    "## What to watch",
+    "Watch for the full Anesthesia & Analgesia paper's methods, including whether the team separated occasional from daily users and how opioid doses were standardised. Watch whether hospitals begin building THC screening into pain plans for trauma patients. And watch for larger, longitudinal imaging studies that follow the same people over time, the only way to test whether cerebellar changes come before or after heavy cannabis use."
+  ],
+  "sources": [
+    {
+      "name": "News-Medical (UTHealth Houston release): Cannabis users experience greater postoperative pain and higher opioid requirements (17 December 2026)",
+      "url": "https://news-medical.net/news/20261217/Cannabis-users-experience-greater-postoperative-pain-and-higher-opioid-requirements.aspx"
+    },
+    {
+      "name": "Psychopharmacology: Chronic cannabis use is associated with alterations in resting-state cerebellar-cortical connectivity (DOI)",
+      "url": "https://doi.org/10.1007/s00213-025-06981-x"
+    },
+    {
+      "name": "PsyPost: Chronic cannabis use linked to weaker brain connections in middle-aged adults",
+      "url": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/"
+    },
+    {
+      "name": "Communications Biology: Neural signatures of cannabis use (Fu et al.)",
+      "url": "https://www.nature.com/articles/s42003-026-11191-y"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/01/cannabis-research-uk-biobank-brain-connectivity-cbd-exercise-tks-enzyme/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "+40%",
+    "label": "opioids needed by THC-positive trauma patients"
+  },
+  "banner": {
+    "title": "THC Patients Need More Opioids",
+    "highlight": [
+      "More",
+      "Opioids"
+    ],
+    "sub": "UTHealth Houston study of 4,435 trauma surgery patients",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "1,334 screened THC-positive"
+      },
+      {
+        "icon": "shield",
+        "text": "No more complications"
+      },
+      {
+        "icon": "doc",
+        "text": "Brain scan study: 45 adults"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "SURGERY",
+      "PAIN",
+      "BRAIN"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Pain",
+    "Medical cannabis",
+    "Mental health"
+  ],
+  "image_prompt": "Premium product still life: a clear glass medical vial and a folded white surgical gauze pad beside a small anatomical brain model in matte white resin, on a dark reflective surface, soft Apple-advert studio lighting, faint violet edge light, subject in the right half, dark empty space on the left, no text, no logos, no people",
+  "image_alt": "A glass medical vial and gauze beside a white anatomical brain model",
+  "x_post": "Trauma surgery patients who screened positive for THC needed about 40% more opioids and had more pain on day one, a UTHealth Houston study of 4,435 people found. Complications and hospital stays were no different.",
+  "edition": "2026-12-19-pm",
+  "published": "2026-12-19T18:12:00+02:00",
+  "breaking": false
+}
