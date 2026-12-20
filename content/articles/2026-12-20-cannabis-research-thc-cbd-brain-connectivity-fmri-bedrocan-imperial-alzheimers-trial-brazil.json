@@ -1,0 +1,91 @@
+{
+  "id": "cannabis-research-thc-cbd-brain-connectivity-fmri-bedrocan-imperial-alzheimers-trial-brazil",
+  "edition": "2026-12-20-am",
+  "rank": 5,
+  "published": "2026-12-20T06:09:00+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: CBD deepened THC's brain effects in scan study",
+  "dek": "A London fMRI study found CBD did not blunt THC's suppression of brain connectivity, and a Brazilian trial found a low-dose THC and CBD oil safe in Alzheimer's patients.",
+  "key_points": [
+    "A bioRxiv preprint posted on 16 December 2026 by researchers at Imperial College London and partners scanned 48 cannabis users after vaporised Bedrocan flower with THC, THC plus CBD, or placebo.",
+    "Both active treatments reduced global and within-network brain connectivity, and adding CBD made the effect stronger, not weaker; the work is not yet peer reviewed.",
+    "A Brazilian randomised trial of 77 people with mild to moderate Alzheimer's disease found a nightly 10 mg CBD and 1 mg THC oil safe and well tolerated over 180 days.",
+    "The Alzheimer's study found no significant difference from placebo on cognition or daytime sleepiness, and was published as a conference abstract."
+  ],
+  "body": [
+    "Two studies published this week test a common assumption about cannabidiol: that adding CBD to THC softens its effects. A brain-imaging study from London found the opposite, at least for one measure of brain function. A small clinical trial from Brazil found that a low-dose THC and CBD oil was safe in people with Alzheimer's disease but did not show a benefit over placebo.",
+    "Both come with clear limits. The London study is a preprint that has not been peer reviewed, and the Brazilian trial has so far been published only as a short conference abstract. They are reported here for what they measured, not as evidence that any product treats a condition.",
+    "## THC, CBD and the resting brain",
+    "The preprint, posted to bioRxiv on 16 December 2026 by Natalie Ertl, Matthew Wall and colleagues at Imperial College London, King's College London, University College London, the University of Bath and the University of California, San Francisco, reanalyses resting-state fMRI scans from a cannabis challenge study. It included 48 semi-regular users who used cannabis one to three days a week: 24 young adults with a mean age of 27.8 and 24 adolescents with a mean age of 17.2, each group evenly split by sex.",
+    "Participants inhaled medical-grade dried flower from the Dutch producer Bedrocan, imported under a UK Home Office licence and vaporised in a Volcano Medic device at 210°C. Each person had three double-blind sessions: placebo flower, a THC-only dose equal to 8 mg for a 75 kg adult, and the same THC dose plus 24 mg of CBD. The three preparations were matched for weight and appearance so that neither participants nor researchers knew which was which.",
+    "According to the authors, both active treatments produced robust decreases in global functional connectivity and in connectivity within brain networks, and increased network modularity, meaning the brain's networks behaved more separately from one another. The THC plus CBD condition produced stronger and more robust effects than THC alone. The changes were not linked to the distribution of cannabinoid receptors, to how high participants felt, or to blood THC levels.",
+    "> If CBD amplifies rather than cancels some of THC's effects on the brain, the balanced-ratio products sold as gentler options deserve closer study.",
+    "## How it compares with psychedelics",
+    "The authors frame the result against psychedelic research, which has generally found that drugs such as psilocybin and LSD increase communication between brain networks. Cannabis, they write, appears to push the brain the other way, towards more segregated network activity, and they suggest this could inform the development of cannabinoid-based medicines. The same research group reported in 2024 that THC disrupted connectivity in cortical and sub-cortical networks in both age groups, with a further reduction when CBD was added; the new paper extends that to whole-brain measures.",
+    "For product makers and regulators, the finding is relevant because CBD is often marketed as a buffer against THC's effects. This study measured brain connectivity, not behaviour or safety, so it does not show that THC plus CBD is more impairing; it shows that on this measure CBD did not dampen THC.",
+    "## A low-dose oil for Alzheimer's patients",
+    "The second study, by Francisney Pinto Nascimento and colleagues at the Federal University of Latin American Integration in Foz do Iguaçu and the Federal University of Santa Catarina in Brazil, appeared in a supplement of Alzheimer's & Dementia dated 17 December 2026. It was a randomised, double-blind, placebo-controlled trial in 77 volunteers with mild to moderate Alzheimer's disease.",
+    "Participants took 0.2 mL of oil once a night for 180 days. The active oil contained CBD and THC in a 10 to 1 ratio, giving 10 mg of CBD and 1 mg of THC per dose; the placebo was medium-chain triglyceride oil. Researchers measured cognition with the Mini-Mental State Examination, daytime sleepiness with the Epworth scale and quality of life at baseline and after 60, 120 and 180 days.",
+    "Cognition declined in both groups with no significant difference between them: the treated group's average score went from 14.6 to 13.7 and the placebo group's from 17.4 to 16.0. Sleepiness scores fell somewhat more in the treated group, from 9.9 to 7.7 against 10.0 to 9.0 for placebo, but the difference was not statistically significant. The authors concluded the combination was safe and well tolerated and called for larger, longer trials with different doses.",
+    "## What to watch",
+    "Watch for the London paper's peer-reviewed version and for any follow-up that pairs the scans with driving or cognitive performance, which would show whether the stronger connectivity effect with CBD has practical consequences. For the Brazilian trial, the full paper should report side effects and dropouts in detail. Early safety results like this one are a reason for a larger trial, not a change in treatment."
+  ],
+  "sources": [
+    {
+      "name": "bioRxiv preprint: Acute suppressive effects of different types of cannabis on human global brain function and connectivity (16 December 2026)",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773824v1"
+    },
+    {
+      "name": "Alzheimer's & Dementia (PMC): A combination of isolated THC and CBD effects on Alzheimer's patients, randomized controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13880012/"
+    },
+    {
+      "name": "Alzheimer's & Dementia: DOI 10.1002/alz71967_010192",
+      "url": "https://doi.org/10.1002/alz71967_010192"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "48",
+    "label": "cannabis users scanned on THC, CBD and placebo"
+  },
+  "banner": {
+    "title": "CBD Deepened THC's Brain Effect",
+    "highlight": [
+      "CBD"
+    ],
+    "sub": "London scan study, plus a Brazilian Alzheimer's trial",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "48 users, double-blind"
+      },
+      {
+        "icon": "chip",
+        "text": "Lower brain connectivity"
+      },
+      {
+        "icon": "drop",
+        "text": "Alzheimer's oil: safe"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "THC",
+      "CBD",
+      "BRAIN"
+    ]
+  },
+  "tags": [
+    "Research",
+    "CBD",
+    "Bedrocan",
+    "Alzheimer's disease",
+    "United Kingdom",
+    "Brazil"
+  ],
+  "image_prompt": "Premium product still life: a translucent glass model of a human brain beside a small amber dropper bottle and a sprig of cannabis flower, on a dark glossy surface, soft violet edge light, subject on the right half, darker empty space on the left, no text, no logos, no people",
+  "image_alt": "A glass brain model beside an amber dropper bottle and a cannabis sprig.",
+  "breaking": false
+}

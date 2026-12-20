@@ -1,0 +1,117 @@
+{
+  "id": "organigram-eu-gmp-certification-moncton-notification-january-2027-exports-europe-aurora",
+  "edition": "2026-12-20-am",
+  "rank": 2,
+  "published": "2026-12-20T06:09:00+02:00",
+  "cat": "Markets",
+  "headline": "Organigram expects EU-GMP certificate for Moncton flower in January",
+  "dek": "Organigram says it has been told EU-GMP certification will be issued for flower from its Moncton plant, opening direct exports to Europe days before its Aurora vote.",
+  "key_points": [
+    "Organigram said on 16 December 2026 that it has been notified EU-GMP certification will be issued for cannabis flower from its Moncton, New Brunswick facility, and expects it in January 2027.",
+    "The certificate would let Organigram ship medical flower from Moncton straight to Europe instead of paying third parties for EU-GMP conversion, which it says should lift international margins.",
+    "The company plans to supply more flower to Sanity Group, the German medical cannabis company it bought in April 2026.",
+    "With Aurora, the combined company would have six EU-GMP production and distribution facilities; shareholders of both vote on the deal on 23 December."
+  ],
+  "body": [
+    "Organigram says its largest Canadian facility is about to qualify for Europe. In a release on 16 December 2026, the company said it had been notified by the relevant regulatory authority that EU Good Manufacturing Practice (EU-GMP) certification will be issued for cannabis flower produced at its Moncton, New Brunswick facility. Organigram expects the certificate to be in place in January 2027.",
+    "The certificate has not been issued yet, and the company did not name the authority that will issue it. But the notice matters for two reasons: EU-GMP is the standard required to sell medical cannabis into most regulated markets abroad, especially Europe, and it arrives a week before shareholders of Organigram and Aurora Cannabis vote on the deal that would combine the two companies.",
+    "## What changes for Moncton",
+    "Until now, Organigram has had to rely on third parties to bring flower up to EU-GMP standard before it could be sold in Europe. With its own certificate, the company said, it can export medical cannabis directly from Moncton to Europe and other international markets. It expects that to bring a meaningful expansion in international margins, faster speed to market and fewer shipment delays.",
+    "The certificate is expected to cover flower only. The company's own risk language says the certificate could be delayed, could be issued with a different scope than expected, or might not extend beyond flower, and that keeping it depends on future inspections. Organigram also cautioned that its product might not meet every European specification and that the margin and supply-chain gains might not materialise.",
+    "> Moncton's notice turns Organigram from a Canadian grower that rents its way into Europe into one that can ship there itself, if the January certificate arrives as described.",
+    "## The German connection",
+    "The main destination is Germany. Organigram bought Sanity Group, a German medical cannabis company, in April 2026, and the release says it plans to supply more of Sanity's flower directly from Canada. The company cited BDSA estimates from August 2026 that total legal cannabis sales in Germany could reach $3 billion by 2030.",
+    "Germany is also where the rules may tighten. As we reported on 18 December, a German health finance panel has proposed capping THC at 15% for standard medical flower prescriptions, with higher-potency flower moved under stricter rules. The health ministry received the report on 15 December and has said it will review its proposals. Any limit of that kind would shape which Canadian cultivars sell in Germany, since much imported flower is marketed on potency.",
+    "## Six facilities with Aurora",
+    "The release ties the certificate to the pending acquisition of Aurora Cannabis. Organigram said Aurora's primarily medical business complements its own lead in Canadian adult-use sales, and that after closing the combined company would have six owned and operated EU-GMP production and distribution facilities.",
+    "As we reported on 17 December, Organigram's fiscal 2026 net revenue rose 31% to C$339.1 million, with record adjusted EBITDA of C$29.7 million. Those results and this certificate are the two newest pieces of evidence shareholders will weigh. The proxy deadline for both companies' holders is 21 December, and the special meetings to vote on the arrangement are on 23 December. Curaleaf's competing hostile bid for Aurora runs until 25 January 2027.",
+    "## Organigram's footprint",
+    "Organigram is listed on Nasdaq and the Toronto Stock Exchange under the ticker OGI and is led by chief executive James Yamanaka. Besides Moncton, it operates a production facility in Lac-Supérieur, Quebec, an edibles plant in Winnipeg and processing and packaging sites in Aylmer and London, Ontario, all licensed by Health Canada. The company describes itself as Canada's largest adult-use cannabis producer by market share, citing industry data and its own modelling as of November 2026.",
+    "## What to watch",
+    "The 23 December votes come first: approval by both sets of shareholders would move the Aurora deal towards closing, while a rejection would reopen the contest with Curaleaf's bid still outstanding. In January, watch for confirmation that the Moncton certificate has actually been issued and whether its scope is limited to flower. After that, the measure of success is visible in Organigram's international revenue line and in German pharmacy listings for Canadian flower shipped directly from New Brunswick."
+  ],
+  "sources": [
+    {
+      "name": "Organigram release via Business Wire/Finviz: Organigram receives notification of EU-GMP certification for Moncton facility (16 December 2026)",
+      "url": "https://finviz.com/news/434441/organigram-receives-notification-of-eu-gmp-certification-for-moncton-facility"
+    },
+    {
+      "name": "Organigram investor relations",
+      "url": "https://investors.organigram.ca/"
+    },
+    {
+      "name": "Cannabis Business Times: Organigram receives notification of EU-GMP certification for Moncton facility",
+      "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/canadian-cannabis-market/news/16582210/organigram-receives-notification-of-eugmp-certification-for-moncton-facility"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/17/organigram-fiscal-2026-results-339-million-net-revenue-aurora-vote-23-december/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/18/germany-finanzkommission-gesundheit-15-percent-thc-limit-medical-cannabis-flower/"
+    }
+  ],
+  "visual": {
+    "motif": "seal",
+    "big": "6",
+    "label": "EU-GMP sites for Organigram plus Aurora",
+    "word": "EU-GMP",
+    "sub": "NOTIFIED"
+  },
+  "banner": {
+    "title": "Moncton Gets Its EU-GMP Nod",
+    "highlight": [
+      "EU-GMP"
+    ],
+    "sub": "Organigram expects the certificate in January 2027",
+    "divider": "Markets desk",
+    "points": [
+      {
+        "icon": "globe",
+        "text": "Direct flower exports"
+      },
+      {
+        "icon": "handshake",
+        "text": "Aurora vote 23 December"
+      },
+      {
+        "icon": "cube",
+        "text": "Six EU-GMP sites combined"
+      }
+    ],
+    "corner": [
+      "CANADA",
+      "EUROPE",
+      "EXPORT",
+      "MEDICAL"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2026-12-21",
+      "text": "Proxy deadline for Organigram and Aurora shareholders"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Organigram and Aurora special meetings vote on the merger"
+    },
+    {
+      "date": "2027-01-25",
+      "text": "Curaleaf's hostile bid for Aurora expires"
+    }
+  ],
+  "tags": [
+    "Organigram",
+    "Aurora Cannabis",
+    "Canada",
+    "Germany",
+    "Exports",
+    "M&A",
+    "Curaleaf"
+  ],
+  "image_prompt": "Premium product still life: a sealed pharmaceutical-grade aluminium tin of cannabis flower beside a small red maple leaf and a polished brass certification stamp, on a dark glossy surface, soft violet edge light, subject on the right half, darker empty space on the left, no text, no logos, no people",
+  "image_alt": "A sealed tin of medical cannabis flower beside a maple leaf and a brass stamp.",
+  "x_post": "Organigram says it has been told EU-GMP certification will be issued for flower from its Moncton plant, expected in January. That means direct exports to Germany, a week before the Aurora vote.",
+  "breaking": false
+}
