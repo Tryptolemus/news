@@ -1,0 +1,105 @@
+{
+  "id": "canada-medical-cannabis-registrations-151835-june-2026-home-grow-16-8-grams-health-canada",
+  "edition": "2026-12-20-pm",
+  "rank": 2,
+  "published": "2026-12-20T18:13:00+02:00",
+  "cat": "Policy",
+  "headline": "Canada medical cannabis clients fall to 151,835; home-grow limits cut",
+  "dek": "Health Canada data to June 2026 show registered medical clients down 5% in a year and average home-grow authorisations cut from 28.5 to 16.8 grams a day.",
+  "key_points": [
+    "Health Canada's latest data, posted on 14 December 2026, show 151,835 clients registered with federal licence holders at the end of June 2026, down from 160,298 a year earlier and 203,993 in June 2023.",
+    "Personal and designated production registrations, the home-grow route, fell to 9,336; Health Canada says they are down 44% since June 2023.",
+    "The average amount authorised for home growers fell from 28.5 to 16.8 grams a day in a year, and refusals and revocations rose from 4,211 to 6,055.",
+    "By MetaFlora's calculation, the total daily amount authorised for home production is down about 43% in a year and about 73% since June 2023."
+  ],
+  "body": [
+    "Canada's medical cannabis program kept shrinking through the first half of 2026, and its home-grow side is shrinking fastest. Health Canada's latest figures, posted on 14 December 2026 and covering the period to the end of June, show 151,835 clients registered to buy from federally licensed sellers, down 5.3% from 160,298 a year earlier and down about a quarter from 203,993 in June 2023.",
+    "The sharper change is in personal and designated production, the route that lets patients grow their own cannabis or name someone to grow it for them. Registrations fell to 9,336, and the average amount authorised per registration dropped from 28.5 grams a day in June 2025 to 16.8 grams in June 2026. Over the same year, refusals and revocations of those authorisations rose from 4,211 to 6,055, according to the department.",
+    "## Two programs moving in different directions",
+    "The data show two very different patient groups. People who buy from licence holders are authorised, on average, for small amounts: 2.7 grams a day in June 2026. Health Canada says that average has ranged between 2.0 and 2.6 grams a day since October 2018, so the June figure sits just above the old range, but it is a fraction of what home growers have been allowed.",
+    "Home growers used to be authorised for far more. In June 2023 the average was 34.0 grams a day, and it stayed near that level until early 2025, peaking at 35.4 grams in September 2024. From March 2025 it fell every quarter: 28.5 grams in June 2025, 22.6 in September, 18.7 in December, 17.5 in March 2026 and 16.8 in June 2026. Health Canada says on the same page that home-grow authorisations have been well above what guidance and evidence suggest, and that it is concerned about misuse.",
+    "Registrations followed. Personal and designated production registrations stood at 16,778 in June 2023 and 15,767 at the end of 2024, then fell to 11,304 by March 2025 and 9,691 by June 2025. Health Canada puts the fall from June 2023 to June 2026 at 44%.",
+    "> Canada is not closing its home-grow door, but it is cutting the amounts that made it a supply source for others.",
+    "## The authorised volume, by our count",
+    "Health Canada does not publish a total for how much home production it authorises, but its two figures can be multiplied. By MetaFlora's calculation, 9,336 registrations at an average of 16.8 grams a day comes to about 157,000 grams a day authorised in June 2026. A year earlier, 9,691 registrations at 28.5 grams came to about 276,000 grams a day, and in June 2023, 16,778 registrations at 34.0 grams came to about 570,000 grams a day.",
+    "That is a fall of roughly 43% in a year and about 73% in three years in the amount Canadians are allowed to grow under medical authorisations. These are authorised ceilings, not measured production, and some registrants grow less than they are allowed. But the trend shows where the department's pressure has landed.",
+    "## Fewer doctors writing large authorisations",
+    "The number of health care practitioners behind those authorisations is also falling. Health Canada counted 572 practitioners authorising home production in June 2026, down from 650 a year earlier and 1,089 in June 2023. Those authorising 25 grams a day or more fell from 243 in June 2023 to 127 in June 2025 and 38 in June 2026, a drop of 84% over three years by our count.",
+    "Refusals and revocations rose in every quarter shown. The department reported 6,055 in June 2026, against 4,211 a year earlier and 2,115 in June 2023. Of the June 2026 figure, 5,102 were on public health and safety grounds. The page does not say whether these are counts for the period or running totals, and Health Canada notes that its figures may be revised as verification continues.",
+    "## Why it matters beyond patients",
+    "Large home-grow authorisations have long been a concern for police and regulators because the volumes are hard to check. As we reported on 5 December, Quebec police officers told Quebecor's investigative unit that the Hells Angels divert part of Canada's licensed medical production and ship it to Europe, where seizures of Canadian cannabis have risen. The Health Canada data do not link the two, but the department's own wording on misuse makes clear why it has been tightening the largest authorisations.",
+    "For licensed producers, the client figures matter more. The number of patients registered to buy from licence holders has fallen by about 52,000 since June 2023, by our count, so the medical channel the industry built after 2018 keeps getting smaller. Health Canada publishes medical sales separately, on its quarterly market data page.",
+    "## What to watch",
+    "Health Canada updates the data quarterly; the next release should cover September 2026. Watch whether the home-grow average falls further or levels off near 16 grams, whether refusals keep rising, and whether the licence-holder client count stabilises. Watch also for any formal change to the Cannabis Regulations on authorised amounts, which would turn a compliance push into a rule."
+  ],
+  "sources": [
+    {
+      "name": "Health Canada: Data on cannabis for medical purposes (updated 14 December 2026)",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/research-data/medical-purpose.html"
+    },
+    {
+      "name": "Health Canada: Cannabis market data",
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/research-data/market.html"
+    },
+    {
+      "name": "MetaFlora News: Quebec police say Hells Angels divert legal cannabis to Europe",
+      "url": "https://news.metaflora.xyz/2026/12/05/quebec-police-hells-angels-divert-medical-cannabis-europe-exports-france-seizures/"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "vals": [
+      0.96,
+      0.93,
+      0.98,
+      1.0,
+      0.94,
+      0.81,
+      0.64,
+      0.53,
+      0.47
+    ],
+    "big": "16.8 g",
+    "label": "average daily home-grow authorisation, June 2026"
+  },
+  "banner": {
+    "title": "Canada Cuts Home-Grow Limits",
+    "highlight": [
+      "Home-Grow"
+    ],
+    "sub": "Health Canada data to June 2026: fewer patients, smaller grows",
+    "divider": "Canada desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "151,835 registered clients"
+      },
+      {
+        "icon": "leaf",
+        "text": "28.5 g to 16.8 g a day"
+      },
+      {
+        "icon": "shield",
+        "text": "6,055 refusals, revocations"
+      }
+    ],
+    "corner": [
+      "CANADA",
+      "MEDICAL",
+      "HOME GROW",
+      "DATA"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Canada",
+    "Medical cannabis",
+    "Home grow laws",
+    "Market data",
+    "Illicit market"
+  ],
+  "image_prompt": "Premium product still life: a single small potted cannabis seedling under a compact grow light beside a red maple leaf on a white surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+  "image_alt": "A small cannabis seedling in a pot under a grow light, beside a red maple leaf",
+  "x_post": "Canada's medical cannabis home-grow allowances have been cut hard: the average authorisation fell from 28.5 to 16.8 grams a day in a year, and registered clients are down to 151,835.",
+  "breaking": false
+}
