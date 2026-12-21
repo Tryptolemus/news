@@ -1,0 +1,100 @@
+{
+ "id": "state-desk-new-york-comptroller-cannabis-local-tax-52-6-million-minnesota-transporter-licenses-12-january",
+ "edition": "2026-12-21-pm",
+ "published": "2026-12-21T18:14:00+02:00",
+ "rank": 6,
+ "cat": "States",
+ "headline": "State desk: New York cannabis tax shares up 33.5%; Minnesota haulers",
+ "dek": "New York's comptroller says local cannabis tax shares rose to $52.6 million but need a fix; Minnesota opens transporter licences on 12 January.",
+ "key_points": [
+  "New York local governments received $52.6 million in adult-use cannabis tax through September 2026, up 33.5% on the first nine months of 2025, Comptroller Thomas DiNapoli said.",
+  "His office found that late filings and adjustments mean seed-to-sale sales data can diverge from the tax each county receives, and said lawmakers will likely need to change the formula.",
+  "New York City received $54.7 million of the nearly $140 million paid to localities since 2023, about 39%.",
+  "Minnesota's Office of Cannabis Management opens a transporter licence window from 12 January to 11 February 2027; 16 businesses hold one today."
+ ],
+ "body": [
+  "Two states this week dealt with the plumbing of legal cannabis rather than its politics. New York's comptroller says the system for sharing cannabis tax with towns and villages is growing fast but producing numbers local officials cannot trust. Minnesota is reopening applications for the licences that move product between businesses, after operators outside the Twin Cities said they could not get deliveries.",
+  "## New York: more money, shakier math",
+  "Local governments in New York received $52.6 million in adult-use cannabis tax revenue through September 2026, up 33.5% from the first nine months of 2025, State Comptroller Thomas DiNapoli said on 17 December, FingerLakes1 reported. By our arithmetic, that implies about $39.4 million for the same period last year.",
+  "The money flows through counties. State law lets each county keep 25% of the cannabis tax it receives and requires it to divide the other 75% among the cities, towns and villages that host dispensaries. Each community's share depends on how much of the county's adult-use business its stores account for, which counties calculate from retail sales figures in the state's seed-to-sale tracking system.",
+  "That is where the problem lies. DiNapoli's office found that late tax filings and adjustments can mean the sales recorded in the tracking system do not match the tax the state actually sends a county, leaving counties without the information to split the money accurately. His office concluded that lawmakers will likely need to change how counties calculate payments, while keeping the money flowing to communities that allowed legal sales. Local officials, DiNapoli said, deserve a distribution system that is transparent, understandable and trusted by all participants.",
+  "The sums are now large enough to matter in local budgets. Yates County approved a distribution in August after receiving $18,180.52 in second-quarter cannabis tax, to be split evenly between the town of Milo and the village of Penn Yan. In Auburn, city officials reported in November that cannabis receipts were running ahead of expectations, though the city comptroller cautioned against spending the extra money early.",
+  "Across the state, local governments have received nearly $140 million in cannabis tax from 2023 through September 2026. New York City took $54.7 million, about 39% of the total by our calculation. The city, Long Island and the Mid-Hudson region together received $90.6 million, roughly 65%, and the seven upstate regions shared the remaining $49.2 million. By mid-October, 741 licensed dispensaries were open statewide, 182 of them opened this year.",
+  "> When a county cannot reconcile its own cannabis cheque, the fix is in the data pipeline, not the tax rate.",
+  "The finding matters beyond New York's town halls. Many states now lean on seed-to-sale systems for far more than inventory control, using the same records to set tax values, audit labs and, as here, divide public money. A gap between tracking data and tax receipts is a reminder that those systems record what is sold, not when or how the tax on it is finally settled.",
+  "## Minnesota: a new round for transporters",
+  "Minnesota's Office of Cannabis Management will open a new application window for cannabis transporter licences on 12 January 2027, closing on 11 February at 4 p.m., MMJDaily reported. The licence covers moving cannabis flower, cannabis products, lower-potency hemp edibles and hemp-derived consumer products between licensed businesses in the state.",
+  "OCM said staff heard at community meetings that transport options were scarce, especially for businesses in Greater Minnesota trying to get product to and from their sites. Sixteen businesses hold a transporter licence today and another 25 are working through the process. Some licence types let a company move product between its own locations, but moving it between different licensed businesses requires a dedicated transporter licence.",
+  "Executive director Eric Taubel said the agency hopes more businesses will see the round as an opportunity to enter the market, noting that parts of the state have far fewer options than the metro area. The timing is notable: as our hemp desk reports today, Minnesota brewers can still sell THC drinks within the state but can no longer ship them out of it, which puts more weight on in-state distribution.",
+  "## What to watch",
+  "In New York, watch for a bill in the 2027 session to change the county distribution formula and for the comptroller's next quarterly figures. In Minnesota, the transporter window runs from 12 January to 11 February 2027; details are on OCM's licensing pages."
+ ],
+ "sources": [
+  {
+   "name": "FingerLakes1: New York's cannabis tax revenue climbs 33.5% as local officials question their share",
+   "url": "https://www.fingerlakes1.com/2026/12/18/new-yorks-cannabis-tax-revenue-climbs-33-5-as-local-officials-question-their-share/"
+  },
+  {
+   "name": "MMJDaily: Minnesota OCM opens cannabis transporter license applications January 12",
+   "url": "https://www.mmjdaily.com/article/9904641/minnesota-ocm-opens-cannabis-transporter-license-applications-january-12/"
+  },
+  {
+   "name": "Minnesota Office of Cannabis Management",
+   "url": "https://mn.gov/ocm/"
+  }
+ ],
+ "visual": {
+  "motif": "pins",
+  "big": "$52.6M",
+  "label": "NY local cannabis tax, January-September"
+ },
+ "banner": {
+  "title": "New York Local Cannabis Tax Up",
+  "highlight": [
+   "Tax",
+   "Up"
+  ],
+  "sub": "Comptroller DiNapoli says the split formula needs a fix",
+  "divider": "State desk",
+  "points": [
+   {
+    "icon": "coin",
+    "text": "$52.6M through September"
+   },
+   {
+    "icon": "chart",
+    "text": "Up 33.5% on 2025"
+   },
+   {
+    "icon": "pin",
+    "text": "MN transporter window 12 Jan"
+   }
+  ],
+  "corner": [
+   "NEW YORK",
+   "MINNESOTA",
+   "TAX",
+   "LICENSING"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-12",
+   "text": "Minnesota OCM opens cannabis transporter licence applications"
+  },
+  {
+   "date": "2027-02-11",
+   "text": "Minnesota transporter licence window closes at 4 p.m."
+  }
+ ],
+ "tags": [
+  "New York",
+  "Minnesota",
+  "Excise tax",
+  "Licensing",
+  "Market data"
+ ],
+ "image_prompt": "Premium product still life: a neat stack of gold coins beside a small glass jar of green cannabis flower on a dark wood surface, a tiny brass weighing scale in front slightly tipped, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A stack of gold coins beside a jar of cannabis flower and a small tipped brass scale",
+ "breaking": false
+}

@@ -1,0 +1,88 @@
+{
+ "id": "switzerland-cannerald-bankruptcy-cannergrow-plant-buyers-100-million-euros-bern-court",
+ "edition": "2026-12-21-pm",
+ "published": "2026-12-21T18:14:00+02:00",
+ "rank": 5,
+ "cat": "Europe",
+ "headline": "Switzerland: Cannerald bankrupt, cannabis plant buyers face losses",
+ "dek": "A Bern court declared Cannerald, which sold cannabis plants to investors in Germany, Austria and Switzerland, bankrupt; up to €100 million is at stake.",
+ "key_points": [
+  "The Bern-Mittelland regional court declared Swiss grower Cannerald bankrupt on 16 November 2026, two days before its creditor moratorium ran out.",
+  "Through its Cannergrow brand, Cannerald sold individual cannabis plants for €350 to €2,500, promising buyers half the net harvest revenue; reports put the money raised at about €100 million.",
+  "Its Fraubrunnen production site was sold on 30 September to an unnamed Swiss company that took no debts or customer contracts.",
+  "Plant buyers rank as ordinary creditors and must file claims with the Bern-Mittelland bankruptcy office; a total loss cannot be ruled out."
+ ],
+ "body": [
+  "One of Europe's best-known schemes for selling cannabis plants to retail investors has ended in bankruptcy. The Bern-Mittelland regional court declared Cannerald AG bankrupt on 16 November 2026, Newsweed reported on 21 December, two days before a court-granted moratorium on creditor claims was due to expire. The company now appears in the Swiss commercial register as Cannerald AG in liquidation.",
+  "Thousands of individuals, many in Germany and Austria, bought plants through Cannerald's Cannergrow brand. The German business weekly WirtschaftsWoche estimated in February 2026 that the company had collected about €100 million from customers, a figure Cannerald never confirmed. Their chances of getting much of it back are slim.",
+  "## How the plant model worked",
+  "Cannerald launched in 2017 with a simple pitch: customers bought a cannabis plant or a slot of growing space, the company grew, harvested and, where possible, sold the crop, and the customer received half the net revenue after production costs. It opened a production site in Fraubrunnen, in the canton of Bern, in 2019. Plants that first sold for €350 later cost as much as €2,500, and some outside distributors advertised returns of up to 30%.",
+  "Demand was strong at the peak. In December 2021, Cannerald reportedly sold 2,900 plants in 18 minutes for €4.64 million, according to the Swedish outlet Svenskhampa, cited by Newsweed. By our arithmetic that is €1,600 a plant. Two days later the company offered another 10,000 plants at close to the same price for a facility that was still empty.",
+  "> Selling plants to the public is not cultivation finance. It is a promise of yield, and the buyer carries the crop risk.",
+  "## The slow collapse",
+  "Production stopped in December 2022, and sales of new seedlings ended in February 2023. The company had started in CBD flower and tried to move into the higher-value medical cannabis market, saying several times that EU-GMP certification was close; neither that certification nor meaningful pharmaceutical sales were ever confirmed, Newsweed reported.",
+  "Regulators and courts began to intervene. In August 2024 Cannerald offered customers the option of converting their plant contracts into profit-participation certificates. In October 2024 BaFin, Germany's financial regulator, flagged a suspected public offer of those securities without the required prospectus. A year later, in October 2025, a court in Baden-Baden ordered the company to repay €124,932 to a customer who had bought 50 plants, a ruling not final at the time. That works out to almost exactly €2,500 a plant, the top of Cannerald's price range.",
+  "Cannerald has always argued that it sold service contracts, not financial investments.",
+  "## Assets gone, debts left behind",
+  "The decisive step came in 2026. Cannerald was granted a moratorium in March, extended to 18 November. On 30 September, with court approval, it sold its Fraubrunnen facility and other major assets to another Swiss company. Neither the buyer nor the price has been disclosed, and the buyer took on no debts and none of the customer contracts. Without its farm, the company could not operate, and the bankruptcy followed.",
+  "Plant buyers are, in principle, ordinary creditors. Their contracts do not give them ownership of the sold facility, so they will be paid only after court costs and senior creditors, and only from whatever remains. Holders of the profit-participation certificates will depend on the terms of those securities. Claims must be filed with the Bern-Mittelland bankruptcy office, with procedures published in the Swiss Official Gazette of Commerce.",
+  "## The JuicyFields comparison",
+  "The case will inevitably be compared with JuicyFields, the medical cannabis crowd-growing platform that collapsed in July 2022 after promising returns of up to 36% in three months. About 186,000 people lost money there, with losses estimated by Europol at €645 million, and police arrested nine suspects in April 2024. Nothing published so far suggests Cannerald was a fraud of that kind. But both cases show how retail money flowed into European cannabis cultivation on promises that the legal market could not deliver.",
+  "## What to watch",
+  "Watch the Swiss Official Gazette of Commerce for the creditor-claim deadline and the first schedule of claims, which will give the first verified picture of how much Cannerald owes. Also watch for any disclosure of the Fraubrunnen buyer and price, for regulatory follow-up in Germany, where BaFin has already acted, and for consumer-protection warnings as legal medical markets in Germany and Switzerland attract new investment pitches."
+ ],
+ "sources": [
+  {
+   "name": "Newsweed: Switzerland, Cannerald files for bankruptcy",
+   "url": "https://www.newsweed.fr/en/cannerald-bankruptcy-100-million-euros-missing/"
+  },
+  {
+   "name": "Swiss Official Gazette of Commerce (SHAB/FOSC)",
+   "url": "https://www.shab.ch/"
+  }
+ ],
+ "visual": {
+  "motif": "gavel",
+  "big": "€100M",
+  "label": "estimated raised from plant buyers"
+ },
+ "banner": {
+  "title": "Cannerald Goes Bankrupt",
+  "highlight": [
+   "Bankrupt"
+  ],
+  "sub": "Swiss court ends Cannergrow plant-sale model",
+  "divider": "Europe desk",
+  "points": [
+   {
+    "icon": "gavel",
+    "text": "Bankrupt since 16 November"
+   },
+   {
+    "icon": "coin",
+    "text": "Up to €100M raised"
+   },
+   {
+    "icon": "leaf",
+    "text": "Plants sold at €350-€2,500"
+   }
+  ],
+  "corner": [
+   "SWITZERLAND",
+   "GERMANY",
+   "CULTIVATION",
+   "INVESTORS"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Switzerland",
+  "Germany",
+  "Europe",
+  "Bankruptcy",
+  "Cultivation"
+ ],
+ "image_prompt": "Premium product still life: a single small potted cannabis seedling in a terracotta pot beside a closed brass padlock on a dark grey stone surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A potted cannabis seedling beside a closed brass padlock",
+ "breaking": false
+}

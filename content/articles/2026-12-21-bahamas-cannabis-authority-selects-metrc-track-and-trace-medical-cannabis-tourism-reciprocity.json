@@ -1,0 +1,96 @@
+{
+ "id": "bahamas-cannabis-authority-selects-metrc-track-and-trace-medical-cannabis-tourism-reciprocity",
+ "edition": "2026-12-21-pm",
+ "published": "2026-12-21T18:14:00+02:00",
+ "rank": 4,
+ "cat": "Tech",
+ "headline": "Bahamas picks Metrc to track medical cannabis, plans visitor access",
+ "dek": "Metrc confirmed on 21 December that the Bahamas Cannabis Authority chose its seed-to-sale system, six months after officials said the launch was weeks away.",
+ "key_points": [
+  "Metrc said on 21 December 2026 that the Bahamas Cannabis Authority selected its track-and-trace system for the country's medical cannabis launch.",
+  "The Bahamas also plans a medical cannabis reciprocity scheme letting qualified tourists buy in the regulated market, Metrc said.",
+  "In June the authority's chairman said the Metrc contract was signed and a rollout would start before the end of that month; it did not.",
+  "He also said licensed product would take about 18 months to reach the market, and declined to disclose the cost of the contract."
+ ],
+ "body": [
+  "The Bahamas has named the software that will follow every cannabis plant in its new medical market. Metrc, the US track-and-trace company, said on 21 December 2026 that it has been selected by the Bahamas Cannabis Authority to support the country's medical marijuana launch, The Tribune reported.",
+  "The announcement includes one detail that sets the Bahamas apart from most new medical markets. The country plans a medical cannabis tourism reciprocity initiative that would let qualified visitors take part in the regulated market, Metrc said, which would open the program to a customer base far larger than the local population.",
+  "## What Metrc says it will do",
+  "Metrc described its system as built to support transparency, patient safety and accountability, and said it would meet the compliance and data-integrity needs of the reciprocity program once it is in place. Chief executive Michael Johnson credited Health and Wellness Minister Dr Darville and the government team with committing to a nationwide medical program, and said the platform would give the authority tools for accountability and safety for Bahamians and tourists alike. The company did not disclose the value or length of the contract.",
+  "## A launch that has slipped",
+  "Monday's statement is the public confirmation of a deal Bahamian officials first described six months ago. On 1 June, Cannabis Authority chairman Dr Lynwood Brown told The Tribune that the authority had signed with Metrc several weeks earlier and that the public would hear a lot more before the end of June, including the launch of a licensing platform, a government cannabis website and application procedures.",
+  "Brown explained the earlier delay in two ways. The authority chose to wait until after the general election so as not to hand a new government a framework built by its predecessor, and the government did not change. Before Metrc, officials had been negotiating with BioTrack, but a corporate acquisition in the tech sector forced talks to restart. He declined to discuss the cost of the Metrc contract, pointing to the health minister's budget presentation.",
+  "> Track-and-trace is usually the last box a regulator ticks. In the Bahamas it is one of the first, and the calendar is still the problem.",
+  "## How the system is meant to work",
+  "Brown said in June that every plant would be barcoded and tracked from seed to final sale, with random batch testing along the supply chain, making it hard to pass illicit product into the regulated market. He said regulators also want to stop patients collecting multiple prescriptions from different providers. Because licensed growers would have to show their crops were produced inside the system, he did not expect regulated product to be ready within 18 months of licensing.",
+  "That timing matters for anyone planning to supply or serve the market. If licences are issued in the first half of 2027, Brown's 18-month estimate would put first regulated harvests at the end of 2028 or later, unless the authority allows imports or starter stock, which the reporting does not address.",
+  "## What it means for vendors",
+  "For Metrc, the Bahamas is a small market with an unusual profile: a medical program designed in part around visitors. It also comes days after Missouri, one of the largest US markets, chose GrowerIQ to replace Metrc for seed-to-sale tracking and licensing, as we reported on 18 December. State and national contracts in this niche are long, sticky and few, so each new jurisdiction carries weight beyond its size.",
+  "For prospective Bahamian licensees, the choice of Metrc fixes one cost of doing business: integration with a US-style tracking system that most multistate operators already use. That may lower the barrier for experienced foreign partners, a point the authority will have to balance against its stated aim of making Bahamians partners in the industry.",
+  "## What to watch",
+  "Watch for the authority to publish its licensing platform, website and application rules, which officials first promised for June 2026; for details of who qualifies as a visiting patient under the reciprocity scheme and what documentation they would need; and for the contract value, which Brown said would surface through the health ministry budget. The government's cannabis information page is the place to watch for rule texts."
+ ],
+ "sources": [
+  {
+   "name": "The Tribune: Regulatory technology provider joins Bahamas cannabis roll-out",
+   "url": "https://www.tribune242.com/news/2026/dec/21/regulatory-technology-provider-joins-bahamas-cannabis-roll-out/"
+  },
+  {
+   "name": "The Tribune: Medicinal cannabis rollout expected before end of June",
+   "url": "https://www.tribune242.com/news/2026/jun/02/medicinal-cannabis-rollout-expected-before-end-of-june/"
+  },
+  {
+   "name": "Office of the Prime Minister of The Bahamas: Cannabis Bahamas",
+   "url": "https://opm.gov.bs/cannabis-bahamas/"
+  },
+  {
+   "name": "MetaFlora News: State desk, Missouri picks GrowerIQ over Metrc",
+   "url": "https://news.metaflora.xyz/2026/12/18/state-desk-missouri-groweriq-seed-to-sale-contract-replaces-metrc-kentucky-30-dispensaries/"
+  }
+ ],
+ "visual": {
+  "motif": "seal",
+  "word": "METRC",
+  "sub": "SELECTED",
+  "big": "18 mo",
+  "label": "Bahamas' estimate to first licensed product"
+ },
+ "banner": {
+  "title": "Bahamas Picks Metrc Tracking",
+  "highlight": [
+   "Metrc"
+  ],
+  "sub": "Medical market would also open to qualified visitors",
+  "divider": "Tech desk",
+  "points": [
+   {
+    "icon": "chip",
+    "text": "Seed-to-sale tracking"
+   },
+   {
+    "icon": "globe",
+    "text": "Tourist reciprocity planned"
+   },
+   {
+    "icon": "doc",
+    "text": "June launch target slipped"
+   }
+  ],
+  "corner": [
+   "BAHAMAS",
+   "MEDICAL",
+   "TRACKING",
+   "TECH"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Track and trace",
+  "Medical cannabis",
+  "Bahamas",
+  "Licensing"
+ ],
+ "image_prompt": "Premium product still life: a small glass jar of green cannabis flower with a blank white barcode-style tag tied to it by string, beside a pink conch seashell on pale sand-coloured stone, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A jar of cannabis flower with a blank tag beside a pink conch shell",
+ "breaking": false
+}
