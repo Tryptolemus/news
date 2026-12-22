@@ -1,0 +1,104 @@
+{
+ "id": "cannabis-research-topical-cbd-cream-diabetic-neuropathy-trial-complutense-23-patients",
+ "rank": 6,
+ "cat": "Science",
+ "headline": "Cannabis research: CBD cream eased diabetic nerve pain in small trial",
+ "dek": "A 23-person placebo-controlled trial in Madrid found lower nerve pain scores after 30 days of CBD cream, but its registry entry lists other active ingredients.",
+ "key_points": [
+  "Patients using CBD creams scored an average of 16.51 points lower on a nerve pain scale than those on placebo after 30 days.",
+  "Only 23 people finished the trial, and the confidence interval ran from about 6 to 27 points.",
+  "The registry says one CBD cream also contained urea, arnica and menthol, so the effect cannot be pinned on CBD alone.",
+  "Evidence level: early. The authors call the study preliminary and ask for larger trials."
+ ],
+ "body": [
+  "A cream containing cannabidiol (CBD) reduced nerve pain in people with diabetes compared with a placebo cream, according to a randomised trial from Complutense University of Madrid published online on 21 December 2026 in Clinical Therapeutics. The study is small, with 23 people completing it, and lasted 30 days.",
+  "The result is encouraging for a condition that is hard to treat. It is also less clear-cut than it first appears. The trial's public registry entry describes the creams differently from the published abstract, and that difference affects how much of the benefit can be credited to CBD.",
+  "## What the researchers did",
+  "The team, from the university's Diabetic Foot Unit, recruited adults with diabetic foot disease and diabetic peripheral neuropathy, the nerve damage that causes burning, stabbing or numb feet. Participants were split at random into three equal groups and applied a cream once a day for 30 days.",
+  "According to the abstract, one group used a CBD formulation, one used CBD with 10% urea, a common skin softener, and one used a matching cream without active ingredients. The trial was triple-blind: the registry says patients, investigators and the people assessing results did not know who had which cream.",
+  "## What they found",
+  "The main measure was the total score on the Neuropathic Pain Scale at the end of the month, adjusted for where each person started. Those on CBD creams scored 16.51 points lower than those on placebo. The 95% confidence interval ran from 5.83 to 27.18 points, with a P value of 0.004.",
+  "In plain terms, chance alone is an unlikely explanation, but the true size of the effect could be modest or large. With roughly eight people in each group, a few strong responders could move the average a long way.",
+  "The cream with CBD and urea also improved skin quality, by 4.97 points on a separate questionnaire. Researchers reported high adherence and no side effects linked to the treatment. Results for individual pain types, such as burning or sharp pain, were exploratory.",
+  "> The cream beat placebo. Whether the CBD in it did the work is a question this trial was not built to answer.",
+  "## The question of what was in the cream",
+  "The trial's entry on ClinicalTrials.gov, NCT07162454, lists the groups differently. It describes the first as a complete formula with CBD, 10% urea, arnica and menthol, and the second as CBD with 10% urea. On that description, no group received CBD on its own, and both active creams contained urea.",
+  "Menthol matters because it creates a cooling feeling on the skin and is widely used in pain-relief rubs. If it was present in one group, it could account for some of the relief, and its feel or smell could have hinted to patients that they were not on placebo. The abstract does not mention menthol or arnica. The full paper may explain the difference; we had access only to the abstract and the registry record.",
+  "The timing of the registration is also worth noting. The study ran from November 2024 to June 2025, and the record was first submitted on 1 September 2025, after it had finished. Registering in advance is the standard way to show that the main outcome was not chosen after seeing the data. The authors say no full protocol was published separately.",
+  "## How it fits with earlier work",
+  "This is not the first positive result. A 2020 trial in Current Pharmaceutical Biotechnology tested CBD oil on the skin of 29 people with peripheral neuropathy in the legs and feet. After four weeks, the CBD group reported less intense pain, sharp pain, and cold and itchy sensations than the placebo group, and no adverse events were reported.",
+  "Together, the two trials enrolled just over 50 people. They point the same way, use the same pain scale and suggest that skin application is well tolerated over about a month. They do not show how long relief lasts, which dose works, or how CBD creams compare with established treatments.",
+  "## Funding and conflicts",
+  "The authors declared no competing interests. The creams were supplied by Laboratorios Herbitas without payment to the researchers, and the paper says the company had no part in the design, analysis or writing.",
+  "## What it means",
+  "For patients, this is early evidence and not a reason to change treatment without a doctor, particularly because foot problems in diabetes can become serious. For companies, a single month-long trial of 23 people will not support a medical claim. It does strengthen the case for a larger study that tests CBD alone against the same cream base.",
+  "## What to watch",
+  "The key next step is a bigger trial, registered before it starts, with a CBD-only arm, a published dose and follow-up beyond 30 days. The full text should also clarify which ingredients each group received. Until then, the finding is best read as a promising signal from a small study."
+ ],
+ "sources": [
+  {
+   "name": "Clinical Therapeutics: Tejeda-Ramírez et al., 2026 (DOI)",
+   "url": "https://doi.org/10.1016/j.clinthera.2026.11.013"
+  },
+  {
+   "name": "PubMed 43223819: abstract and disclosures",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223819/"
+  },
+  {
+   "name": "ClinicalTrials.gov: NCT07162454",
+   "url": "https://clinicaltrials.gov/study/NCT07162454"
+  },
+  {
+   "name": "PubMed 31793418: Xu et al., 2020 topical CBD oil trial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31793418/"
+  },
+  {
+   "name": "The Marijuana Herald: Topical CBD and diabetic nerve pain",
+   "url": "https://themarijuanaherald.com/2026/12/clinical-trial-topical-cbd-pain-diabetes/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "-16.5",
+  "label": "points on nerve pain score vs placebo cream"
+ },
+ "banner": {
+  "title": "CBD Cream Eased Nerve Pain",
+  "highlight": [
+   "CBD Cream"
+  ],
+  "sub": "Small Madrid trial in diabetic neuropathy, 23 patients",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "Triple-blind, 30 days"
+   },
+   {
+    "icon": "chart",
+    "text": "16.5 points below placebo"
+   },
+   {
+    "icon": "doc",
+    "text": "Larger trials needed"
+   }
+  ],
+  "corner": [
+   "CBD",
+   "PAIN",
+   "DIABETES",
+   "RESEARCH"
+  ]
+ },
+ "tags": [
+  "CBD",
+  "Pain",
+  "Research",
+  "Medical cannabis"
+ ],
+ "image_prompt": "Premium product still life: an open white cosmetic jar of smooth pale cream with a small glass spatula beside a green hemp leaf and a glass laboratory beaker on a dark slate surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "An open jar of pale cream beside a hemp leaf and a laboratory beaker",
+ "edition": "2026-12-22-pm",
+ "published": "2026-12-22T18:10:44+02:00",
+ "breaking": false
+}
