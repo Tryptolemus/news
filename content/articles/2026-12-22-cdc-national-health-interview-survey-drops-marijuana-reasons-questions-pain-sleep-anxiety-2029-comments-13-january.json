@@ -1,0 +1,103 @@
+{
+ "id": "cdc-national-health-interview-survey-drops-marijuana-reasons-questions-pain-sleep-anxiety-2029-comments-13-january",
+ "edition": "2026-12-22-am",
+ "published": "2026-12-22T08:12:00+02:00",
+ "rank": 6,
+ "cat": "Science",
+ "headline": "CDC to cut survey questions on why Americans use marijuana",
+ "dek": "The CDC plans one medical-or-recreational question in its National Health Interview Survey, not a list of reasons; comments close on 13 January 2027.",
+ "key_points": [
+  "The CDC plans to drop proposed National Health Interview Survey questions on using marijuana for pain, nausea, anxiety and sleep, The Marijuana Herald reported from a filing dated 18 December 2026.",
+  "One question would replace them, asking whether use is medical, recreational or both.",
+  "The redesigned survey has slipped from 2028 to 2029, and the first draft drew 3,748 public comments.",
+  "The public can comment until 13 January 2027 through the White House budget office's review."
+ ],
+ "body": [
+  "One of the largest health surveys in the United States is set to start asking about marijuana, but it will ask much less than first planned. The Centers for Disease Control and Prevention intends to remove proposed questions about whether people use marijuana for pain, nausea, anxiety, sleep and other specific reasons from its redesigned National Health Interview Survey, The Marijuana Herald reported on 21 December 2026.",
+  "In their place would be a single question: is your use medical, recreational or nonmedical, or both? The change appears in the agency's response to public comments, which the Herald says was submitted to the White House Office of Management and Budget on 18 December. We could not open that file ourselves and rely on the Herald's account of it. The Federal Register notices behind the redesign, which we did read, confirm that the draft questionnaires are being changed.",
+  "## What was going to be asked",
+  "The first draft, published in August, would have asked adults how often they use marijuana and then why. Respondents could have picked several reasons: enjoyment, pain, nausea, sleep, anxiety, stress or other mental health needs, or another medical purpose. That would have shown how far medical and recreational use overlap in the same person.",
+  "Three other edits are planned, according to the Herald. The frequency question loses its 'most days' option, leaving every day, some days or not at all, in line with changes to the cigarette and vaping questions. The wording will use both 'marijuana' and 'cannabis', where the draft used only the first. The original version also excluded products that contain only CBD.",
+  "The agency's stated reasons are public feedback and a shorter questionnaire. Some commenters had asked for less detail on why people use marijuana.",
+  "## Why this survey matters",
+  "The National Health Interview Survey has run continuously since 1957. It interviews a nationally representative sample of households, and the CDC calls it a major source of general statistics on the nation's health. Researchers and agencies use it to track smoking, diabetes, insurance cover and access to care.",
+  "Its value for cannabis lies in the combination. The same people who answer the marijuana question also report their illnesses, their insurance and their use of care. Linking use for sleep or pain with those answers would have given researchers a national picture that state patient registries cannot, because registries count only people who enrol and only the conditions a state recognises.",
+  "> A survey that asks whether use is medical, but not what for, can count patients. It cannot say what they are treating.",
+  "## What the shorter version can still do",
+  "The single question is not worthless. It would produce a regular national estimate of how many adults say they use marijuana medically, whether or not they hold a state card, and how that group differs in health and age from people who use it only for pleasure. The 'both' answer would put a number on dual use, which the industry often asserts and rarely measures.",
+  "What it cannot do is separate a person managing chronic pain from one trying to sleep. That gap matters now because federal policy is moving on the medical side: state-licensed medical marijuana went into Schedule III in April 2026, and questions about which conditions it helps are central to the arguments over what comes next.",
+  "Self-reports have limits either way. People decide for themselves what counts as medical, and surveys of this type show association, not whether marijuana improved or worsened anyone's condition.",
+  "## A slower timetable",
+  "The redesign has also been pushed back. The CDC's 20 August notice set 2028 as the start date. Its 14 December notice moved that to 2029, with testing beforehand; the Herald reports that a parallel study is planned for 2028. The change is tied to a broader shift: most households would first be invited to answer online or on paper, with Census Bureau field staff following up in person with some who do not respond.",
+  "Shorter questionnaires suit that approach, since there is no interviewer to keep a respondent going. The agency received 3,748 comments on its first proposal, which covered the whole survey and not only marijuana. It has not published revised questionnaires, and says content may change again after testing.",
+  "## What to watch",
+  "Comments on the current proposal are open for 30 days from 14 December, to 13 January 2027, through the federal review site reginfo.gov. Watch whether researchers ask for the reasons question to be restored or moved to a rotating module, which the survey already uses for topics such as chronic pain and sleep. After that, the next document that matters is the revised adult questionnaire, which will show the final wording."
+ ],
+ "sources": [
+  {
+   "name": "Federal Register: CDC notice on the National Health Interview Survey, 14 December 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25388.htm"
+  },
+  {
+   "name": "Federal Register: CDC proposed data collection, National Health Interview Survey, 20 August 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/html/2026-17040.htm"
+  },
+  {
+   "name": "The Marijuana Herald: CDC plans to drop proposed questions about marijuana use for pain, anxiety, nausea and sleep",
+   "url": "https://themarijuanaherald.com/2026/12/cdc-plans-to-drop-proposed-questions-about-marijuana-use-for-pain-anxiety-nausea-and-sleep-from-major-national-health-survey/"
+  },
+  {
+   "name": "The Marijuana Herald: CDC moves forward with plans to add marijuana questions to major national health survey",
+   "url": "https://themarijuanaherald.com/2026/12/cdc-moves-forward-with-plans-to-add-marijuana-questions-to-major-national-health-survey-submits-proposal-for-white-house-review/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "1",
+  "label": "question to replace the list of reasons for use"
+ },
+ "banner": {
+  "title": "CDC Trims Marijuana Questions",
+  "highlight": [
+   "Trims"
+  ],
+  "sub": "National survey would not ask about pain, sleep or anxiety",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "doc",
+    "text": "One question on reasons"
+   },
+   {
+    "icon": "flask",
+    "text": "Redesign now due in 2029"
+   },
+   {
+    "icon": "megaphone",
+    "text": "Comments to 13 January"
+   }
+  ],
+  "corner": [
+   "CDC",
+   "SURVEY",
+   "HEALTH",
+   "DATA"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-13",
+   "text": "Comment period closes on the CDC's National Health Interview Survey redesign"
+  }
+ ],
+ "tags": [
+  "Research",
+  "Medical cannabis",
+  "Pain",
+  "Sleep",
+  "Mental health"
+ ],
+ "image_prompt": "Premium product still life: a plain clipboard with a blank sheet and a pencil snapped in two resting on it, beside a small sprig of cannabis leaf on a pale grey clinical surface, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A clipboard with a blank sheet, a broken pencil and a cannabis leaf",
+ "breaking": false
+}

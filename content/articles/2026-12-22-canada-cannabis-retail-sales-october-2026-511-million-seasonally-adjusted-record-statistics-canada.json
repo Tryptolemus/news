@@ -1,0 +1,124 @@
+{
+ "id": "canada-cannabis-retail-sales-october-2026-511-million-seasonally-adjusted-record-statistics-canada",
+ "edition": "2026-12-22-am",
+ "published": "2026-12-22T08:12:00+02:00",
+ "rank": 4,
+ "cat": "Markets",
+ "headline": "Canada cannabis sales hit C$511M in October, adjusted record",
+ "dek": "Statistics Canada data show cannabis store sales up 14% on October 2025, but a British Columbia strike flatters the figure; without BC the rise is about 4%.",
+ "key_points": [
+  "Canadian cannabis stores sold C$511.0 million in October 2026, up 3.8% from September and 14.0% from October 2025, Statistics Canada data show.",
+  "Adjusted for seasonal patterns, sales reached C$504.2 million, the first month above C$500 million since June and a new high.",
+  "British Columbia's sales collapsed in October 2025 during a public-sector strike; leaving the province out, MetaFlora calculates national growth of 4.2%.",
+  "Sales for the first ten months total C$4.93 billion, up 6.4%, putting 2026 on course for roughly C$5.9 billion."
+ ],
+ "body": [
+  "Canada's legal cannabis stores took C$511.0 million in October 2026, according to Statistics Canada's monthly retail data, released on 18 December. That is 3.8% more than in September and 14.0% more than in October 2025, the fastest annual growth of any month this year.",
+  "The seasonally adjusted figure, which strips out the effect of holidays and the calendar, was C$504.2 million. It passes the previous high of C$500.4 million set in June. The result came in a weak month for shops in general: total Canadian retail sales fell 1.0% in October to C$74.4 billion, with declines in nine of ten provinces.",
+  "## Why 14% overstates it",
+  "The comparison month was abnormal. In October 2025 a public-sector strike in British Columbia disrupted cannabis distribution, The Marijuana Herald noted, and the province's store sales fell to C$31.3 million. In October 2026 they were C$76.6 million, an increase of 145% that says more about last year than this one. The disruption was short: the province was back to C$78.2 million by November 2025, so the easy comparison disappears from next month's data.",
+  "MetaFlora took British Columbia out of both months using Statistics Canada's table. Sales in the rest of the country rose from C$417.1 million to C$434.4 million, or 4.2%. That is a fairer guide to how fast demand is growing, and it sits below the 6.4% gain for the year to date.",
+  "> Take out one province's strike and Canada's 14% growth month becomes a 4% growth month.",
+  "## Province by province",
+  "Ontario remains the anchor. Its stores sold C$197.5 million, 38.7% of the national total, up 5.3% on the year and 3.8% on the month. Toronto alone accounted for C$71.1 million.",
+  "Quebec, where a provincial monopoly runs every store, sold C$75.2 million in the Statistics Canada table we downloaded on 22 December, up 6.8% on the year and 13.2% on September. British Columbia slipped 1.5% from September. Manitoba sold C$23.8 million, Nova Scotia C$13.9 million, Newfoundland and Labrador C$10.3 million and New Brunswick C$9.2 million.",
+  "Two of the more important markets are missing. Statistics Canada suppressed the totals for Alberta and Saskatchewan in both September and October. It did publish the two big Alberta cities: Edmonton sold C$26.4 million and Calgary C$22.4 million. Alberta as a whole sold C$86.1 million in October 2025, when it was the country's second-largest market.",
+  "## Where 2026 will finish",
+  "The first ten months add up to C$4.93 billion, compared with C$4.63 billion a year earlier. The 2025 total was C$5.62 billion, so 2026 needs only about C$690 million more to beat it, less than two ordinary months.",
+  "If November and December merely match last year, the year ends near C$5.92 billion, a rise of about 5%. If they grow at the year-to-date pace, the total comes to about C$5.98 billion. Reaching C$6 billion would take a holiday season stronger than the trend. These are MetaFlora's calculations, not forecasts from the statistics agency.",
+  "The summer plateau is worth noting too. Unadjusted sales were between C$510 million and C$517 million every month from May to August, then dipped in September. On the adjusted series, every month since April has been between C$490 million and C$505 million. Growth continues, but in small steps.",
+  "## What the numbers mean for producers",
+  "Store sales measure what shoppers pay, not what growers earn. Wholesale prices, provincial mark-ups and the federal excise duty all sit between the till and the producer, so a record month at retail does not translate directly into producer revenue. The figures also cover only businesses classed as cannabis retailers.",
+  "The separate medical channel is shrinking. As we reported on 20 December, clients registered to buy medical cannabis from licensed sellers fell 5.3% in the year to June, to 151,835. With slow growth at home, large producers have looked for expansion through exports and mergers. Shareholders of Organigram and Aurora Cannabis vote on their combination on 23 December, a deal built in large part on medical sales abroad.",
+  "## What to watch",
+  "Statistics Canada's November figures are due in January 2027 and will be the first clean test, because British Columbia's sales had largely recovered by then a year earlier. Watch whether the adjusted figure holds above C$500 million, whether Alberta's numbers return, and whether revisions change the October record: September's total has already been revised once."
+ ],
+ "sources": [
+  {
+   "name": "Statistics Canada: Table 20-10-0056, monthly retail trade sales by province and territory (cannabis retailers)",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010005601"
+  },
+  {
+   "name": "Statistics Canada, The Daily: Retail trade, October 2026",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm"
+  },
+  {
+   "name": "The Marijuana Herald: Canada's legal marijuana sales reach CA$511 million in October",
+   "url": "https://themarijuanaherald.com/2026/12/canadas-legal-marijuana-sales-reach-ca511-million-in-october-bringing-2026-total-to-nearly-ca5-billion/"
+  },
+  {
+   "name": "New Cannabis Ventures: Canadian cannabis sales sank in October 2025 due to BC",
+   "url": "https://www.newcannabisventures.com/canadian-cannabis-sales-sank-in-october-due-to-bc/"
+  },
+  {
+   "name": "MetaFlora News: Canada medical cannabis clients fall to 151,835",
+   "url": "https://news.metaflora.xyz/2026/12/20/canada-medical-cannabis-registrations-151835-june-2026-home-grow-16-8-grams-health-canada/"
+  },
+  {
+   "name": "MetaFlora News: Cannabis week ahead, Organigram and Aurora vote on 23 December",
+   "url": "https://news.metaflora.xyz/2026/12/20/cannabis-week-ahead-21-december-organigram-aurora-vote-23-december-year-end-deadlines/"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "C$511M",
+  "label": "Canadian cannabis store sales, October 2026",
+  "vals": [
+   0.55,
+   0.3,
+   0.42,
+   0.68,
+   0.88,
+   0.95,
+   0.94,
+   0.95,
+   0.7,
+   0.9
+  ]
+ },
+ "banner": {
+  "title": "Canada Sales Hit C$511M",
+  "highlight": [
+   "C$511M"
+  ],
+  "sub": "Adjusted record in October, helped by a weak 2025 base",
+  "divider": "Markets desk",
+  "points": [
+   {
+    "icon": "chart",
+    "text": "Up 14% on the year"
+   },
+   {
+    "icon": "pin",
+    "text": "4.2% excluding BC"
+   },
+   {
+    "icon": "coin",
+    "text": "C$4.93B in ten months"
+   }
+  ],
+  "corner": [
+   "CANADA",
+   "RETAIL",
+   "ONTARIO",
+   "DATA"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2026-12-23",
+   "text": "Organigram and Aurora shareholders vote on their merger"
+  }
+ ],
+ "tags": [
+  "Canada",
+  "Market data",
+  "Ontario",
+  "Quebec",
+  "Organigram",
+  "Aurora Cannabis"
+ ],
+ "image_prompt": "Premium product still life: a glass jar of cannabis flower with a red maple leaf resting against it beside a rising row of three stacks of silver coins on dark slate, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A jar of cannabis flower with a red maple leaf beside three rising stacks of coins",
+ "breaking": false
+}
