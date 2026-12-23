@@ -1,0 +1,102 @@
+{
+ "id": "maine-medical-cannabis-advisories-december-2026-brigid-farm-strawberry-candy-grove-cannabis-mold-myclobutanil",
+ "cat": "States",
+ "headline": "Maine warns medical cannabis patients twice in five days",
+ "dek": "State tests found yeast and mold in Brigid Farm flower and bacteria, mold and a pesticide in Grove Cannabis products. Maine cannot order a recall of either.",
+ "key_points": [
+  "Maine's Office of Cannabis Policy issued a patient advisory on 22 December 2026 for Brigid Farm's Strawberry Candy flower, sold in South Portland and Saco.",
+  "Two samples contained 46,000 and 47,000 colony-forming units of yeast and mold per gram; the adult-use limit is 10,000.",
+  "An advisory on 17 December covered six products from Grove Cannabis Co., including free pre-rolls with a pesticide at six times the limit.",
+  "The state can warn patients but has no power to recall medical cannabis, which is not subject to the testing rules that apply to adult-use products."
+ ],
+ "body": [
+  "Maine's cannabis regulator has warned medical patients about contaminated products twice in less than a week. On 22 December 2026 the Office of Cannabis Policy issued an advisory for a flower strain called Strawberry Candy, made by Brigid Farm. Five days earlier it had flagged several products from Grove Cannabis Co.",
+  "Both cases started the same way: a patient reported feeling ill after using the product. That is how problems tend to surface in Maine's medical market, because the state does not require medical cannabis to pass the safety tests that adult-use products must.",
+  "## Brigid Farm: one strain, two samples",
+  "The office said it received a complaint in December about an adverse reaction to flower bought at House of Hash, a Brigid Farm shop in South Portland. The same flower was sold at the company's second shop, The Farm Stand in Saco.",
+  "Inspectors tested product from the store and what was left of the patient's own purchase. The results were nearly identical: 46,000 and 47,000 colony-forming units of yeast and mold per gram. Maine's adult-use programme fails a product above 10,000, so both samples were more than four and a half times over that line.",
+  "The match between the two samples is telling. It suggests that the contamination was present in the product on the shelf and did not develop only after the patient took it home. The Bangor Daily News reported that the company is willing to destroy the affected products, according to the regulator.",
+  "## Grove Cannabis: a longer list",
+  "The 17 December advisory was broader. A complaint in late November about a Durban Poison pre-roll bought in Bath led the office to test more items from Grove Cannabis Co. Two flower strains, Blueberry and Icy Mac, and four types of 1.2-gram pre-rolls exceeded adult-use limits for bacteria, yeast or mold.",
+  "Some results were only slightly over. Blueberry flower had 12,000 units of yeast and mold per gram against the limit of 10,000. Others were far beyond it. Icy Mac contained 21,000 units per gram of Enterobacteriaceae, a family of bacteria, where the limit is 1,000.",
+  "The worst mix was in pre-rolls given away free with purchases at the South Berwick store. They had 60,000 units of yeast and mold per gram, six times the limit, and 1,230 parts per billion of myclobutanil, a fungicide often sold as Eagle 20. The adult-use limit is 200.",
+  "> Every contaminant in these reports is one that routine batch testing is designed to catch. In Maine's medical market, a sick patient did the job instead.",
+  "## Why there is no recall",
+  "In the adult-use market, Maine can order products off the shelves. In the medical programme it cannot. The office's only public tool is an advisory that names the product and shows the packaging, and leaves the rest to patients and the company.",
+  "The comparison to adult-use limits in the advisories is therefore just that, a comparison. The products did not break a medical testing standard, because there is none to break. A bill to create testing and tracking rules for medical cannabis failed in the Legislature earlier this year, the Bangor Daily News reported. The paper also noted two studies in 2023 which found that nearly half of the medical cannabis examined failed tests for yeast, mold or pesticides.",
+  "The advisories are adding up. In October the office issued one covering two flower strains and four pre-roll strains from The B Maine, a producer in Lebanon, after a complaint about its growing facility. That makes three producers in about three months.",
+  "## What the state tells patients",
+  "The office says inhaling cannabis with unsafe levels of yeast and mold can lead to sinus problems, allergies, headaches, dizziness or fatigue. For the bacteria found in the Grove products it adds flu-like symptoms, and for pesticides, breathing irritation and neurological effects. Patients with symptoms are told to contact a healthcare provider, or 911 in an emergency.",
+  "## What it means for operators",
+  "For medical growers and shops, voluntary testing is becoming a commercial question. Three public warnings with photographs of the packaging are costly for a brand, and a certificate for each batch is one of the few ways to stand apart. The free pre-rolls carry a separate lesson: a giveaway reaches patients under the same name as everything else in the store.",
+  "For adult-use licensees, the cases strengthen an argument they already make, that two sets of safety rules in one state are hard to defend. Medical caregivers have answered that mandatory testing would be too expensive for small growers.",
+  "## What to watch",
+  "Watch for a new attempt at a testing and recall law in the coming legislative session, now with three recent cases to cite. The office may also publish more advisories if its follow-up tests find problems in other products from the same companies."
+ ],
+ "sources": [
+  {
+   "name": "Maine Office of Cannabis Policy: Brigid Farm advisory, 22 December 2026",
+   "url": "https://www.maine.gov/dafs/ocp/recalls/brigid-farm-12-2026"
+  },
+  {
+   "name": "Maine Office of Cannabis Policy: Grove Cannabis advisory, 17 December 2026",
+   "url": "https://www.maine.gov/dafs/ocp/recalls/grove-cannabis-12-2026"
+  },
+  {
+   "name": "Maine Office of Cannabis Policy: The B Maine advisory, October 2026",
+   "url": "https://www.maine.gov/dafs/ocp/recalls/the-b-maine-10-2026"
+  },
+  {
+   "name": "Bangor Daily News: Maine warns patients about medical strain",
+   "url": "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/"
+  }
+ ],
+ "visual": {
+  "motif": "calendar",
+  "big": "47,000",
+  "label": "yeast and mold count per gram; limit is 10,000",
+  "mon": "DEC",
+  "day": "22"
+ },
+ "banner": {
+  "title": "Maine Flags Moldy Cannabis",
+  "highlight": [
+   "MOLDY"
+  ],
+  "sub": "Two medical advisories in five days",
+  "divider": "Product safety",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "Over 4x the adult-use limit"
+   },
+   {
+    "icon": "shield",
+    "text": "No recall power"
+   },
+   {
+    "icon": "drop",
+    "text": "Pesticide in free pre-rolls"
+   }
+  ],
+  "corner": [
+   "MAINE",
+   "MEDICAL",
+   "TESTING",
+   "SAFETY"
+  ]
+ },
+ "tags": [
+  "Maine",
+  "Product safety",
+  "Testing",
+  "Medical cannabis",
+  "Pesticides"
+ ],
+ "image_prompt": "A glass laboratory petri dish with pale fuzzy mold spots beside a single dried cannabis bud and a small pine cone, on a dark surface, premium product still life, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A petri dish with mold spots beside a dried cannabis bud and a small pine cone",
+ "edition": "2026-12-23-pm",
+ "rank": 7,
+ "published": "2026-12-23T18:12:28+02:00",
+ "breaking": false
+}

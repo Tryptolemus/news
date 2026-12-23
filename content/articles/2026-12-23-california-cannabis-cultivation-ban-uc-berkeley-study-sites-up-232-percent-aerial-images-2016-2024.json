@@ -1,0 +1,110 @@
+{
+ "id": "california-cannabis-cultivation-ban-uc-berkeley-study-sites-up-232-percent-aerial-images-2016-2024",
+ "cat": "Science",
+ "headline": "California study: cannabis sites grew 232% where growing was banned",
+ "dek": "UC Berkeley researchers mapped four growing regions from 2016 to 2024. Cultivated area rose under bans and permits alike, and most sites were not licensed.",
+ "key_points": [
+  "In one Northern California region that banned commercial cannabis, the number of growing sites rose 232% between 2016 and 2024, a study published on 22 December 2026 found.",
+  "In three regions that issued permits, sites rose 39% but the area under cultivation grew more, by 79% against 65% under the ban.",
+  "Only 14% to 16% of sites in the permitting regions were linked to licensed parcels.",
+  "The authors say one ban region is too few to prove that the ban caused the difference."
+ ],
+ "body": [
+  "Banning cannabis farms did not make them go away in one of Northern California's established growing regions. Between 2016 and 2024 the number of cultivation sites there rose by 232%, according to a study by two University of California, Berkeley researchers published on 22 December 2026 in the International Journal of Drug Policy.",
+  "Allowing farms did not bring most growers into the legal system either. In three other regions with permit programmes, only about one detected site in seven was tied to a licensed parcel. The findings test both halves of California's bargain on local control, and neither half did what it was meant to do.",
+  "## How the study worked",
+  "California voters legalised adult-use cannabis in November 2016 through Proposition 64, which let each county decide whether to permit or ban commercial growing. Seth LaRosa and Van Butsic compared what happened next in four rural areas where cannabis farming was already well established.",
+  "They used images taken from above to map greenhouses and outdoor plots from 2016 to 2024, then checked them against state licence records. An earlier paper by Mr LaRosa, posted by the state's Department of Cannabis Control, describes the method for the years to 2022: computer-vision models trained to spot greenhouses and growing plots in federal aerial photographs with a resolution of 60 centimetres.",
+  "That paper also explains why the places are not named. The regions are labelled only A to D to protect privacy and safety. The one with the ban is described as an arid valley floor with rural subdivisions.",
+  "## Ban and permit, side by side",
+  "Under the ban, the count of growing sites rose 232% and the number of land parcels with cultivation rose 107%. In the permitting regions the increases were 39% and 5%. Measured that way, the ban area grew far faster.",
+  "Measured by land, the picture changes. The total area under cultivation rose 65% under the ban and 79% under permits. From those figures MetaFlora calculates that the average site in the ban region shrank by about half, while the average site in the permitting regions grew by almost 30%.",
+  "That fits a simple pattern: many more, smaller plots where growing is illegal, and fewer, larger ones where it is allowed. The study's summary does not test that explanation directly, so it should be read as our interpretation.",
+  "Production also moved under cover. Greenhouses went from 3% of the cultivated area to 66% under the ban, and from 11% to 28% under permits. Greenhouses allow more than one harvest a year, so output may have grown by more than the land figures suggest.",
+  "> The ban produced more farms, and the permits produced bigger ones. Neither produced a mostly licensed industry.",
+  "## The licence gap",
+  "The figure that matters most to legal operators is the licensed share. In the permitting regions, 14% to 16% of sites and 13% to 16% of the growing area were associated with licensed parcels in 2022 and 2024, and there was little change between the two years.",
+  "Turned around, at least 84% of the detected sites in places with a legal route were not linked to a licence. Not all of those are necessarily breaking the law, since California allows limited personal growing and imaging can misread a site. But the scale points to a large volume of cannabis that carries none of the testing, tax and compliance costs that licensed farms pay.",
+  "## What the study cannot say",
+  "The authors are careful about cause. There is only one ban region in the sample, so any local factor, from land prices to policing, could explain part of the difference. They state that the patterns describe outcomes and do not isolate the effect of either ordinance.",
+  "The four areas were also picked because they were established production centres. They are not typical of California as a whole. The earlier paper put the accuracy of its site classification at 78%, so individual counts carry some error, though the direction of change is large. We read the published summary of the new study and the full earlier paper, not the full text of the new one.",
+  "## Why it matters now",
+  "Counties, and other states, are still deciding whether to allow commercial cannabis. The study suggests that a ban on paper can leave a county with more growing sites and no licence revenue. It also warns places that choose permits: if getting and keeping a licence costs too much, most growers may stay outside.",
+  "The timing is awkward for California's legal farms. As we reported on 23 December, the DEA has not approved any of the state's medical cannabis applicants for federal registration, so even licensed growers have not gained the federal status that some competitors elsewhere are receiving.",
+  "## What to watch",
+  "The next useful evidence would be a larger sample with several ban counties, which could separate the effect of policy from local conditions. For operators, the number to follow is the licensed share. If it stays near 15%, changes to licence fees, permit rules and enforcement will matter more to legal farms than any growth in demand."
+ ],
+ "sources": [
+  {
+   "name": "International Journal of Drug Policy: LaRosa and Butsic, 2026 (DOI)",
+   "url": "https://doi.org/10.1016/j.drugpo.2026.105652"
+  },
+  {
+   "name": "PubMed: Legacy grows and local control",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227762/"
+  },
+  {
+   "name": "California Department of Cannabis Control: UC Berkeley remote sensing paper (PDF)",
+   "url": "https://cdn.cannabis.ca.gov/wp-content/uploads/sites/2/2026/02/2022-ucb-remote_sensing_cultivation.pdf"
+  },
+  {
+   "name": "MetaFlora News: DEA and California registrations",
+   "url": "https://news.metaflora.xyz/2026/12/23/dea-california-medical-cannabis-registration-no-approvals-dcc-update-717-applicants/"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "+232%",
+  "label": "more growing sites in a region with a ban",
+  "vals": [
+   0.25,
+   0.33,
+   0.45,
+   0.55,
+   0.68,
+   0.8,
+   0.95
+  ]
+ },
+ "banner": {
+  "title": "Banned, Yet Farms Grew 232%",
+  "highlight": [
+   "232%"
+  ],
+  "sub": "UC Berkeley maps California's cannabis regions",
+  "divider": "Research desk",
+  "points": [
+   {
+    "icon": "pin",
+    "text": "4 regions, 2016 to 2024"
+   },
+   {
+    "icon": "leaf",
+    "text": "+39% sites with permits"
+   },
+   {
+    "icon": "doc",
+    "text": "About 15% licensed"
+   }
+  ],
+  "corner": [
+   "CALIFORNIA",
+   "RESEARCH",
+   "FARMS",
+   "POLICY"
+  ]
+ },
+ "tags": [
+  "California",
+  "Cultivation",
+  "Research",
+  "Licensing",
+  "Illicit market"
+ ],
+ "image_prompt": "A small model greenhouse with a curved clear roof and green cannabis plants inside, standing on a patch of dry golden earth, on a dark surface, premium product still life, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A miniature greenhouse with cannabis plants inside on dry golden earth",
+ "edition": "2026-12-23-pm",
+ "rank": 5,
+ "published": "2026-12-23T18:12:28+02:00",
+ "breaking": false
+}

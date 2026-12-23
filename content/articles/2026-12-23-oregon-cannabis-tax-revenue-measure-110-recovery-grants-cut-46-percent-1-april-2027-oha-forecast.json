@@ -1,0 +1,126 @@
+{
+ "id": "oregon-cannabis-tax-revenue-measure-110-recovery-grants-cut-46-percent-1-april-2027-oha-forecast",
+ "cat": "States",
+ "headline": "Oregon to cut cannabis-funded recovery grants 46% from April 2027",
+ "dek": "Falling marijuana tax revenue is behind the cut. State forecasts show the drug treatment fund absorbs the entire shortfall, and no rebound is expected by 2035.",
+ "key_points": [
+  "Oregon will reduce grants to addiction recovery groups by 46% from 1 April 2027 because cannabis taxes are bringing in less than planned.",
+  "The state's December 2026 forecast puts retail marijuana tax at $279.3 million for 2025-27, about $40.7 million below the figure used at the close of the 2025 session.",
+  "Other recipients are protected, so the drug treatment fund takes the full loss: about 21% of its expected money.",
+  "Recovery groups want lawmakers to provide $80 million over two years."
+ ],
+ "body": [
+  "Oregon's falling cannabis prices are about to be felt far from the dispensary counter. The Oregon Health Authority told addiction and behavioural health providers on 30 November 2026 that their Measure 110 grants will be cut by 46% on 1 April 2027, the Portland Mercury reported on 23 December. The grants are paid mainly from the state's marijuana tax.",
+  "More than 200 organisations share the money, which pays for street outreach, peer support, recovery housing and other services that health insurance often does not cover. Some have already begun shrinking. MetaFlora checked the state's latest revenue forecast to see why the cut is so much larger than the fall in tax itself. The answer lies in how Oregon divides the money.",
+  "## The numbers behind the cut",
+  "The state's December 2026 forecast, dated 18 November, expects $279.3 million in retail marijuana tax for the two-year budget period from 2025 to 2027. That is about $40.7 million, or 13%, less than was assumed at the close of the 2025 legislative session.",
+  "The new forecast barely moved from the one in September, slipping by $1.1 million. The state's economists said collections came within 0.9% of their earlier projection. In other words, the bad news is not new. The recovery grants were built on something older: a June 2024 forecast that the health authority now says overestimated the available money by roughly 40%.",
+  "## Why recovery services take the whole loss",
+  "Under Measure 110, approved by voters in 2020, the first $11.25 million of cannabis tax each quarter, now adjusted for inflation, goes to a fixed list of recipients: schools, state police, cities, counties and other health programmes. Everything above that goes to the Drug Treatment and Recovery Services Fund.",
+  "For the current budget period, lawmakers fixed every share except that last one. So when revenue falls short, the recovery fund loses a dollar for every dollar missing. State tables show the fund now expects $151.6 million, down $40.7 million, which is a fall of about 21%. Schools still get $43.6 million, and state police $16.3 million, exactly as planned.",
+  "The 46% figure is steeper still. The likely reason is timing: grants were set too high from the start, and the correction has to be squeezed into the last part of the grant cycle. The health authority told the Mercury it chose one large cut over a series of smaller ones so that providers could plan.",
+  "> Oregon tied its recovery system to the most volatile slice of a volatile tax. When cannabis got cheaper, the people it was meant to help carried the whole risk.",
+  "## Cheap cannabis, thin taxes",
+  "Oregon taxes adult-use sales at 17% of the price, so revenue drops when prices do. The Oregon Journalism Project reported that average flower prices fell from $5.55 a gram in January 2021 to $3.33 by the end of 2025, a drop of 40%. Growers produce more than residents can use, and federal law stops them from selling the surplus in other states.",
+  "The gap had been covered with one-off money. In January the state's opioid settlement board put in $13 million, which reduced a 27% cut that was then projected. The health authority blamed excess supply for a $100 million shortfall over 18 months.",
+  "## What providers say",
+  "The director of 4D Recovery, a statewide group, told the Mercury that the cut equals about a quarter of its total budget. It may have to choose between street outreach and recovery housing in Multnomah County. Painted Horse Recovery in Portland, which serves Native American people, has parted with five employees and expects to help about 200 fewer people.",
+  "Oregon Recovers, a coalition of providers, is asking the Legislature for $80 million over two years to stabilise programmes and wants a funding source less exposed to the cannabis market. It has no commitment so far.",
+  "## A warning for other states",
+  "Oregon is not alone in spending cannabis tax on public services, as we showed in our 28 November look at where the money goes in each state. Its experience offers two lessons. A tax based on price will shrink as a market matures, even when people buy just as much. And a programme that receives only what is left over will swing far more than the tax does.",
+  "Operators have a stake in this too. When budgets miss, legislatures look for new money, and cannabis is an easy target. In Oregon one change is already scheduled: medical cannabis, now untaxed, is due to be taxed from 1 January 2028 unless lawmakers extend the exemption. The forecast counts on about $9.1 million from it in 2027-29.",
+  "## What to watch",
+  "The cut takes effect on 1 April 2027 unless lawmakers step in during the coming session. Further out, the forecast offers little relief. It shows the recovery fund at $139.0 million in 2027-29 and sliding to $121.7 million by 2033-35, with retail tax revenue flat at about $262 million to $264 million per budget period. The larger swing would come from a federal change that let Oregon growers sell across state lines."
+ ],
+ "sources": [
+  {
+   "name": "Oregon Office of Economic Analysis: December 2026 revenue forecast (PDF)",
+   "url": "https://www.oregon.gov/das/oea/Documents/OEA-Forecast-1226.pdf"
+  },
+  {
+   "name": "Portland Mercury: Oregon recovery services hang in the balance",
+   "url": "https://www.portlandmercury.com/news/as-cannabis-revenue-plummets-oregons-long-term-recovery-services-hang-in-the-balance/"
+  },
+  {
+   "name": "KLCC: Oregon addiction recovery centers face 46% cut",
+   "url": "https://www.klcc.org/podcast/oregon-on-the-record/2026-12-21/oregon-addiction-recovery-centers-face-46-cut-as-measure-110-funding-drops"
+  },
+  {
+   "name": "Oregon Health Authority: $13 million for recovery networks",
+   "url": "https://www.oregon.gov/oha/ERD/Pages/The-Opioid-Settlement-Board-allocates-13-million-for-Oregons-Behavioral-Health-Resource-Networks-1.20.2026.aspx"
+  },
+  {
+   "name": "Oregon Journalism Project: crashing pot prices",
+   "url": "https://www.oregonjournalismproject.org/charts/oregons-crashing-pot-prices-put-drug-treatment-at-risk/"
+  },
+  {
+   "name": "MetaFlora News: where US cannabis tax revenue goes",
+   "url": "https://news.metaflora.xyz/2026/11/28/us-cannabis-tax-revenue-30-billion-where-it-goes-state-by-state/"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "-46%",
+  "label": "cut to Measure 110 recovery grants",
+  "vals": [
+   0.95,
+   0.9,
+   0.8,
+   0.72,
+   0.62,
+   0.55,
+   0.48,
+   0.42
+  ]
+ },
+ "banner": {
+  "title": "Oregon Cuts Recovery Grants",
+  "highlight": [
+   "OREGON"
+  ],
+  "sub": "Cannabis tax shortfall hits addiction services",
+  "divider": "States desk",
+  "points": [
+   {
+    "icon": "chart",
+    "text": "46% cut from 1 April"
+   },
+   {
+    "icon": "coin",
+    "text": "$40.7M below plan"
+   },
+   {
+    "icon": "doc",
+    "text": "$80M sought from state"
+   }
+  ],
+  "corner": [
+   "OREGON",
+   "TAX",
+   "RECOVERY",
+   "BUDGET"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-04-01",
+   "text": "Oregon's 46% cut to Measure 110 recovery grants takes effect"
+  },
+  {
+   "date": "2028-01-01",
+   "text": "Oregon medical cannabis becomes taxable unless the exemption is extended"
+  }
+ ],
+ "tags": [
+  "Oregon",
+  "Excise tax",
+  "Market data",
+  "Mental health"
+ ],
+ "image_prompt": "A tall glass jar almost empty with a few green cannabis buds at the bottom, beside a short stack of coins and a small green fir branch, on a dark surface, premium product still life, soft studio light, faint violet edge light, subject in the right half, darker space on the left, no text, no logos, no people",
+ "image_alt": "A nearly empty jar of cannabis buds beside a short stack of coins and a fir branch",
+ "edition": "2026-12-23-pm",
+ "rank": 4,
+ "published": "2026-12-23T18:12:28+02:00",
+ "breaking": false
+}
