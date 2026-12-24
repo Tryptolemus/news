@@ -1,0 +1,100 @@
+{
+  "id": "hawaii-supreme-court-thedford-field-sobriety-tests-marijuana-impairment-inadmissible",
+  "edition": "2026-12-24-am",
+  "published": "2026-12-24T06:09:50+02:00",
+  "breaking": false,
+  "rank": 2,
+  "cat": "Policy",
+  "headline": "Hawaii Supreme Court bars field sobriety tests in marijuana cases",
+  "dek": "A 3-2 ruling on 22 December 2026 says roadside tests were validated for alcohol only and cannot prove marijuana impairment or justify an arrest.",
+  "key_points": [
+    "Hawaii's Supreme Court ruled 3-2 on 22 December 2026 that standardized field sobriety tests are inadmissible as evidence of marijuana impairment.",
+    "The ruling also covers drug recognition protocol tests, and bars police from using either to establish probable cause for a marijuana-impaired driving arrest.",
+    "The majority leaned on a 2023 clinical trial in which trained officers judged 49.2% of people given a placebo to be impaired.",
+    "Alcohol cases are unaffected, and officers may still testify about driving, odor, speech and other natural observations."
+  ],
+  "body": [
+    "Police in Hawaii can no longer use standard roadside sobriety tests to show that a driver was impaired by marijuana. In a 3-2 decision issued on 22 December 2026, the state's Supreme Court held that the tests were built and validated for alcohol, that no study has done the same for marijuana, and that courts should not pretend otherwise.",
+    "The ruling in Thedford v. Administrative Director of the Courts goes further than excluding the tests from trial. Officers may not rely on them to justify a marijuana-related arrest in the first place. The majority acknowledged the dissent's point that no other jurisdiction has shut out this evidence across the board in marijuana cases.",
+    "## The stop that started it",
+    "Honolulu police stopped Marvin Thedford's van because its safety inspection sticker had expired. Officers reported no erratic driving. They did report a strong smell of burnt marijuana, bloodshot eyes and a circular sway as he stepped out.",
+    "A preliminary breath test showed no alcohol at all. Mr Thedford agreed to the roadside exercises, and a certified drug recognition officer concluded that he showed signs of impairment throughout. He was arrested, declined further testing at the station, and lost his license for two years. A hearing officer, a district court and an appeals court all upheld the revocation before the Supreme Court reversed it.",
+    "## Why the court rejected the tests",
+    "The familiar battery has three parts: following a moving object with the eyes, walking heel to toe and turning, and standing on one leg. The National Highway Traffic Safety Administration supported it with six studies between 1977 and 1998. Every one of them involved alcohol, Justice Todd Eddins wrote for the majority.",
+    "The court also cited the agency's own 2017 report to Congress, which said there were no evidence-based methods at the time for detecting marijuana-impaired driving. It noted that marijuana does not even cause the eye movement that one of the three tests is designed to catch.",
+    "The most striking evidence came from a randomized trial published in JAMA Psychiatry in 2023. Researchers gave 184 cannabis users either THC or a placebo and had certified instructors run the tests without knowing who had received what. Seventy minutes after smoking, the officers classed 81% of the THC group as impaired. They also classed 49.2% of the placebo group as impaired.",
+    "> When trained officers fail almost half of the people who took nothing, the result says more about the test than the driver.",
+    "## Drug recognition officers are covered too",
+    "The decision applies equally to the Drug Evaluation and Classification protocol, the longer examination carried out by specially trained officers. The majority said the studies behind it measured whether officers could tell that someone had used a drug, not whether the drug had impaired their driving.",
+    "That distinction runs through the whole opinion. Hawaii's law requires proof that a drug actually impaired the driver, the court said, not only that it was present. THC by-products can be detected for weeks after any effect has gone. Reading the law more broadly would expose the state's registered medical patients to prosecution whenever they drove.",
+    "## What police can still use",
+    "The court left officers with a list. They may describe how a person was driving, whether they stumbled getting out of the car, slurred speech, confusion, the smell of marijuana, bloodshot eyes and anything the driver admitted. What they may not do is run the tests and then present the results under another name, such as coordination exercises.",
+    "Nothing changes for alcohol. If an officer suspects both substances, the tests may be given but counted only toward the alcohol question. The court did not decide whether the drug recognition protocol is reliable for other classes of drugs.",
+    "## The dissent",
+    "Justice Lisa Ginoza, joined by Circuit Judge Shirley Remigio, would have let the evidence in. She argued that balance, coordination and divided attention are relevant to whether someone can drive safely, and that the tests would not be decisive on their own. She pointed to Massachusetts, whose top court in 2017 allowed officers to describe a driver's performance without calling it a scientific test of impairment.",
+    "The majority answered that the Massachusetts compromise does not work in practice, because a judge or jury will treat the results as proof whatever they are called. It also noted that the 2017 decision came before the 2023 trial.",
+    "## Why it matters beyond Hawaii",
+    "The ruling binds only Hawaii, where adult-use marijuana remains illegal and medical use has been lawful since 2000. But the science it relies on is national, and defense lawyers in other states can now cite a state high court that has worked through it study by study.",
+    "For legislators, it exposes a gap that legalization debates often skip. Some states use a blood limit of 5 nanograms of THC per milliliter. The court cited federal research finding that THC in blood does not track impairment closely. If neither a number nor the roadside exercises can be trusted, states need a better tool. There is a policy cost as well: impaired driving is one of the main objections raised against new marijuana laws.",
+    "## What to watch",
+    "The case returns to the lower tribunals with an order to cancel the license revocation. The question for 2027 is whether Hawaii lawmakers respond with a new impaired-driving standard, though the majority warned that no statute can make an unreliable test reliable. Elsewhere, watch for the first courts asked to follow Hawaii."
+  ],
+  "sources": [
+    {
+      "name": "Hawaii Supreme Court: majority opinion, SCWC-23-0000079 (PDF)",
+      "url": "https://www.courts.state.hi.us/wp-content/uploads/2026/12/SCWC-23-0000079.pdf"
+    },
+    {
+      "name": "Hawaii Supreme Court: dissenting opinion (PDF)",
+      "url": "https://www.courts.state.hi.us/wp-content/uploads/2026/12/SCWC-23-0000079dis.pdf"
+    },
+    {
+      "name": "The Marijuana Herald",
+      "url": "https://themarijuanaherald.com/2026/12/hawaii-supreme-court-rules-field-sobriety-tests-cannot-be-used-to-establish-marijuana-impairment/"
+    }
+  ],
+  "visual": {
+    "motif": "gavel",
+    "big": "49.2%",
+    "label": "of placebo users judged impaired in 2023 trial"
+  },
+  "banner": {
+    "title": "Hawaii Rejects Roadside Tests",
+    "highlight": [
+      "HAWAII"
+    ],
+    "sub": "Court: sobriety tests can't prove marijuana impairment",
+    "divider": "Courts desk",
+    "points": [
+      {
+        "icon": "gavel",
+        "text": "3-2 ruling, 22 December"
+      },
+      {
+        "icon": "flask",
+        "text": "Validated for alcohol only"
+      },
+      {
+        "icon": "shield",
+        "text": "Alcohol cases unchanged"
+      }
+    ],
+    "corner": [
+      "COURTS",
+      "DRIVING",
+      "SCIENCE",
+      "HAWAII"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Hawaii",
+    "Courts",
+    "Impaired driving",
+    "Research",
+    "Medical cannabis"
+  ],
+  "image_prompt": "Premium product still life: a dark wooden judge's gavel beside a single car key on a black stone surface, with a white plumeria flower next to them, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+  "image_alt": "A judge's gavel, a car key and a white plumeria flower on dark stone",
+  "x_post": "Hawaii's Supreme Court has barred field sobriety tests as proof of marijuana impairment. In the trial it cited, trained officers judged 49.2% of people given a placebo to be impaired."
+}

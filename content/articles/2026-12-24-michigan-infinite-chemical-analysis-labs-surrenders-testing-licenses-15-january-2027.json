@@ -1,0 +1,110 @@
+{
+  "id": "michigan-infinite-chemical-analysis-labs-surrenders-testing-licenses-15-january-2027",
+  "edition": "2026-12-24-am",
+  "published": "2026-12-24T06:09:50+02:00",
+  "breaking": false,
+  "rank": 4,
+  "cat": "States",
+  "headline": "Michigan: Infinite cannabis lab to give up licenses on 15 January",
+  "dek": "The Jackson lab accused rivals of bad testing. Regulators checked its data, found faults, and announced its permanent exit on 23 December 2026.",
+  "key_points": [
+    "Infinite Chemical Analysis Labs will permanently surrender its adult-use and medical testing licenses in Michigan on 15 January 2027.",
+    "The state's review began with raw data the lab supplied to support its own complaints against competitors.",
+    "Regulators cited wrong calculations, missed retests and results in the tracking system that did not match certificates.",
+    "The lab pleaded no contest, which resolves three complaints without a hearing or an admission of wrongdoing."
+  ],
+  "body": [
+    "A Michigan cannabis laboratory that reported its competitors to the state is losing its own right to operate there. The Cannabis Regulatory Agency said on 23 December 2026 that Infinite Chemical Analysis Labs MI, based in Jackson, will permanently surrender its adult-use and medical testing licenses.",
+    "The consent orders were signed on 16 December by the agency's executive director, Brian Hanna, and take effect on 15 January 2027. Under them the licenses can never be renewed, reinstated or reissued. For growers and processors who use the lab, that leaves about three weeks to move their testing elsewhere.",
+    "## How the complaints turned around",
+    "Infinite had sent the agency raw test data to back up complaints it made against other laboratories. When state staff looked at the material, they noticed that the lab's working methods did not match the procedures the agency had approved for it.",
+    "They widened the review to eight complaints Infinite had filed against other facilities and found more departures from procedure. The agency said this raised doubts about whether the evidence behind the lab's accusations was scientifically valid. Staff then visited the site on 25 November 2025.",
+    "> The lab asked the state to look closely at test data. The state did, and started with the lab's own.",
+    "## What inspectors found",
+    "The agency listed incorrect calculations, required retests that were not done, weak data review, and differences between the state's Metrc tracking system and the certificates of analysis given to customers. It also found that the lab's method for coliform bacteria conflicted with the manufacturer's instructions.",
+    "Detroit Metro Times, which reviewed the complaints, reported specific examples. For one flower strain, the lab reported the highest of three yeast and mold measurements although its approved procedure called for the middle value, and it did not retest despite wide differences between them. Its coliform procedure used a multiplier 50% higher than the test maker recommended.",
+    "On the face of it, those two errors would overstate contamination rather than hide it. Another allegation cuts the other way. One complaint said the lab wrongly reported that THC levels in infused drinks had stayed within the permitted range over time, and that a manager accepted the correct criteria would have produced failing grades. In October 2025 the state ordered the lab to stop shelf-stability tests on infused drinks until its methods were accredited and approved.",
+    "## No contest, not an admission",
+    "The settlement closes three formal complaints, one issued in February 2026 and two in March. Under the stipulations, Infinite did not contest the allegations. According to WeedPress, which published details of the orders, that means the lab does not admit they are true but agrees that the agency may treat them as true to resolve the case.",
+    "The paperwork also describes the surrender as voluntary and records that the lab had submitted a corrective action plan. The agency acknowledged the company's cooperation, Metro Times reported. We found no separate public statement from the company in the sources we reviewed. The orders cover its Michigan licenses only.",
+    "## Michigan's second big lab exit in 16 months",
+    "In August 2025 the state closed Viridis Laboratories and Viridis North, and barred their three majority owners from the industry for good. Questions about Viridis's testing had led in 2021 to the largest marijuana recall in the state's history, covering an estimated $229 million of products, according to Metro Times.",
+    "The two cases differ in scale and in the conduct alleged. What they share is the weakness beneath them. Laboratories are paid by the companies whose products they judge, and until recently Michigan had no lab of its own to check a disputed result.",
+    "That is about to change. A bill allowing the state's reference laboratory to handle and test marijuana, Senate Bill 704, passed the legislature on 16 December, and Gov. Gretchen Whitmer has said she intends to sign it, as we reported on 23 December. The lab would let the agency answer a dispute between private labs with its own measurement.",
+    "## What it means for operators",
+    "Companies with product at Infinite need another licensed lab before the middle of January, and the lab must reconcile its inventory in Metrc before the surrender takes effect. The announcement does not mention any recall of products the lab has already tested.",
+    "The case also shows that filing a complaint opens the complainant's own books. Labs in other states that compete by challenging each other's results will have noticed.",
+    "## What to watch",
+    "The surrender date is 15 January 2027. Before that, watch whether Gov. Whitmer signs SB 704 before she leaves office at the end of December, and whether the agency says anything about the eight complaints Infinite filed against other labs."
+  ],
+  "sources": [
+    {
+      "name": "Michigan Cannabis Regulatory Agency: announcement, 23 December 2026",
+      "url": "https://www.michigan.gov/lara/news-releases/2026/12/23/press-release-cra-announces-perm-surr-of-infinite-chem-analysis-lab-mari-test-lic"
+    },
+    {
+      "name": "Michigan Cannabis Regulatory Agency: formal complaints, 19 March 2026",
+      "url": "https://www.michigan.gov/lara/news-releases/2026/03/19/press-release-cra-files-new-formal-complaint-against-jackson-safety-compliance-facility-infinite"
+    },
+    {
+      "name": "Detroit Metro Times",
+      "url": "https://www.metrotimes.com/weed-2/michigan-cannabis-testing-lab-infinite-chemical-analysis-licenses/"
+    },
+    {
+      "name": "WeedPress",
+      "url": "https://weedpress.org/2026/12/23/michigan-cra-infinite-chemical-analysis-labs-permanent-license-surrender/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/23/cannabis-testing-labs-washington-wsda-rules-22-january-2027-michigan-sb-704-reference-lab/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "3",
+    "label": "complaints resolved by the lab's exit"
+  },
+  "banner": {
+    "title": "Michigan Lab Gives Up Licenses",
+    "highlight": [
+      "MICHIGAN",
+      "LAB"
+    ],
+    "sub": "Infinite's exit takes effect 15 January 2027",
+    "divider": "States desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Testing faults cited"
+      },
+      {
+        "icon": "gavel",
+        "text": "No-contest settlement"
+      },
+      {
+        "icon": "doc",
+        "text": "Permanent surrender"
+      }
+    ],
+    "corner": [
+      "MICHIGAN",
+      "TESTING",
+      "SAFETY",
+      "LABS"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-15",
+      "text": "Michigan: Infinite Chemical Analysis Labs' testing licenses end permanently"
+    }
+  ],
+  "tags": [
+    "Michigan",
+    "Testing",
+    "Product safety",
+    "Licensing"
+  ],
+  "image_prompt": "Premium product still life: a laboratory glass petri dish and an empty test tube rack with one single test tube of green liquid, a small cannabis bud beside it, on a dark glossy surface, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+  "image_alt": "A petri dish, a nearly empty test tube rack and a cannabis bud on a dark surface"
+}

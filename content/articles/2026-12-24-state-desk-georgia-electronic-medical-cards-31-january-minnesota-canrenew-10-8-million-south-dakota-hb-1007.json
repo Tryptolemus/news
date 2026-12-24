@@ -1,0 +1,115 @@
+{
+  "id": "state-desk-georgia-electronic-medical-cards-31-january-minnesota-canrenew-10-8-million-south-dakota-hb-1007",
+  "edition": "2026-12-24-am",
+  "published": "2026-12-24T06:09:50+02:00",
+  "breaking": false,
+  "rank": 6,
+  "cat": "States",
+  "headline": "State desk: Georgia adopts digital medical cards; Minnesota grants",
+  "dek": "Georgia's new patient rules start on 31 January 2027. Minnesota awards $10.8 million in grants, and South Dakota may end state license scoring.",
+  "key_points": [
+    "Georgia adopted rules on 21 December 2026 allowing electronic medical cannabis cards, but issuing them depends on state funding.",
+    "Minnesota awarded $10.8 million to 56 groups in areas harmed by marijuana prohibition, up from $1 million a year earlier.",
+    "South Dakota's health department wants to stop scoring rival medical cannabis applicants and let cities and counties set preferences."
+  ],
+  "body": [
+    "Three states moved on the machinery of legal cannabis this week. Georgia changed how patients prove they are registered, Minnesota decided who receives its first large round of reinvestment money, and South Dakota proposed handing a difficult licensing choice to local governments.",
+    "None of the three changes who may use cannabis. All of them affect how quickly patients are served, where public money goes and who gets to open.",
+    "## Georgia: a card without the wait",
+    "Georgia's Department of Public Health adopted new rules for its medical cannabis patient registry on 21 December 2026, The Marijuana Herald reported from the department's notice. They take effect on 31 January 2027.",
+    "The main change allows electronic registration cards. A patient holding one could buy as soon as the department receives an eligible application, instead of waiting for a plastic card, which can take up to 10 business days after payment.",
+    "There is an important condition. Electronic cards are subject to state appropriations, so the rule gives the department permission but not a budget. It has not said when the first ones will be issued. Patients should not read 31 January as a launch date for the cards themselves.",
+    "The rules also ask doctors to confirm each year, where applicable, that a patient still has a qualifying diagnosis. Smoking remains prohibited. Vaporizing is allowed for patients over 21, within limits, and use in public is banned.",
+    "The timing suits a programme that is growing. A 2026 law, SB 220, removed Georgia's 5% THC cap and replaced it with a possession limit of 12,000 milligrams. As we reported on 10 December, the state has approved more dispensaries, bringing the total to 34. Faster cards would remove one of the remaining delays between diagnosis and purchase.",
+    "## Minnesota: $10.8 million, mostly in the Twin Cities area",
+    "Minnesota's Office of Cannabis Management announced on 23 December that 56 organizations will share $10.8 million from its CanRenew programme. The grants were created by the state's 2023 legalization law to support communities hit hardest by prohibition. Last year, the first, the programme gave $1 million to 12 groups.",
+    "Nearly 150 organizations applied, so a little more than one in three succeeded. Awards range from $10,000 to $1 million, and the average works out at about $193,000. Projects include job training for formerly incarcerated men in Minneapolis, youth drug prevention in Bemidji and mental health services at a teen center in Owatonna.",
+    "Most of the money stays close to the capital. The seven-county metropolitan area received $9.43 million for 45 projects, or about 87% of the total by our calculation. Southeastern Minnesota received $885,000, the northeast $335,000, the northwest $100,000 and the central region $50,000.",
+    "> Minnesota's reinvestment fund grew almost elevenfold in a year. Now it has to show what the money changed.",
+    "The grants run for one year, and groups that do well can apply again. Applications for the third round have already closed, with results expected in spring 2027.",
+    "## South Dakota: leave it to the county",
+    "South Dakota's Department of Health has asked lawmakers to take it out of the business of ranking cannabis applicants. House Bill 1007, posted on 23 December by the state legislature at the department's request, would change how licenses are allocated when a city or county caps the number of medical cannabis businesses.",
+    "Today, when more companies apply than a local cap allows, the department uses a numerical scoring system. It weighs factors such as the local government's preference, location and access for patients, the owners' experience and the business plan. The bill would delete the duty to run that system, according to WeedPress's analysis of the text. A city or county could instead pass an ordinance setting its own method for choosing.",
+    "The word is \"could\". The bill does not oblige any local government to adopt a method, and it does not say what happens in a capped county that adopts none. It also gives no rule for ties or for applications already pending. Companies would face as many selection systems as there are local ordinances.",
+    "The bill would also drop two documents from state applications: a sworn statement on zoning compliance and a copy of any local permit. Local rules would still apply. State oversight of security, testing and labeling would stay as it is.",
+    "## The common thread",
+    "Each of these measures moves a decision or a benefit closer to the people it affects, and each depends on somebody else to finish the job. Georgia needs an appropriation, Minnesota's grantees need results within a year, and South Dakota's counties would need to write ordinances. For operators, the South Dakota bill deserves the closest reading, because it changes who they have to convince.",
+    "## What to watch",
+    "South Dakota's session opens on 12 January 2027, and HB 1007 has no hearing date yet. Georgia's rules take effect on 31 January 2027; look for funding of the electronic cards in the state budget. Minnesota expects to name its third round of grant winners in the spring."
+  ],
+  "sources": [
+    {
+      "name": "South Dakota Legislature: House Bill 1007 (2027)",
+      "url": "https://sdlegislature.gov/Session/Bill/27550"
+    },
+    {
+      "name": "The Marijuana Herald: Georgia rules",
+      "url": "https://themarijuanaherald.com/2026/12/georgia-marijuana-cards/"
+    },
+    {
+      "name": "The Marijuana Herald: Minnesota grants",
+      "url": "https://themarijuanaherald.com/2026/12/minnesota-awards-10-8-million-to-56-organizations-to-help-communities-harmed-by-marijuana-prohibition/"
+    },
+    {
+      "name": "WeedPress: South Dakota pre-filed bills",
+      "url": "https://weedpress.org/2026/12/23/south-dakota-2027-doh-prefiled-hb-1006-hb-1007-session-preview/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/10/glass-house-russell-2000-11-december-georgia-34-dispensaries-va-medical-marijuana-opioid-study/"
+    }
+  ],
+  "visual": {
+    "motif": "pins",
+    "big": "$10.8M",
+    "label": "in Minnesota cannabis reinvestment grants"
+  },
+  "banner": {
+    "title": "Georgia Clears Digital Cards",
+    "highlight": [
+      "GEORGIA"
+    ],
+    "sub": "Rules start 31 January; card rollout depends on funding",
+    "divider": "State desk",
+    "points": [
+      {
+        "icon": "doc",
+        "text": "Georgia: electronic cards"
+      },
+      {
+        "icon": "coin",
+        "text": "Minnesota: $10.8M grants"
+      },
+      {
+        "icon": "pin",
+        "text": "South Dakota: HB 1007"
+      }
+    ],
+    "corner": [
+      "GEORGIA",
+      "MINNESOTA",
+      "DAKOTA",
+      "ACCESS"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-12",
+      "text": "South Dakota legislature opens; HB 1007 would end state scoring of cannabis applicants"
+    },
+    {
+      "date": "2027-01-31",
+      "text": "Georgia's medical cannabis registry rules, including electronic cards, take effect"
+    }
+  ],
+  "tags": [
+    "Georgia",
+    "Minnesota",
+    "South Dakota",
+    "Medical cannabis",
+    "Licensing",
+    "Social equity"
+  ],
+  "image_prompt": "Premium product still life: a sleek smartphone with a blank softly glowing green screen standing upright beside a ripe peach and a small glass jar of cannabis flower, on a dark surface, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+  "image_alt": "A phone with a blank green screen beside a peach and a jar of cannabis flower"
+}
