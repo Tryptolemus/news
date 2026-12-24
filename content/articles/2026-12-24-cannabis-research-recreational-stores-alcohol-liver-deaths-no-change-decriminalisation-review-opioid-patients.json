@@ -1,0 +1,117 @@
+{
+  "id": "cannabis-research-recreational-stores-alcohol-liver-deaths-no-change-decriminalisation-review-opioid-patients",
+  "edition": "2026-12-24-pm",
+  "published": "2026-12-24T18:15:33+02:00",
+  "breaking": false,
+  "rank": 4,
+  "cat": "Science",
+  "headline": "Cannabis stores did not cut alcohol liver deaths, US study finds",
+  "dek": "Deaths fell 8% in states with recreational stores, but the decline began years earlier. Plus: a decriminalisation review and data on opioid patients.",
+  "key_points": [
+    "A study of US death certificates from 2010 to 2025 found no link between recreational cannabis stores opening and deaths from alcohol-related liver disease.",
+    "A systematic review found only eight studies on how decriminalising cannabis affects healthcare use, and called the evidence inconclusive.",
+    "Among 511 US patients on long-term opioids who also used cannabis, those using it most often and in the most ways had the most problems with both.",
+    "A rat study put skin absorption of CBD at roughly 7-10% of the dose, and found no THC in the blood."
+  ],
+  "body": [
+    "One of the more hopeful arguments for legal cannabis is that people will swap alcohol for it and fewer will die of drink. A new US study tested that idea against 16 years of death certificates and found no sign of it, at least for liver disease in the first four years of store sales.",
+    "The paper is among a group of cannabis studies added to the PubMed database between 21 and 24 December 2026. Others look at what happens to health services after decriminalisation, how patients on long-term opioids use cannabis, whether women and men withdraw from it differently, and how much CBD passes through skin. Except for the decriminalisation review, which is free to read, we worked from the published abstracts.",
+    "## Stores opened, and the trend carried on",
+    "The study, in Liver International, linked death certificates from 2010 to 2025 to the date of each state's first recreational sale. It compared adults aged 25 and over in 12 states whose stores opened between 2014 and 2022 with those in states without stores.",
+    "At first glance the result looks good for legalization. Death rates from alcohol-related liver disease were 8% lower than expected in the first four full years of sales. Then the authors looked further back. The gap had started to open at least five years before the stores did. Once they allowed for that earlier trend, the change at the point of opening disappeared: a rate ratio of 0.98, with a confidence interval of 0.95 to 1.00.",
+    "Two more checks pointed the same way. Most of the decline came from California. And New York, which had no stores in the period tested, showed a similar fall when the researchers pretended it had opened on California's date. Deaths from acute alcohol causes did not move at all.",
+    "> The stores did not cause the fall, and they did not cause a rise. For lawmakers, that takes one claim off the table on each side.",
+    "The authors say they cannot rule out a real reduction smaller than about 5%. Liver disease also takes years to develop, so four years of sales may be too short to show a benefit or a harm. The finding does not contradict studies of individual drinkers who use cannabis; it says that opening stores did not change deaths across a whole population.",
+    "## Decriminalisation: eight studies, no firm answer",
+    "In BMJ Mental Health, researchers from Sweden's Karolinska Institute, with a co-author at the EU drugs agency, reviewed what is known about healthcare use after countries or states remove criminal penalties for possession but keep sales illegal. They found eight qualifying studies published since 2000.",
+    "Three reported increases, covering acute intoxication, accidental exposure and hospital stays for psychotic disorders. The other five found no significant change. The authors conclude that a rise in acute intoxication is possible but that the question has not been studied well enough.",
+    "They also warn against reading more visits as more illness. When the fear of prosecution goes, people may simply be more willing to ask for help or to tell a doctor what they took. That point is relevant to every place now weighing the step. Their practical advice is to measure health outcomes before and after a law changes.",
+    "## Opioid patients who use cannabis are not one group",
+    "Researchers at the Portland veterans' hospital and Oregon Health & Science University surveyed 511 people across the United States who were prescribed long-term opioids and also used cannabis. Writing in The Clinical Journal of Pain, they found three patterns.",
+    "The largest group, 41.5%, mostly smoked and mixed medical and recreational use. A second group, 29.2%, used cannabis in several forms, more often and in larger amounts. The third, 29.4%, avoided smoking and used it mainly as medicine. The second group had the highest rates of both cannabis-related and opioid-related problems.",
+    "The survey is a snapshot, so it cannot say whether heavier use causes the problems or follows from them. Its value is practical. A doctor who asks only whether a patient uses cannabis will miss the difference between the groups; asking how, how often and why will not.",
+    "## Withdrawal in women and men",
+    "A review in Progress in Neuro-Psychopharmacology & Biological Psychiatry, led from McGill University, pulled together 20 human and animal studies of cannabis withdrawal. Overall it found no consistent difference between the sexes in how common withdrawal is. Where studies did find a difference, women and female animals had more severe symptoms, especially mood, stomach and other physical complaints. The authors note small samples and a lack of studies that follow people over time.",
+    "## How much CBD gets through skin",
+    "A toxicology study in rats, published in Toxicological Sciences, measured what reaches the blood from CBD oils and creams. About 7-10% of a single dose was absorbed, whatever the sex, product type or strength tested. No THC or THC by-products appeared in the blood. Rat skin is not human skin, but figures like these feed into safety assessments for CBD cosmetics.",
+    "## How to read these results",
+    "The strongest design here is the store study, because it tested its own finding and reported that it did not survive. The weakest evidence is the simplest to over-read: a survey, and an animal experiment. None of it is medical advice, and none of it shows cannabis treating a disease.",
+    "The set adds to a December in which health data have become more specific. As we reported on 3 December, an Ontario study of 3.2 million adults over 50 linked cannabis-related emergency visits to a 37% higher risk of a later fall. The BMJ followed it on 23 December with an editorial on cannabis and falls.",
+    "## What to watch",
+    "Watch for longer follow-up of the 12 store states, since eight or ten years of sales would be a fairer test of liver disease. Watch also whether governments that are now removing penalties collect the baseline data the Swedish team asks for. And expect the CBD absorption figures to be cited when regulators next review limits for creams and cosmetics."
+  ],
+  "sources": [
+    {
+      "name": "Liver International: recreational cannabis stores and alcohol-related liver disease deaths",
+      "url": "https://doi.org/10.1111/liv.71052"
+    },
+    {
+      "name": "BMJ Mental Health: decriminalisation and healthcare seeking, full text (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896088/"
+    },
+    {
+      "name": "The Clinical Journal of Pain: cannabis patterns in long-term opioid therapy",
+      "url": "https://doi.org/10.1097/AJP.0000000000001432"
+    },
+    {
+      "name": "Progress in Neuro-Psychopharmacology & Biological Psychiatry: sex differences in withdrawal",
+      "url": "https://doi.org/10.1016/j.pnpbp.2026.112070"
+    },
+    {
+      "name": "Toxicological Sciences: dermal CBD pharmacokinetics in rats",
+      "url": "https://doi.org/10.1093/toxsci/kfag167"
+    },
+    {
+      "name": "BMJ editorial: cannabis use and risk of falls",
+      "url": "https://doi.org/10.1136/bmj-2026-101719"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/03/ontario-cannabis-emergency-visits-falls-adults-over-50-bmj-study/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "0.98",
+    "label": "rate ratio at store opening: no clear change"
+  },
+  "banner": {
+    "title": "Stores Didn't Cut Liver Deaths",
+    "highlight": [
+      "LIVER DEATHS"
+    ],
+    "sub": "12 US states studied; the decline began years earlier",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "chart",
+        "text": "Death records 2010-2025"
+      },
+      {
+        "icon": "flask",
+        "text": "8 decriminalisation studies"
+      },
+      {
+        "icon": "doc",
+        "text": "511 opioid patients surveyed"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "ALCOHOL",
+      "HEALTH",
+      "DATA"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Alcohol",
+    "Mental health",
+    "Pain",
+    "CBD",
+    "Product safety"
+  ],
+  "image_prompt": "Premium product still life: a clear empty whisky tumbler beside a glass jar holding a single cannabis bud on a black stone surface, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+  "image_alt": "An empty whisky tumbler beside a glass jar with a cannabis bud"
+}

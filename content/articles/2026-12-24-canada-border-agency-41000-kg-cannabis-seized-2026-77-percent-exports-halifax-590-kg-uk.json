@@ -1,0 +1,108 @@
+{
+  "id": "canada-border-agency-41000-kg-cannabis-seized-2026-77-percent-exports-halifax-590-kg-uk",
+  "edition": "2026-12-24-pm",
+  "published": "2026-12-24T18:15:33+02:00",
+  "breaking": false,
+  "rank": 5,
+  "cat": "Policy",
+  "headline": "Canada seized 41,000 kg of cannabis in ten months, most leaving",
+  "dek": "The border agency says 77% was on its way out of Canada from January to October 2026, as it details a 590 kg load for the UK stopped in Halifax in October.",
+  "key_points": [
+    "The Canada Border Services Agency seized more than 41,000 kg of cannabis between January and October 2026, and 77% of it was leaving the country.",
+    "More than 7,800 kg was seized in Atlantic Canada, about 19% of the national total.",
+    "In late October officers in Halifax found 1,096 vacuum-sealed packages, 590 kg in all, in a container addressed to a UK business.",
+    "Exports outside Health Canada's medical and scientific permits are illegal, and the RCMP is investigating."
+  ],
+  "body": [
+    "Canada's border agency is now catching far more cannabis going out than coming in. Between January and October 2026 its officers seized more than 41,000 kilograms, and 77% of that was leaving the country, the Canada Border Services Agency (CBSA) said on 23 December.",
+    "That works out at roughly 31,600 kilograms of outbound cannabis in ten months, or more than three tonnes a month. The agency published the figures with details of one case: 590 kilograms found in a shipping container in Halifax in late October, on its way to the United Kingdom.",
+    "## The Halifax container",
+    "The search began with a tip from the agency's own National Targeting Centre, which picks out risky shipments. Officers at the Africville Seasides marine container facility opened a container due to leave Canada and found 1,096 vacuum-sealed packages of dried cannabis, a little over half a kilogram each. The load was addressed to a business in the UK. It was handed to the RCMP's border integrity team for the Atlantic region.",
+    "The case appears to be the Canadian half of an operation we reported on 29 November. Greater Manchester Police arrested six people after a lumber container arrived at an address in Middleton. In that account, Canadian officers had removed about 590 kilograms and replaced it with a synthetic substitute so that the shipment could be followed. British police valued the original load at £5.9 million. The CBSA release does not mention the arrests, but StratCann connects the two cases.",
+    "## Atlantic ports carry the load",
+    "More than 7,800 kilograms of the 2026 total was seized in Atlantic Canada, about 19%. The Halifax find alone accounts for around 7.5% of the regional figure.",
+    "The route is not limited to Nova Scotia. StratCann reports that the agency's Atlantic director, Dominic Mallette, recently said much of the cannabis sent to the UK leaves through Port Saint John in New Brunswick. The same outlet says officers in Montreal found more than 1,900 kilograms in another UK-bound container, announced earlier in December.",
+    "> Three of every four kilograms seized were heading out. Canada's border problem with cannabis is now an export problem.",
+    "## Is smuggling rising or falling?",
+    "The new number needs care. The broadcaster TVA reported earlier this month that CBSA seizures at ports and airports reached 68 tonnes in 2025, up from 15 tonnes in 2023. At 41 tonnes in ten months, 2026 is running at about 4.1 tonnes a month, against 5.7 in 2025.",
+    "The two figures may not be counted in the same way, and a fall in seizures does not prove a fall in smuggling. Traffickers change routes, and a few very large finds can move a year's total. What the figures do show is that the trade stays well above its level of three years ago.",
+    "Seizures in Europe point in the same direction. As we reported on 5 December, French police took 127 tonnes of cannabis in 2025, 21% more than the year before, and Belgian figures attributed 21 of the 32 tonnes seized at Antwerp that year to Canada.",
+    "## Why the gap in price drives it",
+    "The motive is simple arithmetic. An RCMP sergeant told Quebecor's reporters that a kilogram worth about C$1,500 at home fetches at least four times that in Europe. Canada grows more cannabis than its legal market can absorb, and quality has risen. For organized groups, container freight is cheap, and lumber or building materials are awkward to search.",
+    "Penalties are real but uneven. In one recent case cited by StratCann, a man caught in Vancouver with about 31 kilograms in a suitcase bound for London received a one-year sentence.",
+    "## What it means for licensed exporters",
+    "None of this is the legal medical trade. Health Canada allows exports only for medical or scientific purposes. Each shipment needs its own permit, and the destination country must approve the import first, as we set out on 5 December. The CBSA statement does not say where the Halifax cannabis was grown, and no licensed producer should be linked to it.",
+    "Even so, legal exporters have reason to care. Canada supplies much of Germany's imported medical flower and is expanding into the UK, Poland and Australia. Each container case gives European regulators another reason to ask how closely Canadian production is tracked. Quebec police allegations that criminal groups have diverted crops grown under medical authorizations have already sharpened that question in Ottawa.",
+    "More outbound checks could also slow lawful freight. Export examinations are part of the agency's normal mandate, and a legitimate medical shipment with complete permits should pass.",
+    "## What to watch",
+    "Watch for charges in Canada over the Halifax container, and for charging decisions in the Manchester case. The agency's full-year figures will show whether 2026 finished below 2025. In Ottawa, the question is whether pressure over diversion leads to tighter rules on personal and designated medical growing, which are controlled less closely than commercial licences."
+  ],
+  "sources": [
+    {
+      "name": "Canada Border Services Agency news release, 23 December 2026 (CNW via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/cbsa-halifax-seizes-590-kg-162700216.html"
+    },
+    {
+      "name": "StratCann: Halifax seizure",
+      "url": "https://stratcann.com/enforcement/cbsa-in-halifax-seizes-590-kg-of-cannabis-destined-for-the-uk/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/11/29/canada-uk-cannabis-smuggling-590-kg-lumber-liverpool-middleton-arrests/"
+    },
+    {
+      "name": "MetaFlora News",
+      "url": "https://news.metaflora.xyz/2026/12/05/quebec-police-hells-angels-divert-medical-cannabis-europe-exports-france-seizures/"
+    }
+  ],
+  "visual": {
+    "motif": "chart",
+    "big": "77%",
+    "label": "of cannabis seized was leaving Canada",
+    "vals": [
+      0.2,
+      0.35,
+      0.6,
+      1.0,
+      0.72
+    ]
+  },
+  "banner": {
+    "title": "Canada Seizes 41 Tonnes",
+    "highlight": [
+      "41 TONNES"
+    ],
+    "sub": "77% of it was leaving the country, border agency says",
+    "divider": "Canada desk",
+    "points": [
+      {
+        "icon": "cube",
+        "text": "590 kg found in Halifax"
+      },
+      {
+        "icon": "globe",
+        "text": "Container bound for the UK"
+      },
+      {
+        "icon": "shield",
+        "text": "RCMP is investigating"
+      }
+    ],
+    "corner": [
+      "CANADA",
+      "BORDER",
+      "EXPORTS",
+      "ENFORCEMENT"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Canada",
+    "United Kingdom",
+    "Exports",
+    "Illicit market",
+    "Europe"
+  ],
+  "image_prompt": "Premium product still life: a small plain steel shipping container model with its doors open showing stacked lumber, beside a red maple leaf on a wet black surface, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+  "image_alt": "A model shipping container filled with lumber beside a red maple leaf"
+}
