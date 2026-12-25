@@ -1,0 +1,108 @@
+{
+ "id": "oklahoma-medical-marijuana-tax-revenue-2026-below-100-million-growers-down-84-percent-omma-data",
+ "edition": "2026-12-25-am",
+ "published": "2026-12-25T06:13:58+02:00",
+ "breaking": false,
+ "rank": 3,
+ "cat": "Markets",
+ "headline": "Oklahoma marijuana tax set to fall below $100 million in 2026",
+ "dek": "State data show $89.3 million collected through November 2026, down 6.4% on a year earlier, as the number of licensed growers falls to 1,495.",
+ "key_points": [
+  "Oklahoma collected $89.3 million in medical marijuana excise and sales tax in the first 11 months of 2026, down 6.4% from the same period of 2025.",
+  "The full year is likely to end below $100 million for the first time since 2019, The Oklahoman reported.",
+  "Licensed growers fell to 1,495 on 1 December 2026, down 38% in a year and 84% below December 2021.",
+  "Stores are closing faster than sales are falling, so implied sales per remaining dispensary have risen by about a quarter."
+ ],
+ "body": [
+  "Oklahoma's medical marijuana market is heading for its weakest tax year since the program's first full year of sales. The state collected $89.3 million in the first 11 months of 2026, according to figures published by the Oklahoma Medical Marijuana Authority (OMMA). That is 6.4% less than in the same months of 2025.",
+  "To reach $100 million, December would have to bring in about $10.7 million. No month has done that since May 2022. The Oklahoman, which reported the likely shortfall on 24 December, noted that the total has not been below $100 million since 2019.",
+  "## What the monthly figures show",
+  "Two taxes make up the total. The first is a 7% excise tax on medical marijuana, created by State Question 788, the ballot measure that legalized the program in 2018. It raised $38.7 million through November. The second is ordinary state and local sales tax, which raised $50.6 million.",
+  "The peak year was 2021, when the two taxes together produced $149.4 million. Receipts have fallen every year since: to $125.7 million in 2022, $117.6 million in 2023, $115.0 million in 2024 and $103.7 million in 2025. If December 2026 matches December 2025, this year would close at about $97.6 million, some 35% below the peak.",
+  "October 2026 was the low point of the year. The $7.6 million reported for that month was the smallest since February 2020, before the pandemic boom.",
+  "## The shakeout in licenses",
+  "The fall in tax is mild next to the fall in businesses. OMMA counted 1,495 licensed growers on 1 December 2026. A year earlier there were 2,399, and in December 2021 there were 9,402. That is a drop of 38% in 12 months and 84% in five years.",
+  "Dispensaries have followed. The state had 1,194 on 1 December, down from 1,526 a year before and 2,519 in December 2021. Processors fell to 521 from 749 over the past year. Counting laboratories, transporters, waste handlers and an education license, Oklahoma now has 3,276 licensed cannabis businesses, compared with more than 12,000 at the height of the boom.",
+  "Patients are leaving too, but much more slowly. There were 301,454 patient licenses on 1 December, 6% fewer than a year earlier.",
+  "> Oklahoma is losing growers six times faster than it is losing patients. What remains looks more like a normal market.",
+  "## Survivors are selling more",
+  "The state data allow a rough test of whether the shakeout is helping those who are left. Dividing excise receipts by the 7% rate gives implied retail sales. The $3.4 million of excise tax reported for November points to sales of about $48.6 million, only slightly below the $49.3 million implied a year earlier.",
+  "Spread over the dispensaries licensed on 1 December, that comes to about $40,700 per store, compared with about $32,300 a year before, a rise of roughly 26%. These are our estimates. They assume every licensed store is trading, and tax is not always reported in the month a sale takes place. The direction is still clear: demand has been shared among far fewer shops.",
+  "The same arithmetic shows why growers are under more pressure. In December 2021 there were almost four licensed growers for each dispensary. Now there are about 1.25. For most of the program's life, Oklahoma licensed far more growing capacity than its patients could use.",
+  "## Why revenue keeps falling",
+  "The Oklahoman links the decline mainly to falling prices. Lawrence Cagigal, who runs a financial services firm for cannabis companies, told the paper that early operators chose to compete on price alone, in a state where only license holders can buy. When growers had more than they could sell, they cut prices to meet payroll.",
+  "Policy has played a part. Oklahoma stopped issuing new business licenses in 2022, and the moratorium runs until August 2028 unless OMMA's director finds that pending reviews and investigations are complete. Lawmakers have also tightened reporting rules and gone after farms suspected of supplying illegal markets in other states. Cagigal's view is that the number of licenses is still too high, though now tolerable.",
+  "A tax based on a percentage of price falls along with prices, even if patients buy the same amount. Without published volume data in these reports, it is not possible to say how much of the decline is cheaper cannabis and how much is less of it.",
+  "## Where the money goes",
+  "The shortfall matters beyond the industry. OMMA says it receives none of this revenue directly. Excise receipts go into a fund controlled by the legislature that pays for substance abuse programs and public education, while the regulator's own budget is set by annual appropriation. Sales tax supports general state and local services.",
+  "A decline from $149.4 million to less than $100 million is therefore a budget question for schools and cities as well as a sign of trouble for growers.",
+  "## What it means for operators",
+  "For dispensaries still open, thinner competition is the best news in years. For growers, the balance has improved but not settled. With no new licenses until at least 2028, an existing license has scarcity value, though it is worth only as much as the prices it can earn. Oklahoma has no adult-use market to provide new customers: voters rejected legalization in 2023.",
+  "## What to watch",
+  "December's receipts, due in early 2027, will confirm the annual total. OMMA's January license count will show whether the pace of closures is slowing. After that, attention moves to the 2027 legislative session, and to whether lawmakers treat a shrinking tax base as a reason to ease the rules or simply as the result they wanted."
+ ],
+ "sources": [
+  {
+   "name": "Oklahoma Medical Marijuana Authority: licensing and tax data",
+   "url": "https://oklahoma.gov/omma/about/licensing-and-tax-data.html"
+  },
+  {
+   "name": "The Oklahoman, via Yahoo Finance",
+   "url": "https://finance.yahoo.com/small-business/articles/oklahoma-marijuana-tax-revenue-lowest-110141737.html"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "-84%",
+  "label": "licensed growers since December 2021",
+  "vals": [
+   1.0,
+   0.84,
+   0.79,
+   0.77,
+   0.69,
+   0.65
+  ]
+ },
+ "banner": {
+  "title": "Oklahoma Cannabis Tax Slides",
+  "highlight": [
+   "OKLAHOMA",
+   "SLIDES"
+  ],
+  "sub": "2026 total likely to end below $100 million",
+  "divider": "Market data",
+  "points": [
+   {
+    "icon": "coin",
+    "text": "$89.3M through November"
+   },
+   {
+    "icon": "leaf",
+    "text": "Growers down 38% in a year"
+   },
+   {
+    "icon": "chart",
+    "text": "Sales per store up"
+   }
+  ],
+  "corner": [
+   "OKLAHOMA",
+   "TAX",
+   "LICENSES",
+   "MEDICAL"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Oklahoma",
+  "Market data",
+  "Excise tax",
+  "Licensing",
+  "Medical cannabis",
+  "Cultivation"
+ ],
+ "image_prompt": "Premium product still life: a tan cowboy hat resting beside two clear glass jars of cannabis flower, one full and one nearly empty, on a dark wooden surface, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+ "image_alt": "A cowboy hat beside one full and one nearly empty jar of cannabis flower",
+ "x_post": "Oklahoma's medical marijuana tax take is likely to fall below $100 million in 2026 for the first time since 2019. Licensed growers: 9,402 in December 2021, 1,495 now. Sales per surviving store are up."
+}

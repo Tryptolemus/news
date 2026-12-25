@@ -1,0 +1,112 @@
+{
+ "id": "nevada-cannabis-data-dashboard-ccb-q3-2026-sales-176-million-down-4-percent-deliveries",
+ "edition": "2026-12-25-am",
+ "published": "2026-12-25T06:13:58+02:00",
+ "breaking": false,
+ "rank": 4,
+ "cat": "Markets",
+ "headline": "Nevada cannabis sales fell 4.4% to $176 million in third quarter 2026",
+ "dek": "A public dashboard announced on 23 December 2026 by the Cannabis Compliance Board shows fewer licenses, fewer plants and a sharp drop in deliveries.",
+ "key_points": [
+  "Nevada's Cannabis Compliance Board has launched a public dashboard with quarterly data from the state's Metrc tracking system, going back to early 2024.",
+  "Combined sales were $176.37 million in July to September 2026, down 4.4% from $184.56 million a year earlier.",
+  "The number of transactions barely moved, so most of the decline comes from customers spending less per visit.",
+  "Active facility licenses fell to 345 from 372, and delivery sales dropped 13%."
+ ],
+ "body": [
+  "Nevada has opened up the numbers behind its cannabis industry, and the first look shows a market that is slowly shrinking. Licensed stores sold $176.37 million of cannabis in the third quarter of 2026, according to a new state dashboard. That was 3.9% less than in the previous quarter and, on our comparison, 4.4% less than in the same quarter of 2025.",
+  "The Cannabis Compliance Board (CCB) announced the tool on 23 December, saying it went live earlier in the month. It draws on Metrc, the seed-to-sale system in which every licensed business records its plants and products. Data start in the first quarter of 2024 and will be updated each quarter.",
+  "## Same number of visits, smaller baskets",
+  "Shoppers have not stayed away. The dashboard records 3.82 million transactions in the third quarter, compared with 3.85 million a year earlier, a fall of less than 1%. Sales fell faster than that, which means people spent less each time. The average purchase works out at about $46.20, down from about $47.90.",
+  "Adult-use sales made up $169.80 million of the total, down 4.3% over the year. Medical sales fell faster, by 7.3% to $6.57 million, and now account for less than 4% of the market.",
+  "## Las Vegas sets the pace",
+  "Clark County, home to Las Vegas, produced $128.34 million, or almost 73% of all sales. Washoe County, which includes Reno, added $25.83 million. The rest of the state contributed $22.2 million.",
+  "Within the quarter, Clark County's monthly sales went from $44.02 million in July to $41.89 million in September, the lowest of the six months shown. A market this dependent on one county will rise and fall with it.",
+  "## Deliveries lose ground",
+  "Home delivery stands out. Delivery sales fell to $5.42 million from $6.23 million a year earlier, a drop of 13%, while the number of deliveries fell by about 6%. Delivery accounts for only 3% of sales, but its orders are larger, at about $86 each against roughly $45 in a store.",
+  "Nevada has just changed the rules for another convenience service. As we reported on 17 December, a regulation filed on 16 December allows customers to place curbside orders on the spot. The dashboard will offer a public way to see whether that has any effect.",
+  "> The customers are still coming. They are buying less, from fewer licensees, and rarely asking for delivery.",
+  "## Fewer licenses, fewer plants",
+  "Nevada had 345 active facility licenses at the end of the third quarter, down from 372 a year earlier. In the past quarter alone, cultivation licenses went from 106 to 103 and production licenses from 84 to 82. Retail went the other way, with one more store, for a total of 107. Only three consumption lounges are operating.",
+  "Another 118 licenses are listed as conditional rather than active. The workforce is shrinking as well: active agent cards, which workers need, fell 5% over the year to 17,187.",
+  "Growers are cutting back. They harvested 256,259 plants, 8.3% fewer than in the same quarter of 2025. Usable yield nevertheless rose 5.9% from the previous quarter to 117,642 pounds. Growers also destroyed 173,510 plants in the quarter.",
+  "## Mold is the main reason products fail",
+  "The testing pages may be the most useful for buyers. Labs completed 23,104 samples and passed 93.43% of them, slightly better than the 92.96% of a year earlier. Results differ widely by product. About 8.5% of usable cannabis samples failed, compared with under 2% of concentrates. Whole wet plant, which is usually sent on for extraction, failed about one time in five.",
+  "The type of test matters even more. Microbial tests, which look for mold, yeast and bacteria, accounted for 2,470 failed results. Pesticide tests accounted for 65, and heavy metals for one. By our count, about 95% of all failed test results were microbial. For Nevada growers, moisture and hygiene are a far bigger compliance risk than chemicals.",
+  "The average potency of usable cannabis was 22.35% THC. Eight laboratories did all of the testing.",
+  "## How to read the data",
+  "The CCB attaches some warnings. Licensees enter the figures themselves and can correct them later, so past quarters may change. The current set was exported on 17 November 2026. Sales figures come from Metrc and are not the same as tax revenue, which the Department of Taxation publishes separately.",
+  "Quarterly comparisons can also mislead in a tourist market with strong seasons. We have used year-on-year changes where possible for that reason, taking both periods from the same export.",
+  "## What it means for operators",
+  "Public data at this level of detail changes the conversation with lenders, landlords and buyers of licenses, who until now had to rely on annual tax reports or paid data services. A store can compare its average basket with the state's. A grower can see how its failure rate compares with everyone else's.",
+  "The broader message is less comfortable. Sales, licenses, plants and jobs are all lower than a year ago. Nevada is not in the kind of rapid shakeout seen in Oklahoma, which we also cover in this edition, but it is moving in the same direction.",
+  "## What to watch",
+  "Fourth-quarter data should follow in early 2027 and will include the first weeks after the federal limit on hemp THC took effect on 11 December. If hemp customers are moving to licensed stores, Nevada's numbers are one of the places it should show."
+ ],
+ "sources": [
+  {
+   "name": "Nevada Cannabis Compliance Board: Data Dashboard",
+   "url": "https://ccb.nv.gov/dashboard/"
+  },
+  {
+   "name": "Nevada Cannabis Compliance Board: launch announcement, 23 December 2026",
+   "url": "https://ccb.nv.gov/ccb-debuts-metrc-item-catalog-and-billboard-campaign-copy-copy/"
+  },
+  {
+   "name": "MetaFlora News",
+   "url": "https://news.metaflora.xyz/2026/12/17/nevada-ccb-r103-26-curbside-onsite-orders-id-scanners-packaging-rules-effective/"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "$176M",
+  "label": "Nevada cannabis sales, third quarter 2026",
+  "vals": [
+   0.93,
+   1.0,
+   0.5,
+   0.73,
+   0.51,
+   0.38
+  ]
+ },
+ "banner": {
+  "title": "Nevada Cannabis Sales Dip 4.4%",
+  "highlight": [
+   "NEVADA",
+   "4.4%"
+  ],
+  "sub": "New state dashboard opens quarterly industry data",
+  "divider": "Market data",
+  "points": [
+   {
+    "icon": "chart",
+    "text": "$176.4M in Q3 2026"
+   },
+   {
+    "icon": "doc",
+    "text": "345 active licenses"
+   },
+   {
+    "icon": "flask",
+    "text": "93.4% of samples passed"
+   }
+  ],
+  "corner": [
+   "NEVADA",
+   "SALES",
+   "TESTING",
+   "DATA"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Nevada",
+  "Market data",
+  "Track and trace",
+  "Testing",
+  "Licensing"
+ ],
+ "image_prompt": "Premium product still life: a clear glass jar of cannabis flower beside three red translucent casino dice and a small desert cactus on a black reflective surface, dark studio background, soft violet edge light, subject in the right half, darker empty space on the left",
+ "image_alt": "A jar of cannabis flower beside red dice and a small desert cactus on a black surface"
+}
