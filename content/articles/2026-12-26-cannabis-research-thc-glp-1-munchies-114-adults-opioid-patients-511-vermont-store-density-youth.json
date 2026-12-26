@@ -1,0 +1,114 @@
+{
+ "id": "cannabis-research-thc-glp-1-munchies-114-adults-opioid-patients-511-vermont-store-density-youth",
+ "edition": "2026-12-26-am",
+ "rank": 6,
+ "published": "2026-12-26T06:13:00+02:00",
+ "cat": "Science",
+ "headline": "Cannabis research: THC tied to lower GLP-1 in study of 114 adults",
+ "dek": "New papers link blood THC to the appetite hormone GLP-1, sort 511 opioid patients by how they use cannabis, and map Vermont stores against youth exposure.",
+ "key_points": [
+  "In 114 adults, higher THC in the blood was linked to larger falls in the fullness hormone GLP-1, but not to which snacks they chose.",
+  "Among 511 people on long-term opioids, those using cannabis in several forms had the most cannabis and opioid problems.",
+  "Vermont had 111 licensed cannabis retailers in September 2025, none within 500 feet of a school, yet over 60% of young people saw a store weekly.",
+  "A review of 20 studies found no consistent sex difference in how common cannabis withdrawal is; where differences appeared, women had it worse."
+ ],
+ "body": [
+  "Why does cannabis make people hungry? A study published online on 24 December 2026 offers a small clue. Researchers in Colorado measured the hormone GLP-1, which helps people feel full, before and after 114 adults used legal cannabis flower. The more THC in their blood, the more their GLP-1 tended to fall.",
+  "The result will draw attention because GLP-1 is also the target of the best-known weight-loss medicines. It is one of four papers from the past week that we cover here. The others look at patients who take opioids, at cannabis shops in Vermont, and at withdrawal in men and women. We read the abstracts on PubMed, not the full papers.",
+  "## The munchies, measured",
+  "The study, in the journal Appetite, was led by a team at the University of Colorado Boulder. Volunteers were aged 21 to 40 and used cannabis infrequently. They used as much as they wanted of products with different levels of THC and CBD, then rated their hunger and were offered chips, cookies and cashews.",
+  "THC and CBD appeared to pull in different directions. Higher THC went with a greater drop in GLP-1 over time. Higher CBD went with higher GLP-1 on average, but also with a stronger wish for sweets. Neither was linked to the snacks people selected.",
+  "There are good reasons for caution. The THC finding only just reached the usual threshold for statistical significance, with a p value of .047. The authors describe the work as exploratory. When they looked at women and men separately, the CBD links held only in women. Nobody should conclude from this that cannabis cancels out a GLP-1 medicine, which the study did not test.",
+  "## Opioid patients are not one group",
+  "The second paper deals with a question many pain clinics face. Between 20% and 40% of patients on long-term opioid treatment also use cannabis, according to the authors, who are based mainly at the VA Portland health system and Oregon Health & Science University. They surveyed a national sample of 511 such patients and looked for patterns.",
+  "Three groups emerged. The largest, 41.5%, mostly smoked and used cannabis for both medical and recreational reasons. The second, 29.2%, used it in several forms, again for mixed reasons. The third, 29.4%, avoided smoking and used it mainly for medical purposes.",
+  "The second group stood out. It had the heaviest use and the highest rate of problems with both cannabis and opioids. The study, in The Clinical Journal of Pain, was a survey, so it cannot say which came first. People in more distress may turn to more products. But it suggests that asking a patient how they use cannabis may tell a doctor more than asking whether they do.",
+  "> A yes-or-no question about cannabis hides the detail that matters most: how much, in what form and why.",
+  "## Vermont's shops, seen by the young",
+  "The third paper turns to retail. A team led from Rutgers examined how visible legal cannabis is to young people in Vermont, where sales to adults began in 2022. As of September 2025 the state had 111 retailers licensed for medical or adult-use sales, or 98.4 for every 100,000 residents aged 12 to 25. The authors say that is among the highest densities in the country.",
+  "The placement rules seemed to work at close range. No shop was within 500 feet of a school. Widen the circle, though, and the picture changes: 10 schools had shops within 1,000 feet, and 25 had them within 1,500 feet.",
+  "Online, compliance was patchier. Of 108 retailers with websites, 94% checked that visitors were 21 or older, but only a third showed a required health warning. Of 98 with social media accounts, 69% had posted images of branded products, which the state prohibits. More than 60% of the adolescents and young adults surveyed said they saw a cannabis store in their community at least once a week.",
+  "For operators, this is the paper with the most direct message. Breaches on social media are easy to find, easy to count and easy to fix. Regulators elsewhere could repeat the exercise with a laptop.",
+  "The findings also arrive as other places argue about distance. As we reported on 25 December, Alexandria in Virginia is considering a 700-foot buffer around schools. Vermont's numbers show how much the answer depends on where the line is drawn.",
+  "## Withdrawal in women and men",
+  "The last paper is a review from McGill University and partners of 20 human and animal studies on cannabis withdrawal. It found no consistent difference between the sexes in how common withdrawal is, or in the number of symptoms.",
+  "Where studies did find a gap, it usually pointed the same way: women had more severe withdrawal, especially in mood, stomach and other physical symptoms. The authors warn that many of the studies were small and did not account well for tobacco use, mental health or the menstrual cycle. There is still no approved medicine for cannabis use disorder, which is one reason they think the question deserves better trials.",
+  "## How strong is the evidence?",
+  "None of the four papers proves cause and effect in people. The Colorado work measured a real biological change but in a small group on a single occasion. The opioid paper is a survey. The Vermont paper is a case study of one state. The review is only as good as the studies inside it.",
+  "Their value lies in sharper questions. Do people taking GLP-1 medicines respond differently to THC? Would opioid patients do better if clinics screened for pattern of use? Do young people who see more shops go on to use more cannabis? None of those has an answer yet.",
+  "## What to watch",
+  "Look for controlled studies of cannabis in people who take GLP-1 medicines, a combination that is becoming common without much evidence. In retail, watch whether Vermont's regulator responds to the social media figures. A count that shows more than two-thirds of accounts breaking a rule is hard to leave alone.",
+  "This article reports research findings and is not medical advice."
+ ],
+ "sources": [
+  {
+   "name": "Appetite: cannabis, hunger and GLP-1",
+   "url": "https://doi.org/10.1016/j.appet.2026.108866"
+  },
+  {
+   "name": "The Clinical Journal of Pain: cannabis use patterns in long-term opioid therapy",
+   "url": "https://doi.org/10.1097/AJP.0000000000001432"
+  },
+  {
+   "name": "Drug and Alcohol Dependence: Vermont retail landscape",
+   "url": "https://doi.org/10.1016/j.drugalcdep.2026.113478"
+  },
+  {
+   "name": "Progress in Neuro-Psychopharmacology & Biological Psychiatry: sex differences in withdrawal",
+   "url": "https://doi.org/10.1016/j.pnpbp.2026.112070"
+  },
+  {
+   "name": "PubMed: record for the GLP-1 study",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240639/"
+  },
+  {
+   "name": "MetaFlora News: Alexandria store buffers",
+   "url": "https://news.metaflora.xyz/2026/12/25/alexandria-virginia-cannabis-store-buffer-700-feet-schools-500-daycares-planning-commission-5-january-2027/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "114",
+  "label": "adults in the THC and GLP-1 study"
+ },
+ "banner": {
+  "title": "THC Linked To Lower GLP-1",
+  "highlight": [
+   "THC",
+   "GLP-1"
+  ],
+  "sub": "A 114-person study looks at the munchies",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "Exploratory finding"
+   },
+   {
+    "icon": "chart",
+    "text": "511 opioid patients studied"
+   },
+   {
+    "icon": "pin",
+    "text": "111 Vermont retailers"
+   }
+  ],
+  "corner": [
+   "SCIENCE",
+   "APPETITE",
+   "OPIOIDS",
+   "RETAIL"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Research",
+  "Vermont",
+  "Pain",
+  "CBD",
+  "Cannabis advertising"
+ ],
+ "image_prompt": "Premium product still life: a small white ceramic bowl of golden potato chips and one chocolate chip cookie beside a clear laboratory test tube holding a single green cannabis bud, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A bowl of chips and a cookie beside a test tube holding a cannabis bud",
+ "breaking": false
+}
