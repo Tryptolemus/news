@@ -1,0 +1,118 @@
+{
+ "id": "cannabis-research-swiss-multiple-sclerosis-registry-2193-patients-adverse-event-reporting-cancer-physician-role",
+ "edition": "2026-12-26-pm",
+ "rank": 8,
+ "published": "2026-12-26T18:15:59+02:00",
+ "cat": "Science",
+ "headline": "Swiss MS study: 1 in 7 patients use cannabis, more now prescribed",
+ "dek": "A registry of 2,193 people with multiple sclerosis shows prescribed use rising. Three other new papers ask who monitors medical cannabis patients.",
+ "key_points": [
+  "In a Swiss registry of 2,193 people with multiple sclerosis, 14.4% used cannabis-based products when they joined.",
+  "Prescribed products rose from about 30% to 40% of use over the follow-up, and insurance reimbursement from 76% to 93%.",
+  "An Australian interview study found that side effects of cannabis in cancer care often go unreported, for practical and regulatory reasons.",
+  "The papers are observational, qualitative or commentary; none tests whether cannabis works."
+ ],
+ "body": [
+  "About one in seven people with multiple sclerosis in a Swiss national registry were using cannabis-based products when they enrolled, and a growing share of those who used them did so on prescription. The findings come from a study of 2,193 participants published in Swiss Medical Weekly on 12 November 2026 and added to PubMed this week.",
+  "It is one of four recent papers that circle the same question from different sides. As medical cannabis moves into ordinary care, who is following the patient? We read the published abstracts; the studies are observational, interview-based or commentary, and none of them tests whether a treatment works.",
+  "## Multiple sclerosis: more symptoms, more use",
+  "The Swiss team analysed answers that patients gave between 2016 and 2024. At the first questionnaire, 330 of 2,193 people, or 14.4%, reported current use. The figure differed by the year people joined, from 12.2% in 2016 to 25.6% in 2022.",
+  "Use followed the burden of the disease. People with five or more symptoms had 2.4 times the odds of using cannabis products. Those with severe walking difficulty had 2.8 times the odds of those with mild difficulty. Pain, spasms and trouble swallowing were also linked to use. People taking drugs that slow the disease were less likely to use cannabis.",
+  "These are associations. They fit the idea that patients turn to cannabis when other options fall short, but they cannot prove it. The answers were also self-reported, and people who join a registry may differ from those who do not.",
+  "## CBD down, prescriptions up",
+  "The trend over time may be the more useful result for the industry. Among 469 users who gave follow-up answers, cannabidiol (CBD) fell from 40% of reported use in 2019-2020 to 25% in 2023. Nabiximols, a prescription mouth spray containing THC and CBD, increased from 20% in 2018 to 30% in 2023 and became the most common product.",
+  "Over the follow-up, the share of products obtained on prescription grew from about 30% to 40%. Insurance reimbursement rose from 76% to 93%. The authors see a move toward supervised use, probably helped by policy changes. Even so, at 40%, most of the products reported were still not prescribed.",
+  "> In Switzerland, patients with MS are moving from the CBD shelf to the prescription pad, but most have not arrived yet.",
+  "## Cancer care: side effects that go unrecorded",
+  "An Australian study in Drug Safety, published on 21 December 2026, looked at why side effects of cannabis products used by people with cancer are not always reported. Researchers interviewed 19 patients, caregivers, health workers and suppliers between March and July 2025.",
+  "Participants described scattered reporting systems, unclear responsibility, limited knowledge, stigma, and doubt about whether a report would make any difference. The range of products on the market made it harder to say what had caused a problem. Suggested fixes included integrated digital reporting tools, training, and clearer oversight.",
+  "Nineteen interviews cannot show how common under-reporting is. They do explain how it happens. The timing is useful: Australia's medicines regulator listed stronger adverse-event reporting among the common requests in its summary of 786 submissions on 21 December.",
+  "## Psychosis risk and prescribing",
+  "A paper in Australasian Psychiatry, dated 23 December 2026, takes up a related concern. It argues that prescribing for mental health conditions in Australia keeps growing despite limited evidence, and that THC-dominant products account for much of the increase.",
+  "The authors point to consistent evidence linking frequent, early use of high-potency cannabis with a greater risk of psychosis, especially in young adults. They call for regulatory reform, prescriber education and better safety monitoring. The paper is a perspective on existing evidence and contains no new trial data.",
+  "## Europe's doctors prescribe, America's certify",
+  "The fourth paper, a commentary in the Journal of Addiction Medicine, compares the role of doctors. In many European countries they prescribe cannabis within normal medical and pharmacy systems, with guidance, documentation and follow-up. In US state programs, they usually certify that a patient has a qualifying condition.",
+  "After that, the product and the dose are often settled at the dispensary, outside the health system. The authors say this weakens clinical responsibility, particularly for patients with psychiatric or addiction problems. They also acknowledge that evidence comparing results between the two systems is limited.",
+  "## What it means",
+  "Read together, the papers describe a gap between access and follow-up. Switzerland shows that reimbursement and prescriptions can draw patients into supervised care over several years. Australia shows that a prescription alone does not guarantee that harms are recorded. The US model leaves much of that work to the shop counter.",
+  "For producers, this points to where demand for evidence will grow: products with stable composition, data that can be collected in routine care, and a clear route for reporting side effects. Regulators in Australia and the UK have both raised those points this month.",
+  "## What to watch",
+  "The Swiss data ends in 2024, so any later analysis would show whether prescribed use has passed the halfway mark. In the United States, a Medicare pilot that includes medical marijuana is due to start in June 2027, another setting where follow-up of older patients will matter. Nothing here is medical advice; patients should discuss treatment with their own doctor."
+ ],
+ "sources": [
+  {
+   "name": "Swiss Medical Weekly: MS registry study",
+   "url": "https://smw.ch/index.php/smw/article/view/4747"
+  },
+  {
+   "name": "Drug Safety: adverse event reporting in cancer care",
+   "url": "https://doi.org/10.1007/s40264-026-01775-2"
+  },
+  {
+   "name": "Australasian Psychiatry: psychosis risk in Australia",
+   "url": "https://doi.org/10.1177/10398562261518701"
+  },
+  {
+   "name": "Journal of Addiction Medicine: physician responsibilities",
+   "url": "https://doi.org/10.1097/ADM.0000000000001827"
+  },
+  {
+   "name": "PubMed: MS registry record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237360/"
+  },
+  {
+   "name": "TGA: Summary of Submissions (PDF)",
+   "url": "https://consultations.tga.gov.au/medicines-regulation-division/test-soms/results/publication-medicinalcannabisconsultation-summaryofsubmissions.pdf"
+  },
+  {
+   "name": "MetaFlora News",
+   "url": "https://news.metaflora.xyz/2026/12/22/cms-restores-medicare-medical-marijuana-lead-model-june-2027-500-cap-election-window/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "14.4%",
+  "label": "of Swiss MS registry patients used cannabis"
+ },
+ "banner": {
+  "title": "Who Monitors Cannabis Patients?",
+  "highlight": [
+   "MONITORS",
+   "PATIENTS?"
+  ],
+  "sub": "Swiss MS registry shows prescribed use rising",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "2,193 MS patients"
+   },
+   {
+    "icon": "chart",
+    "text": "Prescribed: 30% to 40%"
+   },
+   {
+    "icon": "shield",
+    "text": "Side effects under-reported"
+   }
+  ],
+  "corner": [
+   "RESEARCH",
+   "MS",
+   "CANCER",
+   "SAFETY"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Research",
+  "Medical cannabis",
+  "Switzerland",
+  "Australia",
+  "Mental health",
+  "CBD"
+ ],
+ "image_prompt": "Premium product still life: a small amber oral spray bottle standing beside a steel stethoscope coil and a single cannabis leaf, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "An amber spray bottle, a stethoscope and a cannabis leaf",
+ "breaking": false
+}
