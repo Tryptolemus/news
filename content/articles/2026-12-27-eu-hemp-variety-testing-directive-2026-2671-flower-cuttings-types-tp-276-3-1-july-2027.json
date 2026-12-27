@@ -1,0 +1,116 @@
+{
+ "id": "eu-hemp-variety-testing-directive-2026-2671-flower-cuttings-types-tp-276-3-1-july-2027",
+ "edition": "2026-12-27-am",
+ "rank": 4,
+ "published": "2026-12-27T06:10:24+02:00",
+ "cat": "Europe",
+ "headline": "EU hemp variety tests get separate flower and clone types in 2027",
+ "dek": "Directive 2026/2671 enters into force on 28 December 2026. From 1 July 2027 EU trials will sort new hemp varieties by use, not first by THC.",
+ "key_points": [
+  "Commission Implementing Directive (EU) 2026/2671 enters into force on 28 December 2026 and applies from 1 July 2027.",
+  "Hemp varieties will be sorted first by end use: farm crops for fiber and seed, or other uses such as pharmaceutical flower.",
+  "Flower types can be tested indoors, normally in one growing cycle, with as few as 10 to 20 plants instead of 200.",
+  "Registering a variety does not legalise growing it or selling young plants; national law still decides both."
+ ],
+ "body": [
+  "The European Union is about to change how it tests new hemp varieties, and flower varieties will get categories of their own, including one for clones. Commission Implementing Directive (EU) 2026/2671, adopted on 7 December 2026 and published the next day, enters into force on 28 December. Its new rules apply from 1 July 2027.",
+  "The change is technical, but it matters to breeders. Before a variety can enter a national or EU catalogue, an official body must confirm that it is distinct from known varieties, uniform and stable. The old protocol already accepted clones and all-female seed lines, but it did not separate flower varieties from field crops. The new one does.",
+  "## Sorted by use, not by THC",
+  "The directive points examiners to protocol TP 276/3, issued by the Community Plant Variety Office on 1 April 2026. Under the old version, examiners began by checking whether a variety was below 0.3% THC. Under the new one, they begin with what it is for.",
+  "Each variety gets a two-letter code. The first letter is A for fiber or seed crops and H for other uses, with pharmaceutical use given as the example. The second shows how it is multiplied: S for seed, F for seed lines that produce only female plants, and V for vegetative propagation, such as cuttings.",
+  "That creates two groups of particular interest to the cannabis trade. HF covers female seed varieties for uses other than fiber and seed. HV covers varieties of the same kind grown from cuttings. A textile hemp and a pharmaceutical variety will no longer be compared with each other simply because both are clones.",
+  "## Smaller, faster, indoors",
+  "The practical gain is in the size of the trial. Farm types are tested in open fields, normally over at least two independent growing cycles, with at least 200 plants for seed-grown varieties and 60 for clones. The H types may be tested indoors. In a controlled environment one cycle is normally enough, with at least 20 plants for HF and 10 for HV.",
+  "In plant numbers, a clone bred for flower needs one-twentieth of what a seed-grown fiber variety does. Indoor testing also removes the wait for a second summer. For a small breeder, that could decide whether registration is worth attempting.",
+  "Uniformity rules are scaled to match. Hanf Magazin reports that two off-type plants are allowed among 20 HF plants and one among 10 HV plants.",
+  "> EU variety testing now has a box that fits a cannabis flower clone. What it does not have is a permit to grow one.",
+  "## THC is recorded, not capped",
+  "THC and CBD are still measured. The protocol lists the content of both in the flowers as traits that help describe a variety and choose others to compare it with. They are not a pass mark, so a variety intended for medicine can have a high THC value on file without failing.",
+  "Other law still sets a limit. For farmers, the 0.3% THC threshold remains a condition for hemp land to qualify for payments under the Common Agricultural Policy, along with rules on certified seed. The directive does not touch that.",
+  "## What registration will not do",
+  "Three limits need stating clearly. First, a catalogue entry says nothing about whether a member state allows the crop. That remains a national decision, and in Germany the legal status of cannabis cuttings is before the Constitutional Court, according to Hanf Magazin.",
+  "Second, registration alone does not allow a nursery to sell young plants. The Commission clarified in April 2025 that hemp plantlets fall outside the EU's rules on marketing propagation material, because the directive on oil and fiber plants covers seed. Italy's hemp association is asking its government for precise guidance on what papers should travel with plants.",
+  "Third, a catalogue entry is not intellectual property. Breeders who want exclusive rights must file a separate application with the Community Plant Variety Office.",
+  "The change also arrives alongside a less friendly one. As we reported on 25 December, the EU Council's position on a new seed regulation would keep hemp out of two simplified sales routes. That law still needs Parliament's approval and would take years to apply. Together they suggest a direction: Brussels is willing to register cannabis varieties formally, while keeping informal exchange closed.",
+  "## Who should prepare now",
+  "Breeders with a variety close to ready face a choice of timing. Tests that start before 1 July 2027 will finish under the old protocol, even if they run on for months. Tests that start on or after that date will use the new one. For a flower or clone variety, waiting could mean a smaller and shorter trial.",
+  "Testing offices have to adapt too. Member states must adopt national rules by 30 June 2027. The Italian association wants instructions well before that, because breeders need to know how much material to prepare and when to deliver it. It notes that guidelines issued in Italy on 1 July 2026 still refer to the old protocol.",
+  "Hemp is only one of 13 crops updated by the directive, next to soya bean, sunflower, lettuce and tomato. That may be the most telling detail. Cannabis flower and clones have entered EU plant law not through a political fight, but in a routine update to variety testing.",
+  "## What to watch",
+  "The dates are 30 June 2027 for national rules and 1 July 2027 for the switch. Before then, watch which testing offices offer indoor trials, since the shorter route depends on having a controlled environment. Also watch how examiners read the open-ended phrase on other uses: the protocol names pharmaceutical use but does not say what else qualifies."
+ ],
+ "sources": [
+  {
+   "name": "Commission Implementing Directive (EU) 2026/2671",
+   "url": "http://data.europa.eu/eli/dir_impl/2026/2671/oj"
+  },
+  {
+   "name": "MMJ Daily",
+   "url": "https://www.mmjdaily.com/article/9902421/eu-registration-trials-will-group-cannabis-varieties-by-end-use-from-july-2027/"
+  },
+  {
+   "name": "Hanf Magazin (German)",
+   "url": "https://www.hanf-magazin.com/recht/rechtslage-international/ab-juli-2027-prueft-die-eu-hanfsorten-neu-bluetensorten-und-stecklinge-bekommen-eigene-kategorien/"
+  },
+  {
+   "name": "MetaFlora News",
+   "url": "https://news.metaflora.xyz/2026/12/25/eu-seed-law-plant-reproductive-material-hemp-excluded-article-24-26-council-position-parliament-vote/"
+  }
+ ],
+ "visual": {
+  "motif": "calendar",
+  "big": "20x",
+  "label": "fewer plants to test a clone than seed-grown fiber",
+  "mon": "JUL",
+  "day": "1"
+ },
+ "banner": {
+  "title": "EU Creates Flower Hemp Test Types",
+  "highlight": [
+   "FLOWER",
+   "HEMP"
+  ],
+  "sub": "New variety trials apply from 1 July 2027",
+  "divider": "Europe desk",
+  "points": [
+   {
+    "icon": "leaf",
+    "text": "Clones get their own type"
+   },
+   {
+    "icon": "flask",
+    "text": "Indoor trials allowed"
+   },
+   {
+    "icon": "doc",
+    "text": "Not a permit to grow"
+   }
+  ],
+  "corner": [
+   "EUROPE",
+   "HEMP",
+   "GENETICS",
+   "BREEDERS"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2026-12-28",
+   "text": "EU Directive 2026/2671 on hemp variety testing enters into force"
+  },
+  {
+   "date": "2027-07-01",
+   "text": "New EU test protocol for hemp varieties starts to apply"
+  }
+ ],
+ "tags": [
+  "Europe",
+  "Hemp",
+  "Genetics",
+  "Testing",
+  "Cultivation"
+ ],
+ "image_prompt": "Premium product still life: three small cannabis cuttings with fresh roots in clear glass test tubes beside a brass botanist's magnifying loupe, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "Three rooted cannabis cuttings in glass tubes beside a brass magnifying loupe",
+ "breaking": false
+}

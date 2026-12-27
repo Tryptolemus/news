@@ -1,0 +1,104 @@
+{
+ "id": "cannabis-research-german-police-roadside-thc-tests-2117-drivers-45-percent-below-3-5-ng-limit-rechtsmedizin",
+ "edition": "2026-12-27-am",
+ "rank": 6,
+ "published": "2026-12-27T06:10:24+02:00",
+ "cat": "Science",
+ "headline": "German police THC tests: 45% of positives were under legal limit",
+ "dek": "A study of 2,117 roadside tests in North Rhine-Westphalia found pre-tests too sensitive for the 3.5 ng limit. A stricter test missed 59% of drivers over it.",
+ "key_points": [
+  "Researchers compared 2,117 routine police cannabis pre-tests in North Rhine-Westphalia with blood results.",
+  "Of drivers who tested positive, 45% were below Germany's legal limit of 3.5 ng of THC per millilitre of blood serum.",
+  "Negative results were reliable: 98% of drivers who tested negative were under the limit.",
+  "A less sensitive saliva test cut needless positives but missed 59% of drivers at or over the limit in a 55-person field trial."
+ ],
+ "body": [
+  "Nearly half of the drivers who fail a roadside cannabis test in Germany's most populous state may be within the legal limit. In a study of 2,117 police pre-tests in North Rhine-Westphalia, 45% of drivers with a positive result had less THC in their blood than the law allows.",
+  "The paper, by Thorsten Henning and colleagues, was published in the journal Rechtsmedizin on 24 November 2026 and highlighted by Hanf Magazin on 23 December. It also tested an obvious fix, a less sensitive saliva device. That approach let most drivers over the limit go undetected.",
+  "## The limit moved, the tests did not",
+  "Until August 2024, German drivers were effectively over the line at 1.0 nanogram of THC per millilitre of blood serum. At that level the job of a pre-test was simple: separate people who had used cannabis from people who had not. A very sensitive test was the right tool.",
+  "The limit is now 3.5 nanograms. Drivers may have measurable THC and still be legal, but the tests in routine use react to small traces. The result is more blood samples that lead to no penalty. The authors argue that cost and proportionality call for tests that pick out recent use more precisely.",
+  "## What 2,117 tests showed",
+  "The routine tests did one thing very well. Of drivers who tested negative, 98.0% were below the limit, and the false-negative rate was 0.8%. A negative result can be trusted.",
+  "A positive result says much less. Only 55.3% of drivers who tested positive were at or above 3.5 nanograms. In everyday terms, out of 100 drivers sent for a blood test after a positive result, about 55 would be over the limit and 45 would not.",
+  "That does not mean the tests malfunctioned. They detect cannabis, and those drivers had used it. The tests cannot tell an officer whether the amount in the blood is above a threshold that was only raised in 2024.",
+  "## The stricter test failed in a different way",
+  "In the second part of the study, 55 volunteers took part in a field trial of the Dräger DrugCheck 3000. The version used reacts at 15 nanograms of THC per millilitre of saliva, against 5 in routine use. The idea was that a higher trigger would line up better with the higher legal limit.",
+  "Positive results did become more meaningful: 75.0% of them matched a blood level at or above the limit. But the test missed 59.0% of drivers who were at or over it. A negative result was correct only 41.0% of the time, worse than a coin toss. The authors judged that unacceptable for road safety.",
+  "The two figures come from different groups and should not be compared too closely. The first is a large set of real police checks. The second is a small trial in which most participants may have used cannabis, which by itself makes negative results less dependable. The authors also warn that drinking or chewing gum before the test could have changed the saliva results.",
+  "> A test can be tuned to spare legal drivers or to catch illegal ones. This study found no setting that does both.",
+  "## The same problem in France",
+  "The findings fit a pattern. On 18 December we reported on a French study from Limoges that compared 72 paired saliva and blood samples. The results agreed in 69.4% of cases, and more than 43% of people positive in saliva were negative in blood. The researchers there found no reliable way to convert a saliva reading into a blood level.",
+  "The two studies used different devices, limits and drivers, and arrived at a similar proportion of positives that blood did not support, at roughly 43% and 45%. The common cause is biological. Saliva mostly shows that THC was recently in the mouth. Blood shows what is circulating, and the two fade at different speeds.",
+  "## Why it matters beyond Germany",
+  "Every place that legalises cannabis has to choose between a zero-tolerance rule, which is easy to test, and a numerical limit, which is fairer to regular users but harder to enforce at the roadside. Germany chose a number. This study puts a price on that choice in blood tests that lead nowhere.",
+  "Medical patients have a particular interest. People who take cannabis every day can carry THC in their blood long after its effects have passed, so a sensitive pre-test is more likely to flag them. The study did not report results for patients separately.",
+  "In court the distinction is already clear. In Germany a pre-test is grounds for a blood sample and not proof of an offence; the serum value decides. Drivers under 21 and those in their probation period remain subject to a ban on driving with THC, and anyone who is actually unfit to drive can be prosecuted whatever the number.",
+  "## Limits of the evidence",
+  "The routine data come from one German state, and the tests were used on drivers whom police had already chosen to check. That selection affects the 55.3% figure, which could differ in random checks. The field trial was small. We worked from the published abstract and Hanf Magazin's account of the open-access paper.",
+  "## What to watch",
+  "The authors conclude that no approach they studied reproduces the new limit without error, which leaves an opening for makers of testing devices. Watch for larger trials with intermediate settings, and for any change by German police forces in the pre-tests they buy. Also watch whether courts begin to cite the 45% figure when drivers challenge a blood test that followed a positive swab."
+ ],
+ "sources": [
+  {
+   "name": "Henning et al., Rechtsmedizin (2026)",
+   "url": "https://doi.org/10.1007/s00194-026-00878-5"
+  },
+  {
+   "name": "Crossref record with abstract",
+   "url": "https://api.crossref.org/works/10.1007/s00194-026-00878-5"
+  },
+  {
+   "name": "Hanf Magazin (German)",
+   "url": "https://www.hanf-magazin.com/wissenschaft/studien/45-prozent-unter-dem-grenzwert-was-positive-cannabis-vortests-wirklich-bedeuten/"
+  },
+  {
+   "name": "MetaFlora News",
+   "url": "https://news.metaflora.xyz/2026/12/18/cannabis-research-roadside-saliva-tests-blood-thc-69-percent-agreement-limoges-drug-testing-analysis/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "45%",
+  "label": "of positive drivers were under the THC limit"
+ },
+ "banner": {
+  "title": "45% of THC Positives Under Limit",
+  "highlight": [
+   "45%",
+   "LIMIT"
+  ],
+  "sub": "German study of 2,117 police roadside pre-tests",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "3.5 ng/ml blood limit"
+   },
+   {
+    "icon": "shield",
+    "text": "98% of negatives correct"
+   },
+   {
+    "icon": "chart",
+    "text": "Strict test missed 59%"
+   }
+  ],
+  "corner": [
+   "GERMANY",
+   "DRIVING",
+   "TESTING",
+   "SCIENCE"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Germany",
+  "Impaired driving",
+  "Research",
+  "Testing"
+ ],
+ "image_prompt": "Premium product still life: a plain white saliva swab device and a capped glass blood sample vial beside a set of car keys, one small cannabis leaf in front, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A saliva swab device and a blood sample vial beside car keys and a cannabis leaf",
+ "breaking": false
+}
