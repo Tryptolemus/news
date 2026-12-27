@@ -1,0 +1,107 @@
+{
+ "id": "rochester-farms-washington-cannabis-ppp-loan-403722-settlement-gao-drug-control-office-report",
+ "edition": "2026-12-27-pm",
+ "rank": 7,
+ "published": "2026-12-27T18:13:09+02:00",
+ "cat": "Federal",
+ "headline": "Washington cannabis grower to pay $403,722 over COVID relief loan",
+ "dek": "Rochester Farms settled a whistleblower case, prosecutors said on 17 December 2026. Separately, GAO found gaps in the White House drug office's plan.",
+ "key_points": [
+  "Rochester Farms of Thurston County, Washington, will pay $403,722 to settle claims that it took a PPP loan it was not eligible for.",
+  "Prosecutors say it was ineligible because it produces cannabis, which is illegal under federal law, whatever state law says.",
+  "A data analytics firm brought the case as a whistleblower and receives 10% of the payment plus $5,000 for costs and fees.",
+  "Separately, GAO said the 2026 National Drug Control Strategy lacks annual targets and resource estimates required by law."
+ ],
+ "body": [
+  "A licensed cannabis grower in Washington state will pay $403,722 for taking a pandemic loan that federal law did not allow it to have. Rochester Farms LLC, of Thurston County, settled with the government over a Paycheck Protection Program loan, the U.S. Attorney's Office for the Western District of Washington said on 17 December 2026. The case drew wider local coverage over the Christmas weekend.",
+  "The office's reason fits in one sentence: the company produces cannabis, and cannabis is illegal under federal law. The settlement resolves allegations. No court found that the company broke the law, and the office said the parties settled to avoid the expense and uncertainty of litigation.",
+  "## What the company pays",
+  "Half of the money, $201,861, is restitution for the loan. The other half is a penalty for taking it. The first $201,861 is due immediately and the rest in instalments of about $50,000 through 2027. In effect the company pays double the restitution.",
+  "It also pays $5,000 toward the whistleblower's costs and legal fees.",
+  "## How the case began",
+  "The case came from a private company. A data analytics firm called Sidesolve LLC filed a lawsuit in June 2024 under the False Claims Act, whose whistleblower provisions let a private party sue on the government's behalf and share in what is recovered. Sidesolve gets 10% of the settlement, or about $40,370.",
+  "Cannabis companies should note how that works. State regulators publish the names of licence holders, and records of pandemic loans were made public too. A firm that compares lists can find mismatches without any inside knowledge. We do not know what method Sidesolve used, and the release does not say, but it does describe the company as a data analytics firm.",
+  "> A state licence is a public record. In a case like this one, it can also be the evidence.",
+  "The same office is still pursuing pandemic loans in other industries. In August it announced a $1,012,876 settlement with a Seattle data analysis company over a PPP loan taken in 2021. Cannabis growers are not the only targets, but their position is unusual: here the business itself, not the paperwork, made the company ineligible.",
+  "## Does rescheduling change anything?",
+  "Probably not for old loans. The April 2026 order moved state-licensed medical marijuana to Schedule III. Marijuana sold for adult use remains in Schedule I, and a DEA administrative judge recommended on 18 December that it stay there. The pandemic loan program closed years before the order, and, as we read it, eligibility turns on the law in force at the time.",
+  "The case does show the pattern that still applies. Federal programs follow federal law, and a company that operates legally in its state can still owe money for having asked. Any cannabis business that took federal pandemic money has a reason to check its position with a lawyer before someone else does.",
+  "## Drug office falls short on its own plan",
+  "A second federal document published this month concerns the office that coordinates national drug policy. The Government Accountability Office said on 9 December that the 2026 National Drug Control Strategy does not meet every requirement in law, a finding that Marijuana Moment picked up this weekend.",
+  "The strategy, written by the Office of National Drug Control Policy, does contain long-range, measurable goals, and GAO called it an improvement on earlier versions. But the evaluation plan has no annual targets and no estimate of the money needed to reach the goals. Officials told GAO that companion documents, not yet released, will fill the gaps.",
+  "The office oversees a drug control budget of $44 billion across 18 agencies. It has worked below its authorized staffing since 2021, dropping to 62% in the third quarter of fiscal 2025. GAO also found a growing share of political appointees and a shrinking share of career staff.",
+  "## Why it matters for cannabis",
+  "GAO's summary does not discuss marijuana policy, and it should not be read as a view on rescheduling. Its relevance is practical. Without annual targets, neither supporters nor critics of the current approach can use the government's own plan to show whether it is working.",
+  "The two items share a theme: what federal law requires on paper. One company is paying for a loan the law did not allow. The office that sets drug policy has yet to finish the measurements the law asks of it.",
+  "## What to watch",
+  "Rochester Farms' remaining payments run through 2027. More settlements of this type are possible, because whistleblower suits are filed under seal and can take years to surface. This one took two and a half.",
+  "From the drug policy office, watch for the fiscal 2027 budget summary and the National Drug Control Assessment, the documents it says will complete the plan."
+ ],
+ "sources": [
+  {
+   "name": "U.S. Attorney's Office, Western District of Washington",
+   "url": "https://www.justice.gov/usao-wdwa/pr/southwest-washington-marijuana-producer-resolves-allegations-it-improperly-took-covid"
+  },
+  {
+   "name": "GAO-27-109271: drug control office report",
+   "url": "https://www.gao.gov/products/gao-27-109271"
+  },
+  {
+   "name": "MyNorthwest",
+   "url": "https://mynorthwest.com/crime-blotter/southwest-wa-marijuana-covid/4315603"
+  },
+  {
+   "name": "Respect My Region",
+   "url": "https://respectmyregion.com/rochester-farms-ppp-settlement/"
+  },
+  {
+   "name": "MetaFlora News",
+   "url": "https://news.metaflora.xyz/2026/12/19/dea-judge-julius-recommends-non-medical-marijuana-stay-schedule-i-cole-decision/"
+  }
+ ],
+ "visual": {
+  "motif": "seal",
+  "big": "$403K",
+  "label": "settlement over a pandemic relief loan",
+  "word": "DOJ",
+  "sub": "SETTLED"
+ },
+ "banner": {
+  "title": "Cannabis Grower Pays $403K",
+  "highlight": [
+   "$403K"
+  ],
+  "sub": "Rochester Farms settles claims over a pandemic relief loan",
+  "divider": "Federal desk",
+  "points": [
+   {
+    "icon": "coin",
+    "text": "Half is a penalty"
+   },
+   {
+    "icon": "gavel",
+    "text": "Whistleblower lawsuit"
+   },
+   {
+    "icon": "doc",
+    "text": "GAO faults drug plan"
+   }
+  ],
+  "corner": [
+   "FEDERAL",
+   "LOANS",
+   "COURTS",
+   "WASHINGTON"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Washington",
+  "Courts",
+  "Cannabis banking",
+  "Congress"
+ ],
+ "image_prompt": "Premium product still life: a neat stack of plain banknotes with blank faces tied with string next to a small brass balance scale holding a cannabis bud in one pan, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A stack of blank banknotes beside a brass balance scale holding a cannabis bud",
+ "breaking": false
+}
