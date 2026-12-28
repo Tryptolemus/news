@@ -1,0 +1,120 @@
+{
+ "id": "washington-ryans-law-hb-2152-hospitals-nursing-homes-medical-cannabis-1-january-2027-oregon-hb-4142",
+ "edition": "2026-12-28-am",
+ "rank": 4,
+ "published": "2026-12-28T06:14:28+02:00",
+ "cat": "States",
+ "headline": "Washington hospitals must allow medical cannabis from 1 January 2027",
+ "dek": "Washington's Ryan's Law covers terminally ill inpatients and bans smoking and vaping. Oregon starts its own version for care homes the same day.",
+ "key_points": [
+  "From 1 January 2027 Washington hospitals, nursing homes and hospice centres must let terminally ill patients use medical cannabis.",
+  "Smoking and vaping stay banned, and staff may not give out or fetch the product.",
+  "A facility can pause only if federal authorities act against it or issue an express ban, not because of cannabis's existing federal status.",
+  "Oregon's parallel law starts the same day but exempts hospitals and focuses on residential and hospice providers."
+ ],
+ "body": [
+  "Terminally ill patients in Washington will be able to use medical cannabis in hospital from Friday 1 January 2027. A state law known as Ryan's Law obliges licensed hospitals, nursing homes and hospice care centres to allow it, under rules each facility must write for itself.",
+  "Oregon's version of the same idea begins on the same day. The two laws share a name and a purpose, but they reach different places. Washington's applies inside hospitals. Oregon's leaves hospitals out and concentrates on residential facilities and hospice providers.",
+  "## Who is covered in Washington",
+  "House Bill 2152 passed the House by 89 votes to 6 and the Senate by 46 to 2, and Gov. Bob Ferguson signed it on 11 March 2026, The Marijuana Herald reported. It is now section 69.51A.222 of the state code.",
+  "It applies to patients with a terminal condition, which the legislature's staff summary defines as incurable and irreversible, and expected to cause death within a reasonable period. They must already hold a valid medical cannabis authorisation and give the facility a copy.",
+  "In hospitals the right belongs only to people admitted as inpatients. Emergency departments are exempt, and so are patients receiving emergency care. Nursing homes run by the state's residential habilitation centres are also outside the law.",
+  "## What the facility must do, and what staff cannot",
+  "Every covered facility needs a written policy, and the statute sets most of the content. Smoking and vaping are prohibited, even for a patient who normally uses cannabis that way. That leaves edibles, oils, tinctures and similar forms. Use has to be noted in the patient's medical record.",
+  "The patient, or a designated provider such as a relative, must get the product, bring it in, take it and remove it. It has to be kept in a locked container in the patient's room, in another set area or with the provider. Sharing with other patients or visitors is banned.",
+  "Doctors, nurses, pharmacists and other staff may not administer cannabis or take it out of storage. For a patient too weak to open a box, that makes the designated provider essential. If a patient leaves without anyone to collect what remains, the facility disposes of it as medical waste.",
+  "> The law gives dying patients a right the hospital cannot refuse, then makes the family responsible for exercising it.",
+  "## The federal question",
+  "Hospitals have usually turned cannabis away by pointing to federal law and the funding that depends on it. The Washington statute answers that directly. A facility may suspend the policy if a federal agency, the Justice Department or the Centers for Medicare and Medicaid Services starts enforcement over it, or issues a rule or notice that expressly forbids medical cannabis in health care facilities.",
+  "What it may not do is refuse simply because cannabis is a Schedule I drug, or because of any other federal limit that existed before 11 June 2026. In effect the state has told hospitals that a general worry about Washington, D.C., is no longer a reason to say no.",
+  "The federal picture has moved since the bill was written. Marijuana held under a state medical licence has been in Schedule III since April, but only where the business has completed registration with the Drug Enforcement Administration. DEA's list on 27 December still showed 107 pending applications from Washington state, so a patient's product may well come from a shop that has no federal registration.",
+  "The law also protects facilities in the other direction. Following it cannot be made a condition of getting, keeping or renewing a licence.",
+  "## How Oregon differs",
+  "Oregon's House Bill 4142, which Gov. Tina Kotek signed on 7 April, does two things. It adds the need for hospice, palliative or comfort care, or other symptom management, to the list of conditions that qualify a patient for the state's medical program. And it sets duties for organisations and residential facilities named as additional caregivers.",
+  "Those facilities must let registered patients use medical cannabis on site, write a policy on how it is obtained, stored, given and thrown away, and train direct care staff. Hospitals, hospital-affiliated clinics and some home care providers are exempt. As we reported on 16 November, facilities have until 30 June 2027 to complete the policy and until 31 December 2027 to offer the training.",
+  "So the staff role is almost reversed. Oregon wants care workers trained in dosing and drug interactions. Washington wants them to keep their hands off the product.",
+  "## Little resistance on the record",
+  "No one testified against the Washington bill at its House committee hearing, according to the staff report. The Washington State Hospital Association appeared as neither for nor against. The report's summary of that neutral testimony asks for the bill to be limited to inpatient beds and for staff to be kept from handling cannabis. The final law does both.",
+  "Supporters told the committee that similar laws elsewhere had been carried out safely, naming California's as the model. We found no public estimate of how many Washington patients will use the right.",
+  "## What to watch",
+  "The first test is simple: whether hospitals have a policy ready on 1 January, and whether they tell patients about it. The statute as published sets no fine for a facility that is late.",
+  "After that, watch for any notice from the Centers for Medicare and Medicaid Services, since that is what would let facilities suspend. In Oregon the next date is 30 June 2027, when written policies are due."
+ ],
+ "sources": [
+  {
+   "name": "Washington state code: RCW 69.51A.222",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=69.51A.222"
+  },
+  {
+   "name": "Washington House bill report: SHB 2152",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2152-S%20HBR%20PL%2026.pdf"
+  },
+  {
+   "name": "The Marijuana Herald",
+   "url": "https://themarijuanaherald.com/2026/12/washington-and-oregon-will-require-certain-healthcare-facilities-to-allow-medical-marijuana-use-starting-january-1/"
+  },
+  {
+   "name": "DEA: timely applicant list",
+   "url": "https://www.deadiversion.usdoj.gov/drugreg/med_marijuana/medical_marijuana_timely_applicants.txt"
+  },
+  {
+   "name": "MetaFlora News",
+   "url": "https://news.metaflora.xyz/2026/11/16/oregon-hb-4142-hospice-rules-hearing/"
+  }
+ ],
+ "visual": {
+  "motif": "calendar",
+  "big": "89-6",
+  "label": "House vote for Washington's Ryan's Law",
+  "mon": "JAN",
+  "day": "1"
+ },
+ "banner": {
+  "title": "Cannabis at the Hospital Bedside",
+  "highlight": [
+   "HOSPITAL",
+   "BEDSIDE"
+  ],
+  "sub": "Washington's Ryan's Law starts on 1 January 2027",
+  "divider": "States desk",
+  "points": [
+   {
+    "icon": "shield",
+    "text": "Terminal patients only"
+   },
+   {
+    "icon": "drop",
+    "text": "No smoking or vaping"
+   },
+   {
+    "icon": "doc",
+    "text": "Oregon starts same day"
+   }
+  ],
+  "corner": [
+   "HOSPICE",
+   "PATIENTS",
+   "CARE",
+   "ACCESS"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-01",
+   "text": "Washington hospitals, nursing homes and hospice centres must allow medical cannabis for terminal patients"
+  },
+  {
+   "date": "2027-06-30",
+   "text": "Oregon care facilities' written medical cannabis policies due"
+  }
+ ],
+ "tags": [
+  "Washington",
+  "Oregon",
+  "Medical cannabis",
+  "Medicare"
+ ],
+ "image_prompt": "Premium product still life: a small locked clear acrylic medicine box with a brass padlock holding an amber tincture bottle and a cannabis leaf, beside a folded white hospital blanket, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A locked clear box with a tincture bottle and cannabis leaf beside a folded hospital blanket",
+ "breaking": false
+}
