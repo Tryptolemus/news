@@ -1,0 +1,120 @@
+{
+ "id": "massachusetts-cannabis-sales-1-76-billion-2026-flower-price-3-66-gram-record-low-adult-use-record-year",
+ "edition": "2026-12-29-pm",
+ "rank": 3,
+ "published": "2026-12-29T18:14:58+02:00",
+ "cat": "Markets",
+ "headline": "Massachusetts cannabis: more flower sold, less money, record low price",
+ "dek": "Adult-use sales hit $1.62 billion by 20 December 2026 and are near a yearly record, but flower fell to $3.66 a gram and medical sales dropped 10%.",
+ "key_points": [
+  "Adult-use and medical sales together reached $1.76 billion through 20 December, 0.3% more than a year earlier.",
+  "Stores sold 6.1% more flower by weight but took 1.8% less money for it.",
+  "The average adult-use flower price was $3.66 a gram in November, the lowest in state data.",
+  "Medical sales fell 10.2% to $136 million and are down 38% in three years."
+ ],
+ "body": [
+  "Massachusetts is about to finish its biggest year for adult-use cannabis, and it is a difficult one for the companies that grow it. Stores had sold $1.62 billion by 20 December 2026, according to figures the Cannabis Control Commission released on 28 December and first reported by The Marijuana Herald. With medical sales of $136 million, the total is about $1.76 billion.",
+  "MetaFlora went through the commission's daily sales files to compare the same period in earlier years. Adult-use sales are up 1.3% on 2025. Medical sales are down 10.2%. Put together, the market has grown by 0.3%. It is moving more cannabis for almost the same money.",
+  "## A record that is nearly certain",
+  "The adult-use record is $1.652 billion, set in 2025. On 20 December stores were $31.2 million short of it, with 11 days left, including the days before Christmas and New Year's Eve. In the week of 14 to 20 December alone they sold $32.4 million.",
+  "July was the best month of the year at $149.4 million, followed by August at $145.3 million and May at $144.2 million. December began slightly ahead of last year, with $90.8 million in the first 20 days, against $89.8 million.",
+  "## More grams, fewer dollars",
+  "The flower figures explain why a record year does not feel like one. Between 1 January and 20 December, adult-use shops sold about 164.4 million grams of flower, 6.1% more than in the same part of 2025. Revenue from it fell 1.8%, to $629.5 million.",
+  "Dividing one by the other gives about $3.83 a gram for the year so far, against $4.14 a year ago. That is a fall of 7.5%. Flower still brings in close to 39 cents of every adult-use dollar, so its price decides whether the market grows.",
+  "The commission's own monthly average shows the same direction. It stood at $3.66 a gram in November, the lowest in the series, and 8.7% below November 2025. In January 2022 it was $12.64. Prices have dropped 71% since then.",
+  "The pace has picked up again. From November 2025 to March 2026 the average barely moved, staying between $4.01 and $4.05. Then it slipped below $4 in April and has fallen or held level every month since. Anyone who read the winter as a floor was early.",
+  "> Massachusetts stores are selling about 9.5 million more grams of flower than last year, and earning $11.8 million less for it.",
+  "## The medical market keeps shrinking",
+  "Medical cannabis is exempt from the taxes on adult-use sales, yet its customers continue to leave. Sales through 20 December were $136 million, down from $151.5 million in the same period of 2025, $183.8 million in 2024 and $219.6 million in 2023. That is a loss of 38% in three years.",
+  "Medical now makes up 7.7% of the state's cannabis sales, compared with 12.6% in 2023. Low prices in ordinary shops reduce the value of the tax break, because the saving on a cheap product is small. The data does not show how many patients have changed to adult-use stores and how many have stopped buying.",
+  "The state is trying to rebuild the programme. Draft rules approved on 15 December would create a stand-alone medical dispensary licence, so a shop would no longer need to run its own growing and processing. They would also allow patients from other states to register. Public comment opens on 1 January, as we reported on 21 December.",
+  "## Who gains and who loses",
+  "Shoppers gain most. A gram that cost $4.01 a year ago now costs 35 cents less on average. For growers, selling 6% more flower does not make up for a price cut of more than 7%, even before costs rise. Retailers depend on their mix: products other than flower are where the market's growth came from.",
+  "In the week to 20 December flower took $12 million of $32.4 million in adult-use sales, followed by vapes at $7.5 million, plain pre-rolls at $4.1 million, edibles at $3.4 million and infused pre-rolls at $2.6 million, the Herald reported.",
+  "State finances are affected as well. The excise and sales taxes are set as percentages of the price. When cannabis gets cheaper, the state collects less on each gram, and only higher volume keeps the total steady.",
+  "Two of the draft rules speak to this squeeze. One would require 30 grams of flower from each production batch for testing. That is a cost growers would carry at the current price. Another would let the commission restrict licensees that are more than 60 days late in paying suppliers. Late payment is often a sign that margins are thin.",
+  "## How to read these figures",
+  "The numbers come from the state's seed-to-sale tracking system. Companies report them, and the commission adjusts for cancelled transactions. They are sales before tax, not profits. Our price per gram covers products listed as flower; the commission's monthly average uses its own method, so the two should not be mixed.",
+  "## What to watch",
+  "The final 2026 totals should appear in early January. A year above $1.652 billion would set the adult-use record. The number to compare with it is the December flower price: another fall would make it nine months without an increase. After that, the comment period on the draft rules closes on 2 February, with a final vote planned for March."
+ ],
+ "sources": [
+  {
+   "name": "Massachusetts Cannabis Control Commission: open data catalog (files updated 21 December 2026)",
+   "url": "https://masscannabiscontrol.com/open-data/data-catalog/"
+  },
+  {
+   "name": "Massachusetts Cannabis Control Commission: sales and product distribution",
+   "url": "https://masscannabiscontrol.com/open-data/sales-and-product-distribution/"
+  },
+  {
+   "name": "The Marijuana Herald: Massachusetts sales in 2026",
+   "url": "https://themarijuanaherald.com/2026/12/massachusetts-marijuana-2026/"
+  },
+  {
+   "name": "MetaFlora News: Massachusetts approves draft rules",
+   "url": "https://news.metaflora.xyz/2026/12/21/massachusetts-ccc-draft-chapter-65-rules-medical-dispensary-license-comment-1-january-final-vote-march/"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "$3.66",
+  "label": "average price of a gram of flower, November",
+  "vals": [
+   1,
+   0.96,
+   0.95,
+   0.94,
+   0.8,
+   0.78,
+   0.6,
+   0.5,
+   0.35
+  ]
+ },
+ "banner": {
+  "title": "More Flower Sold, Less Money Made",
+  "highlight": [
+   "LESS",
+   "MONEY"
+  ],
+  "sub": "Massachusetts flower hits a record low of $3.66 a gram",
+  "divider": "Markets desk",
+  "points": [
+   {
+    "icon": "chart",
+    "text": "Flower grams up 6.1%"
+   },
+   {
+    "icon": "coin",
+    "text": "Flower revenue down 1.8%"
+   },
+   {
+    "icon": "leaf",
+    "text": "Medical sales down 10.2%"
+   }
+  ],
+  "corner": [
+   "MASSACHUSETTS",
+   "SALES",
+   "PRICES",
+   "DATA"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-02-02",
+   "text": "Comment period closes on Massachusetts's draft cannabis rules"
+  }
+ ],
+ "tags": [
+  "Massachusetts",
+  "Market data",
+  "Medical cannabis",
+  "Cultivation"
+ ],
+ "image_prompt": "Premium product still life: a large full glass jar of dried cannabis flower beside a very small stack of plain coins and a few red cranberries, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A full jar of cannabis flower beside a small stack of coins and a few cranberries",
+ "x_post": "Massachusetts stores sold 6% more cannabis flower in 2026 and took in less money for it. The average price hit a record low of $3.66 a gram in November, down 71% since January 2022.",
+ "breaking": false
+}

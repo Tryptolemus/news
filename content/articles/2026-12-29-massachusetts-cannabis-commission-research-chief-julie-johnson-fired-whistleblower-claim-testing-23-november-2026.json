@@ -1,0 +1,108 @@
+{
+ "id": "massachusetts-cannabis-commission-research-chief-julie-johnson-fired-whistleblower-claim-testing-23-november-2026",
+ "edition": "2026-12-29-pm",
+ "rank": 5,
+ "published": "2026-12-29T18:14:58+02:00",
+ "cat": "States",
+ "headline": "Massachusetts cannabis agency fired research chief, who claims reprisal",
+ "dek": "Julie Johnson says she lost her job on 23 November 2026 for flagging odd THC and mold results. The commission's letter cites management concerns.",
+ "key_points": [
+  "Julie Johnson, the Cannabis Control Commission's first research chief, says she was fired on 23 November 2026.",
+  "She says it was retaliation for raising concerns about anomalies in THC and contaminant test results.",
+  "Chair Chris Harding's termination letter cites how she managed her team and a breach of communications policy.",
+  "The dispute surfaces days before public comment opens on new testing rules."
+ ],
+ "body": [
+  "The first research chief of the Massachusetts Cannabis Control Commission says she was fired after years of warning about irregular lab results. Julie Johnson, who joined in 2018, told State House News Service that her job ended on 23 November 2026. Her account was published by the Boston broadcaster GBH on 29 December.",
+  "The commission's chair gives a different reason. In a termination letter that Johnson shared with the news service, Chris Harding pointed to concerns from her own staff about how she led the team. Both accounts are claims at this stage. No court or outside investigator has ruled on them.",
+  "## What Johnson says",
+  "Johnson says she found statistical anomalies in test results for THC strength and for contaminants such as yeast and mold. She says she raised them inside the agency first, then with state officials and journalists, and was punished for it over several years.",
+  "She also describes harassment within the agency and three periods of medical leave, in 2024, 2025 and 2026. When the present commission took office in May she was on leave, and she returned in September. She says talks with Harding about her role went on for about two months before she was dismissed.",
+  "## What the commission says",
+  "The letter, as quoted by the news service, says Harding met Johnson in September to discuss serious concerns raised by members of her team. It says the commission had paid for group therapy sessions for the team over the summer. It cites her performance, an existing improvement plan and a recent breach of the agency's communications policy. It also says she had planned to stay for only two more years and to move research grants elsewhere.",
+  "Johnson says the complaints about her management and communications stem from her advocacy on testing. Asked for comment, Harding and Executive Director Travis Ahern said the agency does not discuss individual personnel matters. They said they are focused on carrying out this year's cannabis law.",
+  "> The personnel dispute may take years to settle. The testing question behind it can be checked against data now.",
+  "## She is not the only departure",
+  "State payroll records suggest that Debbie Hilton-Creek, the agency's head of personnel and a former acting executive director, has also gone. She was last paid through 14 November and received nearly $32,000 for unused leave, which the state pays on departure. Johnson says Hilton-Creek was dismissed. The news service could not reach her.",
+  "Steven Laduzinski, an associate general counsel, confirmed that he was fired on 28 April, before Harding was named chair. A report by Talking Joints Memo, cited in the story, said he also claims retaliation.",
+  "Former chair Shannon O'Brien, replaced when Governor Maura Healey named new commissioners in May, is suing the agency and Treasurer Deb Goldberg over alleged retaliation. Goldberg's office has called those claims baseless.",
+  "## Why the testing claim matters",
+  "Lab results are the basis of the legal market's promise. THC content affects the price of flower, and mold limits protect patients with weak immune systems. If results are skewed in favour of growers, honest labs lose business and shoppers pay for strength that is not there.",
+  "The commission's own work this year shows that problems exist. In August it published an audit of flower bought from shops and dispensaries. Of 63 products, 13, or about 21%, had THC levels outside the accepted range of 75% to 125% of the label. Affected products were put on hold.",
+  "In 2025 the agency suspended a lab, Assured Testing Laboratories, after an investigation into falsified results. That ended in a fine and an overhaul of staff and procedures. The commission has also set up an internal testing task force and hired consultants to audit its test methods.",
+  "So the agency and its former research chief agree that testing needs attention. They disagree on whether she was treated fairly for saying so. The published story does not include her underlying analysis, and we have not seen it.",
+  "## What it means for operators",
+  "New testing rules are already on the way. As we reported on 21 December, commissioners approved a draft that includes a section on independent labs and requires 30 grams of flower from every production batch. Written comment opens on 1 January and closes on 2 February 2027.",
+  "Johnson's claims could shape that process. Consumer groups may use them to call for stricter checks. Growers and labs may ask to see the data before accepting new costs. In either case, the agency will be asked who is analysing its test results now that its first research chief has left.",
+  "There is also a practical point for companies. The audit programme is due to widen: Ahern said in August that it would move to random tests for pesticides, heavy metals, yeast, mold and bacteria. Those are the same contaminant categories in which Johnson says she saw irregularities.",
+  "## What to watch",
+  "Look for a formal complaint or lawsuit from Johnson, which would put evidence on the record. Neither had been reported by 29 December. Then follow the comment file on the draft rules and the public hearing in February. A final vote is planned for March. How much detail the commission publishes about its own test data before then would be the clearest answer to the criticism."
+ ],
+ "sources": [
+  {
+   "name": "GBH / State House News Service: fired research chief",
+   "url": "https://www.wgbh.org/news/local/2026-12-29/fired-research-chief-at-mass-cannabis-agency-says-she-was-punished-for-flagging-test-results"
+  },
+  {
+   "name": "Massachusetts Cannabis Control Commission: THC label audit announcement",
+   "url": "https://masscannabiscontrol.com/2026/05/massachusetts-cannabis-control-commission-to-begin-auditing-thc-potency-on-labels/"
+  },
+  {
+   "name": "Boston.com: audit finds inaccurate THC labels",
+   "url": "https://www.boston.com/news/local-news/2026/08/17/mass-cannabis-regulators-found-some-products-have-inaccurate-thc-labels/"
+  },
+  {
+   "name": "MetaFlora News: Massachusetts approves draft rules",
+   "url": "https://news.metaflora.xyz/2026/12/21/massachusetts-ccc-draft-chapter-65-rules-medical-dispensary-license-comment-1-january-final-vote-march/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "13 of 63",
+  "label": "flower products outside the THC label range"
+ },
+ "banner": {
+  "title": "Fired Research Chief Speaks Out",
+  "highlight": [
+   "FIRED",
+   "CHIEF"
+  ],
+  "sub": "Massachusetts agency's letter cites management concerns",
+  "divider": "States desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "Claims test anomalies"
+   },
+   {
+    "icon": "doc",
+    "text": "Agency disputes the reason"
+   },
+   {
+    "icon": "megaphone",
+    "text": "Rules comment from 1 January"
+   }
+  ],
+  "corner": [
+   "MASSACHUSETTS",
+   "TESTING",
+   "LABS",
+   "OVERSIGHT"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-01",
+   "text": "Public comment opens on Massachusetts's draft cannabis testing and licensing rules"
+  }
+ ],
+ "tags": [
+  "Massachusetts",
+  "Testing",
+  "Product safety",
+  "Cannabis employment"
+ ],
+ "image_prompt": "Premium product still life: a laboratory microscope beside a glass petri dish holding one dried cannabis bud and an empty cardboard office box, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A microscope beside a petri dish with a cannabis bud and an empty cardboard box",
+ "breaking": false
+}
