@@ -1,0 +1,96 @@
+{
+ "id": "connecticut-affinity-grow-cleared-to-sue-department-consumer-protection-cannabis-recall-17-lots-december-2026",
+ "edition": "2026-12-30-pm",
+ "rank": 5,
+ "published": "2026-12-30T18:17:27+02:00",
+ "cat": "States",
+ "headline": "Connecticut cannabis grower cleared to sue state over 2024 recall",
+ "dek": "Affinity Grow says shifting test rules forced it to recall 17 lots and cost it $750,000. It has 12 months to file its $1 million claim in court.",
+ "key_points": [
+  "Connecticut's claims commissioner has given Affinity Grow permission to sue the Department of Consumer Protection for $1 million.",
+  "The dispute is over whether a lab worker had to pick up a test sample personally or could point to it.",
+  "The state ordered 17 lots recalled on 30 October 2024, and the grower puts its losses at $750,000.",
+  "The decision lets the case go to court; it does not find that the state did anything wrong."
+ ],
+ "body": [
+  "A small cannabis grower in Connecticut has cleared the first hurdle in an unusual case: suing its own regulator for the cost of a recall. The state claims commissioner, Robert F. Shea, has given Affinity Grow permission to seek $1 million from the Department of Consumer Protection. The Hartford Business Journal reported the decision on 29 December 2026, and a local site summarized it. We have not seen the ruling itself.",
+  "Permission is needed because a state generally cannot be sued for damages without its consent. In Connecticut, a claims commissioner or the legislature can give it. Affinity now has 12 months to file its lawsuit.",
+  "## A dispute about who picks up the sample",
+  "The case turns on a detail. In 2024, Connecticut began requiring products to be tested in their final form before sale. A laboratory worker had to choose the items for testing. The rules, Affinity says, did not make clear whether that person also had to take the item out of the batch by hand.",
+  "At Affinity's facility in Portland, a lab worker chose the sample and asked an Affinity employee to pick it up and hand it over. The company says the department had accepted that practice before. A state inspector who later looked at security footage took a different view, and the department ordered a recall.",
+  "The order came on 30 October 2024 and covered 17 lots. Affinity had to bring products back, reconcile its stock, and then reprocess, retest, register and relabel them. Some lots were too small to be worth the effort and were destroyed. The company says there was never anything wrong with the products.",
+  "## What the company claims",
+  "Affinity, whose legal name is MCEJV LLC, says the department issued unclear and conflicting policies and then punished it for following one of them. It says the recall cost it more than $750,000. For a micro-cultivator, a licence type meant for small growers, that is a heavy blow: about $44,000 for each lot recalled, by our arithmetic.",
+  "The filing makes a second allegation. In March 2025 the company's president, Rino Ferrarese, told a legislative committee about his frustration with the testing rules. State inspectors arrived without notice the next day. Affinity says the state failed to supervise the official then in charge of its Drug Control Division. According to the company's filing, Commissioner Bryan Cafferelli later concluded that the visit had damaged relations with the industry and could discourage people from testifying.",
+  "> A recall usually asks whether a product is safe. This one asks whether a rule was clear.",
+  "## What the decision does and does not mean",
+  "The commissioner did not rule that the department was negligent. He found that the claim raises legal questions under which the state could be liable, according to the published summary. A judge would decide whether it is.",
+  "The state tried to have the claim dismissed earlier in 2026 and failed. A hearing on whether to allow the lawsuit was scheduled for 3 November. The department declined to comment on the case during the summer, because the matter was pending.",
+  "Affinity will still have to show that the department owed it a duty, that it fell short and that the losses followed from that. The state can argue that a sample handled by the company's own staff undermines the purpose of independent testing.",
+  "## Why other growers are watching",
+  "A company that disagrees with an order can ask for it to be cancelled. A claim for money goes further, because it asks who should bear the cost when a rule is unclear.",
+  "Sampling is a sensitive point in every regulated market. Independent collection is meant to stop companies from choosing their best material for the lab. The rules only work if everybody knows exactly what the collector must do. Written procedures, with each step spelled out, are cheap by comparison with 17 recalled lots.",
+  "There is a practical lesson as well. Affinity's sampling was recorded on its own cameras, and that footage became the basis for the recall. It may also become the company's best evidence of what the lab worker asked its staff to do.",
+  "## What to watch",
+  "The next step is a complaint in Superior Court, which must come within 12 months. It would set out the claims in full and force the state to answer them in public. A settlement is possible at any stage.",
+  "Also worth following is whether the department rewrites its sampling instructions. Clearer wording would not end the lawsuit, but it would show that the regulator accepts there was something to clarify."
+ ],
+ "sources": [
+  {
+   "name": "Yahoo News / Hearst Connecticut: Affinity Grow seeks to sue the state",
+   "url": "https://www.yahoo.com/news/us/articles/connecticut-cannabis-company-seeks-sue-100000290.html"
+  },
+  {
+   "name": "MMJ Daily: the claim and the testing dispute",
+   "url": "https://www.mmjdaily.com/article/9861456/affinity-grow-seeks-to-sue-connecticut-over-cannabis-testing-recall-losses/"
+  },
+  {
+   "name": "Connecticut Visitor Guide: summary of the commissioner's decision",
+   "url": "https://www.connecticutvisitorguide.com/ct-cannabis-grower-cleared-to-sue-state-over-recall/"
+  }
+ ],
+ "visual": {
+  "motif": "gavel",
+  "big": "$1M",
+  "label": "claim a Connecticut grower may take to court"
+ },
+ "banner": {
+  "title": "Grower Cleared to Sue Connecticut",
+  "highlight": [
+   "CLEARED",
+   "SUE"
+  ],
+  "sub": "Affinity Grow says unclear test rules cost it $750,000",
+  "divider": "States desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "17 lots recalled in 2024"
+   },
+   {
+    "icon": "coin",
+    "text": "$1 million claim"
+   },
+   {
+    "icon": "gavel",
+    "text": "12 months to file in court"
+   }
+  ],
+  "corner": [
+   "CONNECTICUT",
+   "TESTING",
+   "RECALL",
+   "COURTS"
+  ]
+ },
+ "watch": [],
+ "tags": [
+  "Connecticut",
+  "Testing",
+  "Courts",
+  "Cultivation"
+ ],
+ "image_prompt": "Premium product still life: a wooden judge's gavel resting beside a row of three small sealed glass sample jars of dried cannabis flower, one jar tipped on its side, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A gavel beside three small sample jars of cannabis flower, one tipped over",
+ "breaking": false
+}

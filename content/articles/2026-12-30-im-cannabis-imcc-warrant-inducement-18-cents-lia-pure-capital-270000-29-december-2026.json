@@ -1,0 +1,112 @@
+{
+ "id": "im-cannabis-imcc-warrant-inducement-18-cents-lia-pure-capital-270000-29-december-2026",
+ "edition": "2026-12-30-pm",
+ "rank": 3,
+ "published": "2026-12-30T18:17:27+02:00",
+ "cat": "Markets",
+ "headline": "IM Cannabis cuts warrant price 70% to raise about $270,000",
+ "dek": "The Nasdaq company let L.I.A Pure Capital buy 1.5 million shares at $0.18, not $0.61, on 29 December 2026, as a delisting test nears.",
+ "key_points": [
+  "IM Cannabis agreed on 29 December 2026 to let a warrant holder buy 1.5 million shares at $0.18 each, down from $0.61.",
+  "The company expects about $270,000 in gross proceeds, for working capital and general corporate purposes.",
+  "The stock closed at $0.196 that day, about 88% below its close on 1 December.",
+  "The share price has been under Nasdaq's $1.00 minimum since 2 December; MetaFlora counts 14 January 2027 as the 30th business day."
+ ],
+ "body": [
+  "IM Cannabis has sold shares at a steep discount to a price it set less than two months ago, in exchange for a small amount of cash. The Nasdaq-listed supplier of medical cannabis in Israel said in a regulatory filing on 29 December 2026 that an investor would exercise warrants for 1.5 million shares at $0.18 each. The original exercise price was $0.61.",
+  "The company expects to receive about $270,000 before costs. It would have received $915,000 for the same shares at the original price, although no holder would pay that when the stock trades far below it. The deal was due to close on or about 30 December, and the filing warned that it might be delayed or fail.",
+  "## How the deal works",
+  "A warrant gives its holder the right to buy shares from the company at a set price. When the market price falls well below it, the warrant is unlikely to be used and brings the company no money. An inducement letter solves that by offering a lower price for a limited exercise.",
+  "The holder here is L.I.A Pure Capital Ltd. It owns warrants issued on 4 November 2026 for up to 3,936,330 shares. The agreement covers 1,500,000 of them, or 38%. That leaves 2,436,330 warrants outstanding. The filing describes the lower price only for the part being exercised.",
+  "The shares can be resold straight away under existing paperwork. The company registered them with the Securities and Exchange Commission in November, and the registration took effect on 18 November.",
+  "## Why the price matters",
+  "The new exercise price is about 70% below the old one. It is also 8% below the market: the stock closed at $0.196 on 29 December, according to Yahoo Finance data. On 1 December it closed at $1.61. The fall since then is about 88%.",
+  "> A company that raises $270,000 by cutting its own price by 70% is telling the market how few other sources of cash it has.",
+  "The sum is small next to the company's commitments. IM Cannabis has agreed to make a credit line of up to €2.3 million available to its new Polish defence subsidiary over 36 months. Spread evenly, that is about €63,900 a month. The warrant money would cover only a few months of it, before anything is spent on the cannabis business.",
+  "## The Nasdaq clock keeps running",
+  "Nasdaq requires a minimum bid price of $1.00. IM Cannabis has closed below that in every session since 2 December, which makes 19 in a row through 29 December. The trigger is 30 consecutive business days. By our count, leaving out the holidays, the 30th falls on 14 January 2027.",
+  "Most companies then get 180 days to recover. IM Cannabis has said it would not, because it consolidated its shares earlier this year. Nasdaq staff would issue a delisting determination instead, and the company could usually ask for a hearing.",
+  "To get back to $1.00 from the 29 December close, the price would have to rise about fivefold. New shares sold at $0.18 do not help with that. A further consolidation of shares would raise the price on paper, but the company has already used that tool.",
+  "## A business moving away from cannabis",
+  "IM Cannabis imports and distributes medical cannabis in Israel. In December it also completed the purchase of 51% of Space Defense Innovations, a Polish company that resells drones, and took a licence to an extract delivery technology. On 28 December it announced a non-binding letter of intent on electronic fuzes, as we reported that day.",
+  "The company paid for those moves mainly with new shares and loans. At the end of September it held C$2.356 million in cash, and its accounts raised significant doubt about its ability to continue as a going concern. This week's deal fits the same pattern: small amounts of money, raised with equity, while larger plans are announced.",
+  "The warrants were issued on 4 November. Seeing them repriced within eight weeks is a sign of how fast the terms available to the company have worsened.",
+  "## What to watch",
+  "The first thing is confirmation that the exercise closed. After that, the dates that matter are in January. Any notice from Nasdaq must be disclosed, and a new financing or share consolidation would be as well. The remaining 2.4 million warrants are the other item to follow: if they are repriced too, existing shareholders will be diluted further.",
+  "For the cannabis side, the open question is whether the core Israeli business gets any of the new money. The filing says only that it will go to working capital."
+ ],
+ "sources": [
+  {
+   "name": "IM Cannabis Form 6-K, 29 December 2026 (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005917/zk2636736.htm"
+  },
+  {
+   "name": "Yahoo Finance: IMCC price history",
+   "url": "https://finance.yahoo.com/quote/IMCC/history/"
+  },
+  {
+   "name": "MetaFlora News: IM Cannabis unit explores making weapon fuzes",
+   "url": "https://news.metaflora.xyz/2026/12/28/im-cannabis-imcc-space-defense-innovations-electronic-fuzes-poland-letter-of-intent-nasdaq-one-dollar-14-january-2027/"
+  }
+ ],
+ "visual": {
+  "motif": "chart",
+  "big": "$0.18",
+  "label": "new warrant price, down from $0.61",
+  "vals": [
+   1.0,
+   0.35,
+   0.28,
+   0.25,
+   0.34,
+   0.23,
+   0.19,
+   0.16,
+   0.12
+  ]
+ },
+ "banner": {
+  "title": "IM Cannabis Reprices at $0.18",
+  "highlight": [
+   "$0.18"
+  ],
+  "sub": "Warrant deal is expected to raise about $270,000",
+  "divider": "Markets desk",
+  "points": [
+   {
+    "icon": "coin",
+    "text": "1.5M shares at a 70% cut"
+   },
+   {
+    "icon": "chart",
+    "text": "Stock down 88% since 1 Dec"
+   },
+   {
+    "icon": "gavel",
+    "text": "Nasdaq $1.00 test in January"
+   }
+  ],
+  "corner": [
+   "NASDAQ",
+   "WARRANTS",
+   "ISRAEL",
+   "DILUTION"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-14",
+   "text": "IM Cannabis would complete 30 straight business days below Nasdaq's $1.00 minimum, by MetaFlora's count"
+  }
+ ],
+ "tags": [
+  "IM Cannabis",
+  "Israel",
+  "Listings",
+  "Medical cannabis"
+ ],
+ "image_prompt": "Premium product still life: a very short stack of silver coins beside a much taller stack of silver coins that has toppled over, with a small glass jar of dried cannabis flower behind them, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A short stack of coins and a toppled stack beside a jar of cannabis flower",
+ "x_post": "IM Cannabis cut a warrant price from $0.61 to $0.18 to bring in about $270,000. Its stock closed at $0.196 on 29 December, and the Nasdaq $1.00 test reaches 30 business days in mid-January by our count.",
+ "breaking": false
+}
