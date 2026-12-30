@@ -1,0 +1,118 @@
+{
+ "id": "terrascend-8-36-million-tax-refund-doj-statute-of-limitations-expired-june-2026-delaware-transfer-19-january-2027",
+ "edition": "2026-12-30-am",
+ "rank": 3,
+ "published": "2026-12-30T06:15:11+02:00",
+ "cat": "Markets",
+ "headline": "TerrAscend 280E case: DOJ says time to sue again has run out",
+ "dek": "Government lawyers told a New Jersey court that dismissal could end their claim to an $8.36 million tax refund. The motion moves to 19 January 2027.",
+ "key_points": [
+  "The Justice Department says the normal two-year limit to recover TerrAscend's refund expired in June 2026.",
+  "If the case is dismissed, the government says it could refile only by proving fraud or a material misstatement.",
+  "TerrAscend turned down an offer on 2 December to move the lawsuit to Delaware, where it is incorporated.",
+  "The motion to dismiss is now set for 19 January 2027, not 4 January."
+ ],
+ "body": [
+  "The federal government has admitted that it may get only one shot at recovering an $8.36 million tax refund from the cannabis company TerrAscend. In a 35-page filing in New Jersey federal court, Justice Department lawyers said that the standard deadline for this kind of lawsuit passed in June 2026. If the judge throws the case out, they warned, the claim could be lost unless they can prove fraud or misrepresentation. The Marijuana Herald obtained the filing and reported it on 29 December.",
+  "The admission raises the value of what had looked like a dry procedural dispute. TerrAscend has not asked the court to decide whether Section 280E applied to it. It says the government sued in the wrong place and in the wrong way. If that argument wins outright, the larger tax question may never be reached.",
+  "## How the clock ran down",
+  "Federal law gives the government two years to sue for a refund it paid by mistake. The limit stretches to five years if any part of the refund was induced by fraud or by misrepresenting a material fact.",
+  "The Internal Revenue Service issued TerrAscend's cheque on 18 June 2024, and the company deposited it on 26 June. The government sued on 18 May 2026. That was 31 days before the second anniversary of the cheque. The case was filed in time, but a new one today would not be, at least under the two-year rule.",
+  "The five-year window would run to June 2029. Using it would mean proving fraud or a material misstatement, a much harder task than showing that a refund was wrong. The company would be expected to fight that hard, since the claim goes to its honesty as well as its tax position.",
+  "## The Delaware offer",
+  "The government has asked for a fallback. If Judge Esther Salas finds that New Jersey has no jurisdiction over TerrAscend, it wants the case transferred to Delaware and not dismissed. A transfer would keep the original filing alive.",
+  "Exhibits show that it first tried to reach that result by agreement. On 1 December a Justice Department lawyer offered to move the case to Delaware and serve a new summons. TerrAscend's lawyer declined the next day and said the company would continue to seek dismissal. The offer and the refusal make sense together. For the government, a transfer removes most of the risk. For TerrAscend, it would give away its best chance of ending the case early.",
+  "The government has also reserved a third argument: that suing in the wrong district paused the clock.",
+  "> The question for the judge is no longer only where this case belongs. It is whether the government gets to have a case at all.",
+  "## What is at stake in dollars",
+  "The refund was $8,360,683.19. It came from an amended 2020 return on which TerrAscend claimed about $64.6 million of business deductions that it had left out the first time because of Section 280E. That section denies most deductions to businesses that deal in Schedule I or II drugs.",
+  "Interest adds to it. A demand letter dated 6 April 2026 put the total at $9,533,191. By our arithmetic, that is $1,172,508 on top of the refund, or about 14%. The figure keeps growing while the case continues.",
+  "The government also says that the IRS paid the refund without a review that the law requires from Congress's Joint Committee on Taxation. That is a mistake by the tax agency, not the company. It helps the government argue that the payment was in error.",
+  "## Why other operators are watching",
+  "TerrAscend is not the only cannabis company to take the view that 280E should not have applied to it. Some have filed amended returns, and others have simply paid tax as if the section did not bind them. The outcome here will not decide who is right about that. It will show how much time and care the government needs when it wants money back.",
+  "The lesson on timing cuts both ways. For a company that has received a refund, two years after payment is a real milestone, though not a complete shield, because of the five-year rule. For the government, the lesson is to sue early and in the right district.",
+  "Rescheduling does not settle the matter. State-licensed medical marijuana moved to Schedule III on 28 April 2026, which takes medical sales outside 280E from this year. TerrAscend's return covers 2020. As we reported on 5 December, the company has said that it does not consider a loss probable and had set aside nothing for the case as of 30 September.",
+  "## What to watch",
+  "A filing on 28 December confirmed that the motion to dismiss has moved from 4 January to 19 January 2027. The judge can rule on the papers after that. If the case survives, the two sides must hand in a joint discovery plan by 15 February, before a conference on 22 February. A transfer to Delaware would reset much of that schedule but keep the claim alive. Dismissal would test whether the government is ready to allege fraud."
+ ],
+ "sources": [
+  {
+   "name": "26 U.S.C. 6532: time limits for refund suits",
+   "url": "https://www.law.cornell.edu/uscode/text/26/6532"
+  },
+  {
+   "name": "26 U.S.C. 7405: recovery of erroneous refunds",
+   "url": "https://www.law.cornell.edu/uscode/text/26/7405"
+  },
+  {
+   "name": "The Marijuana Herald: DOJ filing in the TerrAscend case",
+   "url": "https://themarijuanaherald.com/2026/12/doj-terrascend/"
+  },
+  {
+   "name": "The Marijuana Herald: court sets 22 February conference",
+   "url": "https://themarijuanaherald.com/2026/12/federal-court-sets-february-22-conference-in-terrascends-8-36-million-marijuana-tax-refund-lawsuit/"
+  },
+  {
+   "name": "26 U.S.C. 280E",
+   "url": "https://www.law.cornell.edu/uscode/text/26/280E"
+  },
+  {
+   "name": "MetaFlora News: TerrAscend refund case slips to January",
+   "url": "https://news.metaflora.xyz/2026/12/05/terrascend-280e-tax-refund-lawsuit-doj-extension-4-january-2027/"
+  }
+ ],
+ "visual": {
+  "motif": "gavel",
+  "big": "$8.36M",
+  "label": "tax refund the government wants back"
+ },
+ "banner": {
+  "title": "One Shot at an $8.36M Refund",
+  "highlight": [
+   "$8.36M",
+   "REFUND"
+  ],
+  "sub": "DOJ says its two-year window to sue has closed",
+  "divider": "Tax desk",
+  "points": [
+   {
+    "icon": "coin",
+    "text": "$64.6M deductions claimed"
+   },
+   {
+    "icon": "gavel",
+    "text": "Motion set for 19 January"
+   },
+   {
+    "icon": "pin",
+    "text": "Delaware transfer sought"
+   }
+  ],
+  "corner": [
+   "TERRASCEND",
+   "TAX",
+   "COURT",
+   "280E"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-19",
+   "text": "TerrAscend's motion to dismiss the $8.36 million tax refund case is due for consideration"
+  },
+  {
+   "date": "2027-02-22",
+   "text": "Scheduling conference in the TerrAscend tax refund case"
+  }
+ ],
+ "tags": [
+  "TerrAscend",
+  "Section 280E",
+  "Courts",
+  "New Jersey"
+ ],
+ "image_prompt": "Premium product still life: a stopped silver pocket watch lying on a neat stack of silver coins beside a small glass jar of dried cannabis flower, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A stopped pocket watch on a stack of coins beside a jar of cannabis flower",
+ "x_post": "The Justice Department says its two-year window to sue over TerrAscend's $8.36M tax refund closed in June 2026. If a judge dismisses the case, it may get another try only by proving fraud or a misstatement.",
+ "breaking": false
+}

@@ -1,0 +1,115 @@
+{
+ "id": "eu-batteries-regulation-18-february-2027-cannabis-vapes-removable-battery-article-11-cbd-disposables",
+ "edition": "2026-12-30-am",
+ "rank": 6,
+ "published": "2026-12-30T06:15:11+02:00",
+ "cat": "Europe",
+ "headline": "EU battery rule from 18 February 2027 hits sealed cannabis vapes",
+ "dek": "New devices sold in the EU must have batteries users can remove. Glued-in disposable CBD vapes would not comply, and no exemption names vaporizers.",
+ "key_points": [
+  "From 18 February 2027, products newly placed on the EU market need portable batteries that users can remove and replace.",
+  "Disposable vapes with glued or soldered cells cannot meet that test; stock already on the market can still be sold.",
+  "The Commission widened the exemptions in October 2026, but its list does not mention vaporizers.",
+  "The rule also applies in Northern Ireland, while Great Britain keeps older battery rules for now."
+ ],
+ "body": [
+  "A European battery law will soon do what few cannabis rules have managed: change the hardware. From 18 February 2027, any product with a portable battery that is newly placed on the EU market must let the user take the battery out and replace it. That covers vape pens, disposable devices, cartridge batteries and portable vaporizers.",
+  "The rule is Article 11 of the EU Batteries Regulation, Regulation (EU) 2023/1542. It is not a cannabis law and does not ban vaping. For a disposable device with a glued-in cell, though, the effect is much the same, as Germany's Hanf Magazin set out in an analysis on 28 December. The deadline falls 50 days after this edition.",
+  "## What the rule requires",
+  "A battery must be easy to remove at any time in the product's life. Under the regulation, as Hanf Magazin explains, that means with tools anyone can buy. Special tools are allowed only if they come free with the product. Heat, solvents and tools that only the maker supplies are ruled out.",
+  "Taking the battery out is only half of it. A compatible replacement must work without harming the device's performance or safety. Makers must keep spare batteries available for five years after the last unit of a model is sold, at a fair price. They may not use software to block other compatible batteries. Instructions must come with the product and stay online.",
+  "## Which devices are affected",
+  "The closer a device is to single use, the bigger the problem. A vaporizer with a swappable cell already complies. A welded disposable never will. In between are the many slim pens with a soldered lithium cell, the most common design on the market today.",
+  "In Germany the two exposed groups are CBD disposables, sold in head shops and online, and the battery units used with screw-on cartridges. THC cartridges are not a legal retail product there in any case, so the rule changes nothing for them. Mains-powered vaporizers and anything that uses a flame are outside it.",
+  "> Regulators have argued for years about what goes into a vape. This rule asks a simpler question: can you open it?",
+  "## No carve-out for vaporizers",
+  "The Commission has already used its power to add exceptions. A delegated regulation adopted in July and published on 22 October 2026 lists products whose batteries need only be removable by professionals. The list covers certain washable and wearable devices, medical imaging and radiotherapy equipment, laboratory diagnostics, some toys until July 2030, food thermometer probes, equipment for explosive atmospheres, body-worn drug injectors and roof-mounted farm electronics.",
+  "We read the adopted text. It does not mention vaporizers, inhalers or e-cigarettes. A maker of medical cannabis vaporizers should not assume that medical status helps, because the medical entries are narrow. The body-worn drug delivery entry is for medicines given under the skin, not inhaled ones.",
+  "Could that change? The Commission can add more products. The first round took more than a year from the call for applications, which opened in February 2025, to publication. Another round before 18 February looks very unlikely.",
+  "## Stock on shelves is safe, for a while",
+  "The duty falls on whoever first places a product on the EU market: the manufacturer or the importer. A device that was already on the market before 18 February does not become illegal to sell. Shops can run down their stock, and owners do not have to do anything.",
+  "That turns the deadline into a purchasing question. Importers have about seven weeks to bring in current models. After that, every new unit must comply. Retailers should ask suppliers now which products will still be delivered in March, and ask for the instructions and spare-parts commitment that the law requires.",
+  "## The UK is split",
+  "The regulation applies directly in Northern Ireland under the Windsor Framework. UK government guidance gives the same date, and new Northern Ireland regulations made in 2026 create penalties for breaches. Great Britain still follows its 2008 battery rules, which ask that batteries be readily removable. London has said it will consult on a regime for the whole UK that matches the EU's.",
+  "For companies that serve both markets from one warehouse, the simplest course is likely to be one compliant design. Building a sealed version for Great Britain alone makes less sense if the rules there are heading the same way.",
+  "## Enforcement is the weak point",
+  "The law is clear on principle and less so in practice. Hanf Magazin points out that most of these devices are imported and sold online, where checks are thin. A responsible importer could redesign its range and still compete with parcels that nobody inspects. National market surveillance authorities will decide how level the field is.",
+  "There is grey area in the wording as well. What counts as an ordinary tool is left partly to Commission guidelines. A pen that opens with a standard screwdriver looks safe. One that needs a pry tool is harder to call.",
+  "## What to watch",
+  "The first test is 18 February 2027. Look for device brands announcing new models with replaceable cells, and for sealed products being cleared at a discount before then. After that, the signal will be the first enforcement cases by national authorities, and whether the UK opens its promised consultation."
+ ],
+ "sources": [
+  {
+   "name": "European Commission: delegated regulation on battery removability, C(2026) 5031 (Council document 12056/26)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-12056-2026-INIT/en/pdf"
+  },
+  {
+   "name": "Hanf Magazin: built-in batteries in vape pens from 18 February 2027 (German)",
+   "url": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/eu-batterieverordnung-2027-vape-pens-wechselbarer-akku/"
+  },
+  {
+   "name": "UL Solutions: EU expands battery removability derogations",
+   "url": "https://www.ul.com/news/eu-expands-portable-battery-removability-derogations"
+  },
+  {
+   "name": "GOV.UK: EU batteries regulations in Northern Ireland",
+   "url": "https://www.gov.uk/guidance/eu-batteries-regulations-in-northern-ireland"
+  },
+  {
+   "name": "European Commission: battery removability guidelines",
+   "url": "https://environment.ec.europa.eu/publications/guidelines-facilitate-harmonised-application-provisions-removability-and-replaceability-portable-and_en"
+  }
+ ],
+ "visual": {
+  "motif": "calendar",
+  "big": "18 Feb",
+  "label": "EU removable battery rule starts",
+  "mon": "FEB",
+  "day": "18"
+ },
+ "banner": {
+  "title": "EU Battery Rule Hits Sealed Vapes",
+  "highlight": [
+   "BATTERY",
+   "VAPES"
+  ],
+  "sub": "Users must be able to replace the cell from 18 February",
+  "divider": "Europe desk",
+  "points": [
+   {
+    "icon": "chip",
+    "text": "Glued-in cells fail the test"
+   },
+   {
+    "icon": "doc",
+    "text": "No vaporizer exemption"
+   },
+   {
+    "icon": "globe",
+    "text": "Applies in N. Ireland too"
+   }
+  ],
+  "corner": [
+   "EUROPE",
+   "VAPES",
+   "HARDWARE",
+   "CBD"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-02-18",
+   "text": "EU rule on removable portable batteries takes effect, covering vape devices"
+  }
+ ],
+ "tags": [
+  "Europe",
+  "Germany",
+  "CBD",
+  "United Kingdom",
+  "Product safety"
+ ],
+ "image_prompt": "Premium product still life: a sleek matte black vape pen opened in two parts with a small bare silver cylindrical battery cell lying beside it and a green hemp leaf, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A black vape pen opened in two parts beside a silver battery cell and a hemp leaf",
+ "breaking": false
+}

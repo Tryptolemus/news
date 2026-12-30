@@ -1,0 +1,116 @@
+{
+ "id": "minnesota-ocm-terminally-ill-medical-cannabis-426-patients-symptom-relief-four-months-december-2026",
+ "edition": "2026-12-30-am",
+ "rank": 7,
+ "published": "2026-12-30T06:15:11+02:00",
+ "cat": "Science",
+ "headline": "Minnesota: terminally ill patients report relief with cannabis",
+ "dek": "State data on 426 patients show over half with serious anxiety, depression or sleep trouble improved within four months. Pain improved least, by one account.",
+ "key_points": [
+  "Minnesota's cannabis office followed 426 terminally ill patients for four months after their first medical purchase.",
+  "Vomiting improved most often, in 64.8% of those with moderate to severe symptoms; pain improved in 34.2%, by one press account.",
+  "Fifteen patients reported side effects they called severe, most often brain fog.",
+  "There was no comparison group, so the results cannot show that cannabis caused the improvement."
+ ],
+ "body": [
+  "More than half of terminally ill patients who began using medical cannabis in Minnesota with serious anxiety, depression, poor sleep or loss of appetite reported a clear improvement within four months. The findings come from the state's Office of Cannabis Management, which looked at 426 patients in its medical program.",
+  "The results are encouraging for a group with few good options, and they come with real limits. Patients rated their own symptoms, and nobody was compared with similar patients who did not use cannabis. The figures describe what patients experienced. They do not prove what caused it.",
+  "## What improved, and by how much",
+  "Researchers counted an improvement when a symptom score fell by at least 30%. They looked only at people whose symptom was moderate to severe when they enrolled. The Marijuana Herald reported the main figures:",
+  "Vomiting improved in 64.8% of patients who had qualified because of nausea or severe vomiting. Depression improved in 57.1%, sleep problems in 53.6% and anxiety in 53.5%. Appetite loss improved in 52.6% of those who had qualified because of severe wasting. Nausea improved in 49.2%.",
+  "Pain came last in the Herald's account. Of patients who qualified because of severe or chronic pain and reported moderate to severe pain, 34.2% reached the 30% mark. Put the other way, about two in three did not.",
+  "## Why the pain figure stands out",
+  "Pain is a main reason for using medical cannabis, so the weakest result deserves attention. It fits the wider evidence. As we reported on 25 December, a review of 94 randomized trials found that cannabis medicines gave small pain relief on average, and that the benefit faded by week 12.",
+  "There are possible explanations. Pain in terminal illness often gets worse as the disease advances. A patient whose pain stays level over four months may be doing better than expected. A study without a comparison group cannot tell that apart from no effect at all.",
+  "> For the dying, the strongest signal here is not pain relief. It is fewer bad nights, less vomiting and a little more appetite.",
+  "## Side effects",
+  "Most side effects were mild, with dry mouth the most common. Fifteen patients reported effects that they rated as severe, most often brain fog. If all 426 patients were asked, that is about 3.5%. For people near the end of life, mental clarity can matter as much as comfort, so this is a point for patients and their care teams to weigh together.",
+  "The study included many product types: inhaled cannabis, gummies, pills, lozenges, sprays and tinctures. That reflects real use, but it means the results do not show which product or dose worked best.",
+  "## How to read the numbers",
+  "Three cautions apply. First, symptoms change on their own, and people often enroll when they feel worst. Some improvement would be expected in any case. Second, patients knew what they were taking and had chosen to pay for it, which tends to lift self-reported scores. Third, very sick patients may stop answering surveys, so those who remain may be the ones who were doing better.",
+  "Press accounts also differ. ABC 6 News said that nearly 600 patients reported symptoms, while the Herald gives 426. ABC 6 also puts pain among the symptoms that improved in more than half of patients, against the Herald's 34.2%. We used the Herald's more detailed figures. We were not able to open the state's full report to settle the difference, so treat the percentages, and the pain result above all, as reported by the press.",
+  "The office itself is measured in its claims. Its executive director, Eric Taubel, said that medical cannabis gives these patients options for easing symptoms and some control at a hard time.",
+  "## Who qualifies in Minnesota",
+  "Terminal illness has been a qualifying condition since the program was created in 2014. State law sets a specific test. The patient must have a probable life expectancy of under one year. The illness or its treatment must also cause severe or chronic pain, nausea or severe vomiting, or severe wasting.",
+  "Anxiety, depression and poor sleep are not on that short list. Yet they are among the symptoms that improved most often. That is an interesting result for states deciding how to write their own rules for end-of-life patients.",
+  "Access is about to change too. Under a law passed in 2026, Minnesota is merging its medical and adult-use supply chains, and the new system starts on 1 January 2027. Patients will be able to choose any cannabis product carried by a licensed medical dispensary and buy it as medical. The state says this should help areas where medical access has been limited.",
+  "## What to watch",
+  "The next step for the evidence would be a controlled trial in hospice or palliative care, which could separate the effect of cannabis from the course of illness. In the near term, watch whether more states follow Washington, whose hospitals and care homes must allow medical cannabis for terminally ill patients from 1 January. Studies such as this one will be cited in those debates, and the limits deserve to be cited with them."
+ ],
+ "sources": [
+  {
+   "name": "Minnesota Statutes 342.01: qualifying medical conditions",
+   "url": "https://www.revisor.mn.gov/statutes/cite/342.01"
+  },
+  {
+   "name": "The Marijuana Herald: Minnesota terminal illness findings",
+   "url": "https://themarijuanaherald.com/2026/12/study-terminally-ill-marijuana/"
+  },
+  {
+   "name": "ABC 6 News (KAAL): relief for terminally ill patients",
+   "url": "https://www.kaaltv.com/news/top-news/new-study-shows-medical-cannabis-providing-relief-for-terminally-ill/"
+  },
+  {
+   "name": "Minnesota Office of Cannabis Management: bulletin, 23 December 2026",
+   "url": "https://content.govdelivery.com/accounts/MNOCM/bulletins/436ae93"
+  },
+  {
+   "name": "MetaFlora News: cannabis pain trials review",
+   "url": "https://news.metaflora.xyz/2026/12/25/cannabis-pain-trials-94-rcts-0-42-points-ariel-florida-virginia-patient-surveys-94-percent/"
+  },
+  {
+   "name": "MetaFlora News: Washington hospitals and medical cannabis",
+   "url": "https://news.metaflora.xyz/2026/12/28/washington-ryans-law-hb-2152-hospitals-nursing-homes-medical-cannabis-1-january-2027-oregon-hb-4142/"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "426",
+  "label": "terminally ill patients followed in Minnesota"
+ },
+ "banner": {
+  "title": "Relief Reported Near Life's End",
+  "highlight": [
+   "RELIEF"
+  ],
+  "sub": "Minnesota tracked 426 terminally ill patients",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "Vomiting eased in 64.8%"
+   },
+   {
+    "icon": "chart",
+    "text": "Pain eased in 34.2%"
+   },
+   {
+    "icon": "doc",
+    "text": "No comparison group"
+   }
+  ],
+  "corner": [
+   "MINNESOTA",
+   "PATIENTS",
+   "RESEARCH",
+   "CARE"
+  ]
+ },
+ "watch": [
+  {
+   "date": "2027-01-01",
+   "text": "Minnesota merges its medical and adult-use cannabis supply chains"
+  }
+ ],
+ "tags": [
+  "Minnesota",
+  "Medical cannabis",
+  "Research",
+  "Pain",
+  "Mental health",
+  "Sleep"
+ ],
+ "image_prompt": "Premium product still life: a small amber glass tincture bottle with a dropper beside a single white lily bloom and a softly glowing candle, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "An amber tincture bottle beside a white lily and a glowing candle",
+ "breaking": false
+}
