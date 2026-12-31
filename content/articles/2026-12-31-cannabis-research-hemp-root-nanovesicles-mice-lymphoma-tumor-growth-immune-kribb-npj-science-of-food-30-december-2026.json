@@ -1,0 +1,98 @@
+{
+  "id": "cannabis-research-hemp-root-nanovesicles-mice-lymphoma-tumor-growth-immune-kribb-npj-science-of-food-30-december-2026",
+  "edition": "2026-12-31-am",
+  "rank": 7,
+  "published": "2026-12-31T06:13:18+02:00",
+  "cat": "Science",
+  "headline": "Cannabis root particles slow tumors in mice in small Korean study",
+  "dek": "Particles from lab-grown cannabis roots slowed lymphoma growth in mice, a 30 December 2026 paper reports. The groups had five animals and one dose.",
+  "key_points": [
+    "Researchers at South Korea's KRIBB gave mice tiny particles taken from cannabis roots grown in liquid culture.",
+    "Tumors grew more slowly and weighed less than in untreated mice, and some immune responses were stronger.",
+    "The cancer test used five mice per group, one dose and no comparison drug.",
+    "No people were treated, and the authors say absorption and long-term safety still have to be studied."
+  ],
+  "body": [
+    "Cannabis roots are normally composted. A study published on 30 December 2026 suggests they may contain something worth a closer look, though it is a very early step. South Korean researchers report that microscopic particles from lab-grown cannabis roots slowed the growth of lymphoma tumors in mice and strengthened parts of their immune response.",
+    "The paper appeared in npj Science of Food, a peer-reviewed journal. The work was led by the Korea Research Institute of Bioscience and Biotechnology, known as KRIBB. The evidence comes from cells and mice only. It says nothing yet about whether the particles would help a person with cancer.",
+    "## What the particles are",
+    "Plants release tiny bubbles wrapped in a fatty membrane, called nanovesicles. They carry small molecules between cells. The ones in this study averaged 113 nanometers across, several hundred times thinner than a human hair.",
+    "The team did not dig up roots. They infected cannabis tissue with a soil bacterium that makes plants sprout fine, fast-growing \"hairy roots\", a common laboratory technique. They then grew one selected root line in flasks of liquid for two weeks and filtered out the particles.",
+    "The study was not about THC or CBD. The authors say they were interested in the vesicles as a whole and not in producing particular cannabinoids. Their chemical profile pointed to fatty acid and amino acid compounds that earlier research has linked to immune activity, although they describe those identifications as tentative.",
+    "## What happened in the mice",
+    "There were two animal experiments. In the first, mice received cyclophosphamide, a chemotherapy drug that depletes immune cells. Those also given the particles by mouth recovered more of their T cells and had less immune cell death in the spleen. One liver marker that the drug had raised came down, while others did not differ.",
+    "In the second, mice were implanted with E.G7 cells, a lymphoma line widely used in immune research. Treated animals received 10 milligrams per kilogram by mouth. Over measurements from day 6 to day 22, their tumors grew more slowly, and the tumors weighed less at the end. Body weight did not differ significantly between the treated and untreated tumor groups.",
+    "The researchers also saw more of the T cells that attack tumors and fewer regulatory T cells, which hold the immune system back. In cell tests, the particles activated dendritic cells, which show the immune system what to attack. That effect depended on two receptors, TLR2 and TLR4.",
+    "> The interesting claim is about a root, a membrane and an immune cell. It is not a claim about smoking or eating cannabis.",
+    "## Why caution is needed",
+    "The authors list the weaknesses themselves. The tumor test had a small sample, five mice in each group. It used a single dose and had no positive control, meaning no established treatment to compare with. Immune cells were examined in the spleen, not inside the tumors, so the study cannot show that they caused the tumors to slow.",
+    "Nor did the team measure how much of an oral dose is absorbed or where it goes in the body. The particles stayed stable under simulated stomach and gut conditions, which is encouraging for a pill. It does not prove that they reach the bloodstream.",
+    "E.G7 is also a forgiving model. The cells are engineered to carry a protein that mouse immune systems recognise easily, so treatments that stimulate immunity often look good against them. Many results at this stage fail to carry over to patients. We would class this as preclinical evidence, the lowest rung for any medical claim.",
+    "There is a safety question too. Stimulating the immune system can cause harm as well as benefit, and the paper calls for long-term safety work before any clinical use.",
+    "## What it could mean for the industry",
+    "If later work supports the findings, the commercial appeal would lie in the production method. Root cultures grow indoors in tanks, without soil, pesticides or seasons. A single line can be repeated batch after batch, which is hard to achieve with field crops and is what drug regulators want to see.",
+    "The legal position would need care. The material comes from Cannabis sativa, and whether an extract with little or no THC counts as a controlled substance differs between countries. The paper does not address that point.",
+    "For hemp and cannabis growers, there is no product to sell here. Ordinary field roots are not what was tested, and nothing in the paper supports root teas, powders or supplements as a treatment for cancer. Any company that makes such a claim would be far ahead of the evidence, and people being treated for cancer should discuss any supplement with their doctors.",
+    "## Where it fits",
+    "Cannabis and cancer research has mostly looked at cannabinoids, usually for symptoms such as nausea and pain. Particles from plants are a separate and younger field, in which similar vesicles from other species are being studied as possible carriers for drugs. This paper joins the two by using cannabis as the source, which is why it is notable despite its size.",
+    "## What to watch",
+    "The useful follow-up would be a larger mouse study with several doses, a comparison drug and a look inside the tumors. Independent repetition by another laboratory would count for more than any single new result. Until then, the finding is a reason for more research and not a treatment."
+  ],
+  "sources": [
+    {
+      "name": "npj Science of Food: hairy root-derived nanovesicles from Cannabis sativa (30 December 2026)",
+      "url": "https://doi.org/10.1038/s41538-026-01158-y"
+    },
+    {
+      "name": "Springer Nature: article page and abstract",
+      "url": "https://link.springer.com/article/10.1038/s41538-026-01158-y"
+    },
+    {
+      "name": "The Marijuana Herald: cannabis root vesicle study",
+      "url": "https://themarijuanaherald.com/2026/12/study-marijuana-root-derived-nanovesicles-suppress-tumor-growth-and-reduce-chemotherapy-induced-immune-suppression/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "113 nm",
+    "label": "average width of the cannabis root particles"
+  },
+  "banner": {
+    "title": "Cannabis Roots Tested on Tumors",
+    "highlight": [
+      "ROOTS",
+      "TUMORS"
+    ],
+    "sub": "Early mouse study from South Korea, no human data",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Lab-grown root cultures"
+      },
+      {
+        "icon": "cube",
+        "text": "Five mice per group"
+      },
+      {
+        "icon": "shield",
+        "text": "No human evidence yet"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "ROOTS",
+      "IMMUNITY",
+      "MICE"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "South Korea",
+    "Hemp"
+  ],
+  "image_prompt": "Premium product still life: a glass laboratory flask of clear liquid filled with fine white branching plant roots, a single green cannabis seedling leaf resting beside it, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "A glass flask of fine white plant roots in liquid beside a green cannabis leaf",
+  "breaking": false
+}
