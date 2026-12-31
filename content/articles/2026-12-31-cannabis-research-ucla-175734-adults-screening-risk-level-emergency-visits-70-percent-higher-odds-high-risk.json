@@ -1,0 +1,111 @@
+{
+  "id": "cannabis-research-ucla-175734-adults-screening-risk-level-emergency-visits-70-percent-higher-odds-high-risk",
+  "edition": "2026-12-31-pm",
+  "rank": 8,
+  "published": "2026-12-31T18:13:33+02:00",
+  "cat": "Science",
+  "headline": "Cannabis research: only high-risk users had more emergency visits",
+  "dek": "A UCLA study of 175,734 primary care patients found 70% higher odds of an emergency visit in the highest-risk 0.3%, and lower odds in lighter users.",
+  "key_points": [
+    "Researchers followed 175,734 adults who answered questions about cannabis before a routine doctor's visit in Southern California.",
+    "The 0.3% judged at high risk of cannabis use disorder had 70% higher adjusted odds of an emergency visit than non-users.",
+    "People at low or moderate risk had lower odds than non-users, which the authors say does not show that cannabis protects health.",
+    "The study is observational, and the high-risk group was small."
+  ],
+  "body": [
+    "How a person uses cannabis may tell a doctor more than whether they use it. A study of 175,734 adults at a large health system in Southern California found that only patients at high risk of cannabis use disorder had higher odds of going to an emergency department. People with lower-risk use had lower odds than those who did not use it at all.",
+    "The paper appeared online on 9 December 2026 in the Journal of General Internal Medicine and is indexed on PubMed. New coverage on 31 December brought it to wider attention. It was led by Darren Lov of the University of California, Los Angeles.",
+    "## What the researchers did",
+    "Before a new-patient or yearly check-up, adults at UCLA Health fill in a questionnaire about tobacco and cannabis. The team used answers given between January 2021 and June 2023. Of 235,009 patients with a suitable visit, 175,734 completed it, or about three in four.",
+    "The questions come from a screening tool developed by the World Health Organization. It asks about recent use and its effects on daily life, then produces a score. A score of 7 or less counts as low risk, 8 to 26 as moderate, and 27 or more as high.",
+    "The researchers then checked health records for emergency visits and hospital stays. Half of the patients were followed for about nine months or longer. The team adjusted for age, sex, race and ethnicity, tobacco use and existing illnesses.",
+    "## What they found",
+    "About 17% of patients had used cannabis in the previous three months. Most of them, 11.1% of everyone in the study, were at low risk. Another 5.6% were at moderate risk. Only 0.3%, which is roughly 530 people, were at high risk.",
+    "Overall, 3.9% of patients visited an emergency department at least once and 1.3% were admitted to hospital.",
+    "The high-risk group had 70% higher adjusted odds of an emergency visit than people who reported no use. The plausible range runs from 19% to 144% higher. That is wide, because the group is small, but it stays above zero.",
+    "For hospital stays, the high-risk group's odds were 63% higher, but the range included no difference. The study therefore cannot say whether high-risk use is linked to admission.",
+    "## The surprising part",
+    "Low-risk users had 22% lower odds of an emergency visit than non-users and 40% lower odds of a hospital stay. For moderate-risk users the figures were 15% and 30% lower. All four results passed the usual statistical tests.",
+    "It would be easy to turn that into a health claim, and it would be wrong. The authors say the results do not show that cannabis protects anyone. People who use a little cannabis may differ from non-users in ways the records do not capture, such as income, activity or general health. Some non-users may avoid cannabis because they are already ill.",
+    "The study adjusted for known illnesses, but no adjustment catches everything.",
+    "> A yes-or-no question about cannabis groups an occasional user with someone in trouble. This study shows how much that hides.",
+    "## Tobacco is part of the picture",
+    "The high-risk group was different in other respects. Its members were younger and more often male. Some 62% also reported using tobacco, compared with 4.4% of people who did not use cannabis.",
+    "The researchers took tobacco into account. Even so, a group in which most people smoke is likely to have other health and social pressures, and these could explain part of the extra emergency care. High-risk cannabis use may be a marker of wider difficulty as well as a problem in itself.",
+    "## How strong is the evidence?",
+    "We would call it moderate for the link and weak for any cause. The strengths are its size, the use of routine care rather than volunteers, and a tested questionnaire.",
+    "The limits are clear as well. It is observational. Patients reported their own use, and some will have understated it. Use was measured once, so later changes were missed. It covers a single health system in a state where cannabis is legal. It also does not say why people went to the emergency department, so the visits may have had nothing to do with cannabis.",
+    "The work was funded by California's Tobacco-Related Disease Research Program and by the state's Department of Cannabis Control. The authors reported no conflicts of interest.",
+    "## What it means in practice",
+    "The authors suggest using the score as one sign that a patient may need a closer look. They do not suggest using it alone to predict who will need emergency care. The study did not test whether acting on a high score helps.",
+    "For patients, a short questionnaire may lead to a more useful conversation than a tick in a box. Someone who uses cannabis lightly can expect less concern, and someone who is struggling has a better chance of being noticed.",
+    "For the industry, the result supports a point that is often lost in public debate. Harm is concentrated. As we reported on 26 December, a Swiss trial of legal supply recorded falling problem use among 334 adults. Both studies suggest that the pattern of use is a better target for policy than the number of users.",
+    "## What to watch",
+    "The next step would be a trial that offers support to patients with high scores and counts emergency visits afterwards. Data on the reasons for those visits would also help. Other health systems already hold similar questionnaires, so an independent check of the lower-risk result should be possible, and it is the finding that most needs one."
+  ],
+  "sources": [
+    {
+      "name": "Lov et al., Journal of General Internal Medicine (DOI)",
+      "url": "https://doi.org/10.1007/s11606-026-11040-y"
+    },
+    {
+      "name": "PubMed record 43161558",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161558/"
+    },
+    {
+      "name": "Medscape: summary of the study",
+      "url": "https://www.medscape.com/viewarticle/low-and-moderate-risk-cannabis-use-linked-fewer-ed-visits-2026a1001d7z"
+    },
+    {
+      "name": "Bioengineer.org: study report, 31 December 2026",
+      "url": "https://bioengineer.org/high-risk-cannabis-screening-linked-to-more-emergency-visits/"
+    },
+    {
+      "name": "MetaFlora News: Swiss supply trial",
+      "url": "https://news.metaflora.xyz/2026/12/26/switzerland-grashaus-projects-cannabis-pilot-extended-2030-weed-care-study-334-adults-problem-use-falls/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "0.3%",
+    "label": "of patients were at high risk in the UCLA study"
+  },
+  "banner": {
+    "title": "Risk Level Beats Yes or No",
+    "highlight": [
+      "RISK LEVEL"
+    ],
+    "sub": "UCLA study links only high-risk use to more ER visits",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "175,734 adults studied"
+      },
+      {
+        "icon": "chart",
+        "text": "High risk: 70% higher odds"
+      },
+      {
+        "icon": "doc",
+        "text": "A link, not a cause"
+      }
+    ],
+    "corner": [
+      "RESEARCH",
+      "UCLA",
+      "SCREENING",
+      "HEALTH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Mental health",
+    "California",
+    "Cannabis use disorder"
+  ],
+  "image_prompt": "Premium product still life: a clean stethoscope coiled around a small glass jar of cannabis flower, with three plain glass vials filled to low, medium and high levels, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "A stethoscope around a jar of cannabis flower beside three vials filled to different levels",
+  "breaking": false
+}

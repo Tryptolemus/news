@@ -1,0 +1,115 @@
+{
+  "id": "quebec-sqdc-website-offline-27-december-2026-cybersecurity-incident-orckestra-online-cannabis-orders",
+  "edition": "2026-12-31-pm",
+  "rank": 5,
+  "published": "2026-12-31T18:13:33+02:00",
+  "cat": "Tech",
+  "headline": "Quebec's SQDC cannabis site offline after supplier cyber incident",
+  "dek": "Online orders at Quebec's state cannabis retailer have been suspended since 27 December 2026. Its 114 stores are open, and it is not known if data was taken.",
+  "key_points": [
+    "The SQDC took its website and online ordering offline on 27 December after a security incident at an outside technology supplier.",
+    "It says its own systems were not affected and that the supplier has no access to customers' banking or payment data.",
+    "Whether other customer information was exposed is still unknown, and an outside firm is investigating.",
+    "Online sales are about 4% of the SQDC's total, so the commercial damage is limited while stores stay open."
+  ],
+  "body": [
+    "Quebec's government-owned cannabis retailer has been unable to sell online since 27 December 2026. The Société québécoise du cannabis, known as the SQDC, suspended its website and ordering service after what it calls a cybersecurity incident at an outside technology supplier.",
+    "All 114 stores continue to trade. The SQDC says the systems it runs itself were not touched. It has not said when the site will return, and it told CBC News that it does not yet know whether customer data was compromised.",
+    "## What is known",
+    "The site went down on a Sunday. At first the SQDC spoke only of technical difficulties. On 30 December it confirmed in a Facebook post and in statements to the press that there had been a security incident at a supplier and that it had switched off its online services as a precaution.",
+    "An outside firm is investigating. The SQDC says the supplier has no access to customers' banking or payment details, so it does not expect those to be affected. It has promised an update when it has more to report.",
+    "It has not described the type of attack, said who was behind it or mentioned a ransom demand. Anything beyond that is guesswork for now.",
+    "## The supplier behind the site",
+    "The SQDC did not name the company. La Presse and Radio-Canada both report that its online store runs on a platform from Orckestra, a Quebec commerce software firm. Radio-Canada describes Orckestra as a subsidiary of Mediagrif, based in Longueuil.",
+    "The sporting goods chain Sports Experts uses the same supplier, and its website has been down over the same period. Orckestra's own site was also offline when both outlets published. That points to a problem at the supplier rather than an attack aimed at cannabis buyers, although no company has confirmed it.",
+    "## Why the data question matters",
+    "A leaked shopping account is unpleasant anywhere. A leaked cannabis account can be worse. A name, an address and an order history could cause trouble with an employer, a landlord, a family court or a border officer in a country where the drug is illegal.",
+    "The payment assurance is useful, but it covers only part of the risk. Contact details and purchase records are the sensitive part here, and those are what the SQDC cannot yet rule out. It has not said which categories of information its supplier holds.",
+    "Customers do not have to do anything, based on what the SQDC has said so far. Unexpected messages about an order or a refund deserve suspicion in any case, because criminals often exploit news of an outage.",
+    "> For a cannabis shop, the most sensitive data is not the card number. It is the fact that someone is a customer.",
+    "## A small part of sales",
+    "The financial effect should be modest. Online orders, including those collected in store, make up about 4% of SQDC sales, according to StratCann. In the quarter that ended on 12 September they came to C$8.1 million of C$207.5 million, as we reported on 15 November.",
+    "That works out at roughly C$96,000 a day. Five days offline, from 27 to 31 December, would put a little under C$500,000 of orders at risk. This is our estimate at the autumn pace, and holiday demand may be different. Many of those customers will simply have gone to a store.",
+    "The people with fewest options are those who live far from one. Quebec has a single legal retailer, so a customer in a remote area cannot switch to another licensed website. For them the outage closes the legal market.",
+    "The timing adds to the pressure. Stores worked shorter hours on 31 December and close on 1 January, before normal opening returns on 2 January. For one day, Quebec will have no legal place to buy cannabis at all.",
+    "## Not the first in Canada",
+    "Cannabis retail in Canada has been here before. In August 2022 a logistics company working for the Ontario Cannabis Store was attacked, and deliveries to shops and customers were delayed. Earlier that year the same agency confirmed a data leak, and the police opened an investigation.",
+    "Both cases turned on the same weakness. A provincial monopoly gathers an entire market's orders into one system, and then depends on contractors to run parts of it. When one contractor fails, there is no competitor to absorb the demand.",
+    "Quebec's public bodies have had a difficult year. In October the liquor retailer SAQ, Montreal's transit operator and the car insurance board all took sites offline because of flaws in the PHP programming language, Radio-Canada reported. StratCann found no similar outage at any other provincial cannabis retailer this week.",
+    "## What it means for operators",
+    "Producers that sell to the SQDC should see little effect if the stores stay supplied. The SQDC says its own systems are working, and nobody has reported problems with deliveries.",
+    "The lesson for private retailers is about contracts. A shop should know which supplier holds its customer records, what those records contain, and how quickly that supplier must report a problem. Keeping less data is the simplest protection of all.",
+    "## What to watch",
+    "The key announcement will be the result of the investigation, and above all whether personal information was taken. If it was, those affected would need to be told. The return of the website is the second signal. Its cost may be visible in the SQDC's results for the quarter that includes the holidays, which should follow in the new year."
+  ],
+  "sources": [
+    {
+      "name": "CBC News: SQDC statement on the incident",
+      "url": "https://www.cbc.ca/news/canada/montreal/cannabis-sqdc-website-9.7477520"
+    },
+    {
+      "name": "StratCann: SQDC confirms outage",
+      "url": "https://stratcann.com/news/quebecs-cannabis-website-down-due-to-cybersecurity-incident/"
+    },
+    {
+      "name": "La Presse: SQDC and Sports Experts sites down (French)",
+      "url": "https://www.lapresse.ca/affaires/techno/2026-12-30/incident-de-cybersecurite-chez-un-tiers/les-sites-de-la-sqdc-et-de-sports-experts-mis-hors-service.php"
+    },
+    {
+      "name": "Radio-Canada: three days offline (French)",
+      "url": "https://ici.radio-canada.ca/article/info/2310510/sqdc-cybersecurite-panne-web"
+    },
+    {
+      "name": "MetaFlora News: SQDC second quarter",
+      "url": "https://news.metaflora.xyz/2026/11/15/quebec-sqdc-bc-cannabis-sales-q2-2026/"
+    }
+  ],
+  "visual": {
+    "motif": "leaf",
+    "big": "5 days",
+    "label": "SQDC online store offline, 27 to 31 December"
+  },
+  "banner": {
+    "title": "SQDC Online Store Goes Dark",
+    "highlight": [
+      "SQDC",
+      "DARK"
+    ],
+    "sub": "A supplier's cyber incident halts Quebec's web orders",
+    "divider": "Tech desk",
+    "points": [
+      {
+        "icon": "shield",
+        "text": "Payment data not at supplier"
+      },
+      {
+        "icon": "pin",
+        "text": "114 stores still open"
+      },
+      {
+        "icon": "chart",
+        "text": "Online is 4% of sales"
+      }
+    ],
+    "corner": [
+      "QUEBEC",
+      "CYBER",
+      "RETAIL",
+      "DATA"
+    ]
+  },
+  "watch": [
+    {
+      "date": "2027-01-02",
+      "text": "SQDC stores in Quebec return to normal hours; website still has no return date"
+    }
+  ],
+  "tags": [
+    "Quebec",
+    "Canada",
+    "Market data"
+  ],
+  "image_prompt": "Premium product still life: a closed laptop with a heavy steel padlock resting on it, beside a small child-resistant cannabis jar and a single red maple leaf, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "A padlock on a closed laptop beside a cannabis jar and a red maple leaf",
+  "breaking": false
+}
