@@ -1,0 +1,103 @@
+{
+ "id": "cannabis-research-thc-single-dose-memory-encoding-45-trials-878-people-cbd-inconclusive-nature-mental-health",
+ "edition": "2027-01-01-pm",
+ "rank": 5,
+ "published": "2027-01-01T18:17:41+02:00",
+ "cat": "Science",
+ "headline": "Cannabis research: one THC dose impairs memory, 45 trials show",
+ "dek": "A Bayesian review of randomized trials, published on 24 December 2026, finds THC hits the forming of new memories hardest. CBD results are unclear.",
+ "key_points": [
+  "A review in Nature Mental Health pooled 45 randomized THC trials with 878 participants and 17 CBD trials with 479.",
+  "A single THC dose reduced accuracy in memory, attention and processing speed.",
+  "Taking in new information suffered more than recalling it later.",
+  "CBD showed no consistent effect on thinking, which the authors call inconclusive and not proof of safety."
+ ],
+ "body": [
+  "A single dose of THC makes people less accurate on tests of memory, attention and processing speed, according to one of the more careful summaries of the evidence so far. The effect is strongest when the brain is taking in new information. For CBD, the same analysis found no consistent effect.",
+  "The study was published in Nature Mental Health on 24 December 2026 by Yiling Shi, Sagnik Bhattacharyya and colleagues. It combines randomized controlled trials published up to 23 March 2025: 45 that tested THC in 878 people, and 17 that tested CBD in 479.",
+  "## What they found",
+  "The largest drop was in memory. The pooled effect was minus 0.38 on a standard scale called Hedges' g, with a 95% credible range from minus 0.51 to minus 0.25. Attention came next at minus 0.33, then processing speed at minus 0.27. None of the three ranges includes zero.",
+  "On that scale, 0.2 is usually called small and 0.5 medium. So these are small to moderate effects. They would not make most people unable to function. They are large enough to show up reliably when trials are pooled, and they could matter in tasks where a missed detail is costly.",
+  "## Learning suffers more than remembering",
+  "The most useful detail is where memory fails. The authors separated encoding, which means taking information in, from retrieval, which means getting it back out. Encoding was hit harder, by a further 0.39 on the same scale.",
+  "In everyday terms, someone who learned a list before taking THC should recall it better than someone who tries to learn the list afterwards. For patients, that bears on when to take a dose. Instructions, lessons and appointments are exactly the kind of new information that appears most exposed.",
+  "> The question for a patient is less \"will I forget?\" than \"what do I need to take in over the next few hours?\"",
+  "## Dose, and who was tested",
+  "Two factors went along with bigger attention problems: higher THC doses and a higher share of men in the trial. The dose link is what most people would expect, and it supports the usual advice to start low. The figure in the paper that shows it concerns oral THC.",
+  "The link with sex needs care. It compares whole trials with each other. It does not compare men with women inside the same trial. Studies with more men may have differed in other ways, such as the participants' previous cannabis use. It is a lead for new research and not a finding about any individual.",
+  "## What \"inconclusive\" means for CBD",
+  "The CBD result is easy to misread. No consistent effect was found, but the authors describe the evidence as inconclusive. With 17 trials and 479 people, a small effect could have been missed.",
+  "It does fit earlier work. A 2024 meta-analysis in Neuropsychopharmacology, by a different group, found that CBD caused a small increase in how sedated people said they felt. On objective tests, it found no difference from placebo. THC caused clearly greater impairment when the two were compared directly.",
+  "Taken together, the two papers suggest that CBD on its own is unlikely to cause a large drop in performance. Neither can rule out subtler effects at high doses, or in people who take other medicines.",
+  "## Why a Bayesian analysis helps",
+  "Traditional reviews often end with a yes or no: significant or not. This one estimates how likely an effect is to be larger than a minimum size. That is closer to the question a doctor or an employer would ask. They care less about whether an effect is exactly zero than about whether it is big enough to matter.",
+  "The team registered its plan in advance, which limits the scope for choosing results after the fact. It has also posted its data and code publicly, so other researchers can check the numbers.",
+  "## What the study cannot say",
+  "These are single-dose laboratory trials. They measure the hours after one dose. They do not show what happens with daily medical use, when some tolerance can develop. They also do not show lasting harm.",
+  "Nor do they set a safe waiting time. A 2021 review of 80 publications on driving and related skills suggested waiting at least five hours after inhaling cannabis before safety-sensitive tasks, and noted that the effects of oral THC can take longer to wear off. That is a general research finding. Individual responses differ, and the law in many countries is stricter than the science.",
+  "We could read the abstract, figure titles and data statements of the new paper, but not its full text, which is behind a paywall. Details such as the exact doses and the quality rating of each trial are therefore not covered here.",
+  "## What it means for the industry",
+  "Product labels tend to list THC in milligrams and say little about timing or tasks. This review offers a more specific message that is easy to understand: expect new information to be harder to absorb after a dose. That is useful for dispensary staff, medical programs and the writers of patient leaflets.",
+  "It also speaks to workplaces. As more employers decide how to treat medical cannabis, evidence about the hours after a dose is more relevant than a test that detects use from days earlier.",
+  "## What to watch",
+  "The gap that matters most is repeated use. Trials that follow medical patients over weeks, with cognitive tests at set times after each dose, would show how much of this effect fades. Larger CBD trials are needed too, before \"no consistent effect\" can become a firmer answer."
+ ],
+ "sources": [
+  {
+   "name": "Nature Mental Health: Bayesian meta-analysis of single-dose THC and CBD, 24 December 2026",
+   "url": "https://www.nature.com/articles/s44220-026-00775-6"
+  },
+  {
+   "name": "Neuropsychopharmacology (2024): does acute CBD use impair performance?",
+   "url": "https://doi.org/10.1038/s41386-024-01847-w"
+  },
+  {
+   "name": "Neuroscience & Biobehavioral Reviews (2021): magnitude and duration of THC impairment",
+   "url": "https://doi.org/10.1016/j.neubiorev.2021.01.003"
+  }
+ ],
+ "visual": {
+  "motif": "molecule",
+  "big": "45",
+  "label": "randomized THC trials pooled, 878 participants"
+ },
+ "banner": {
+  "title": "One THC Dose Dents New Memories",
+  "highlight": [
+   "NEW",
+   "MEMORIES"
+  ],
+  "sub": "45 randomized trials, 878 people, one clear pattern",
+  "divider": "Science desk",
+  "points": [
+   {
+    "icon": "flask",
+    "text": "Learning hit hardest"
+   },
+   {
+    "icon": "chart",
+    "text": "Small to moderate effect"
+   },
+   {
+    "icon": "drop",
+    "text": "CBD: inconclusive"
+   }
+  ],
+  "corner": [
+   "RESEARCH",
+   "MEMORY",
+   "THC",
+   "CBD"
+  ]
+ },
+ "tags": [
+  "Research",
+  "CBD",
+  "Mental health",
+  "Impaired driving",
+  "Medical cannabis"
+ ],
+ "image_prompt": "Premium product still life: a smooth glass sculpture of a human brain glowing softly from within, with a small amber dropper bottle and one green cannabis leaf beside it, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+ "image_alt": "A glowing glass brain sculpture beside a dropper bottle and a cannabis leaf",
+ "breaking": false
+}
