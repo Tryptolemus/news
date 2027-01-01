@@ -1,0 +1,115 @@
+{
+  "id": "cannabis-research-cbd-epilepsy-meta-analysis-714-patients-dravet-lennox-gastaut-88-percent-more-likely-halve-seizures",
+  "edition": "2027-01-01-am",
+  "rank": 7,
+  "published": "2027-01-01T06:15:05+02:00",
+  "cat": "Science",
+  "headline": "CBD for severe epilepsy: 714-patient review backs the evidence",
+  "dek": "Patients taking purified CBD were 88% more likely than those on placebo to cut target seizures by half or more, a review of four trials reports.",
+  "key_points": [
+    "A new meta-analysis pooled four placebo-controlled trials of purified CBD in Dravet and Lennox-Gastaut syndromes.",
+    "Patients on CBD were 1.88 times as likely to see seizures fall by at least half (95% confidence interval 1.47 to 2.40).",
+    "The original trials also recorded sleepiness, diarrhoea and raised liver enzymes, mostly with valproate.",
+    "The result applies to a prescription-grade medicine, not to shop-bought CBD oil."
+  ],
+  "body": [
+    "The strongest medical evidence for any cannabis compound has been put through another test, and it held. A new meta-analysis of 714 patients with two severe forms of epilepsy found that purified CBD, added to existing medicines, made a large drop in seizures much more likely than a placebo did.",
+    "The paper appeared in the journal Revista de Investigación e Información en Salud. We could not open the full text, so its results here come from a report by The Marijuana Herald. We checked the background against the original trials, using their records in PubMed.",
+    "## What the review found",
+    "The researchers asked how many patients saw their main type of seizure fall by at least 50%. People taking CBD were 1.88 times as likely to reach that mark as people taking a placebo. The 95% confidence interval ran from 1.47 to 2.40, which means chance is an unlikely explanation.",
+    "The four trials agreed with one another, and the authors rated all of them as having a low risk of bias. They concluded that purified oral CBD works as an added treatment in Dravet syndrome and Lennox-Gastaut syndrome. They also said patients should be watched for side effects and that the result should not be stretched to other cannabis products.",
+    "Both conditions start in childhood and often resist ordinary drugs. Dravet syndrome usually appears in the first year of life.",
+    "## The trials behind the number",
+    "The report does not name the four studies. Four well-known trials, published from 2017 to 2020, had 120, 225, 171 and 198 patients in them. Those add up to exactly 714, so they are very probably the ones pooled. That inference is ours.",
+    "The first, in Dravet syndrome, shows why pooling is useful. Seizures fell by at least half in 43% of patients on CBD and 27% on placebo. That gap was not statistically significant on its own. Across four trials, the same pattern becomes much harder to dismiss.",
+    "The two Lennox-Gastaut trials measured drop seizures, which cause sudden falls. In one, they fell by a median of 43.9% with CBD and 21.8% with placebo. In the other, the falls were 41.9% at the higher dose, 37.2% at the lower dose and 17.2% with placebo.",
+    "> No single trial made the case by itself. Four of them, pointing the same way, come close.",
+    "## What 88% more likely does and does not mean",
+    "It is a comparison with placebo, not a success rate. In the first Dravet trial, more than half of the patients on CBD did not see their seizures halved. Only 5% became seizure-free, against none on placebo.",
+    "The placebo numbers matter as well. Seizures in these conditions rise and fall, and some patients improve without the drug. That is why uncontrolled reports of dramatic improvement are weak evidence, and why these trials carry weight.",
+    "## Side effects and dose",
+    "The common problems were sleepiness, diarrhoea, poor appetite, fever and vomiting. In one Lennox-Gastaut trial, 14% of patients on CBD left because of side effects, compared with 1% on placebo.",
+    "Raised liver enzymes are the main safety concern. In the 2020 Dravet trial, 16 patients on CBD had them, and all 16 were also taking valproate, a common epilepsy drug. That trial found that 10 milligrams per kilogram a day worked about as well as 20 and was easier to tolerate.",
+    "A separate review published in May 2026 took in seven trials and 1,154 patients, including people with tuberous sclerosis complex. It also found fewer seizures with oral CBD. But it saw very large differences between studies, and it noted that several were funded by GW Pharmaceuticals, which made the drug. A skin gel version showed no short-term benefit.",
+    "## Level of evidence",
+    "This is the top tier: a systematic review of randomised, double-blind trials. Its limits are those of the trials themselves. They lasted about 14 weeks, were paid for by the manufacturer and enrolled patients already taking several other medicines. A new pooling of old trials also adds precision, not new patients.",
+    "It matters for policy because the word CBD covers very different things. The US Food and Drug Administration approved the medicine used for these conditions, Epidiolex, in 2018. It is a tested oral solution given at doses far above those in most consumer oils. For a child weighing 20 kilograms, the trial doses mean 200 to 400 milligrams a day.",
+    "Nobody should change epilepsy treatment on the basis of a news report. Interactions with other seizure drugs are part of why these trials were run under close supervision.",
+    "## What to watch",
+    "The open questions are long-term safety, the best dose and whether other forms of CBD can match the oral solution. Regulators in the United States are also working out how to treat consumer CBD under the new federal hemp limits. Evidence like this supports the prescription product and says little about the rest of the shelf."
+  ],
+  "sources": [
+    {
+      "name": "Revista de Investigación e Información en Salud: the meta-analysis",
+      "url": "https://revistas.univalle.edu/index.php/salud/article/view/1407"
+    },
+    {
+      "name": "The Marijuana Herald: meta-analysis on CBD and epilepsy",
+      "url": "https://themarijuanaherald.com/2026/12/meta-analysis-finds-cbd-nearly-doubles-likelihood-of-cutting-seizures-by-at-least-half-in-two-forms-of-epilepsy/"
+    },
+    {
+      "name": "New England Journal of Medicine 2017: CBD in Dravet syndrome (via PubMed)",
+      "url": "https://doi.org/10.1056/NEJMoa1611618"
+    },
+    {
+      "name": "New England Journal of Medicine 2018: CBD in Lennox-Gastaut syndrome (via PubMed)",
+      "url": "https://doi.org/10.1056/NEJMoa1714631"
+    },
+    {
+      "name": "The Lancet 2018: GWPCARE4 trial (via PubMed)",
+      "url": "https://doi.org/10.1016/S0140-6736(18)30136-3"
+    },
+    {
+      "name": "JAMA Neurology 2020: dose-ranging trial in Dravet syndrome (via PubMed)",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.0073"
+    },
+    {
+      "name": "Therapeutics and Clinical Risk Management, May 2026: review of seven CBD trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196805/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "1.88x",
+    "label": "as likely to halve seizures on CBD as on placebo"
+  },
+  "banner": {
+    "title": "CBD Review: Seizures Cut By Half",
+    "highlight": [
+      "CBD",
+      "HALF"
+    ],
+    "sub": "More patients reached that mark than on placebo",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Four controlled trials"
+      },
+      {
+        "icon": "doc",
+        "text": "714 patients pooled"
+      },
+      {
+        "icon": "shield",
+        "text": "Liver monitoring needed"
+      }
+    ],
+    "corner": [
+      "SCIENCE",
+      "EPILEPSY",
+      "CBD",
+      "TRIALS"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "CBD",
+    "Medical cannabis",
+    "FDA"
+  ],
+  "image_prompt": "Premium product still life: an amber medicine bottle with a clear oral dosing syringe filled with golden liquid, a single cannabis leaf beside it, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "An amber medicine bottle with an oral syringe of golden liquid and a cannabis leaf",
+  "breaking": false
+}
