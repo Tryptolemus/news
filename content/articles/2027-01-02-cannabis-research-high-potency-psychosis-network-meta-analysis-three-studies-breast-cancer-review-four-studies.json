@@ -1,0 +1,102 @@
+{
+  "id": "cannabis-research-high-potency-psychosis-network-meta-analysis-three-studies-breast-cancer-review-four-studies",
+  "edition": "2027-01-02-am",
+  "rank": 8,
+  "published": "2027-01-02T06:15:08+02:00",
+  "cat": "Science",
+  "headline": "High-potency cannabis and psychosis: review finds only 3 studies",
+  "dek": "Strong cannabis was tied to about twice the odds of a first psychotic episode versus no use, but the link weakened when one study was left out.",
+  "key_points": [
+    "A new analysis links high-potency cannabis with about double the odds of first-episode psychosis compared with not using cannabis.",
+    "It rests on three observational studies, and the result became uncertain when one was removed.",
+    "The studies did not adjust for how often people used cannabis, so potency alone cannot be blamed.",
+    "A separate review found only four usable studies on cannabis and breast cancer, and no basis for a causal claim."
+  ],
+  "body": [
+    "Stronger cannabis is often blamed for a higher risk of psychosis. A new review that set out to measure the effect found something telling about the evidence: after screening 1,279 records, only three studies were good enough to use.",
+    "Together they point to a real concern. People who used high-potency cannabis had about twice the odds of a first psychotic episode compared with people who did not use it. But the estimate is wide, and it leans heavily on one study. The paper appears in Frontiers in Psychiatry.",
+    "## What the numbers say",
+    "The main result comes from two studies of people having a first episode of psychosis. The odds ratio for high-potency use against no use was 2.06. The range of likely values ran from 1.06 to 4.56, so the true figure could be slight or more than fourfold.",
+    "An odds ratio compares groups. It does not mean that half of users become ill. Psychotic disorders are uncommon, so a doubling of the odds still leaves most users unaffected. The comparison matters most for people who already have a higher risk, such as those with a family history.",
+    "Against weaker cannabis, strong cannabis also looked worse, with an odds ratio of 1.99. Here the range was 0.99 to 4.47. Because it just includes 1, the data cannot rule out that there is no difference.",
+    "When the team added a third study, on milder psychotic-like experiences, the estimates barely moved and the ranges narrowed. Low-potency use came out close to no use at all, at 1.03, though with a wide margin. The authors call this combined analysis exploratory, because hearing something odd once is not the same as an illness.",
+    "## Why one study matters so much",
+    "The researchers then tested how sturdy the result was. They removed a 2015 study from South London, which had the largest effect. The odds ratio for strong cannabis against no use fell to 1.73, and the range widened to between 0.76 and 4.10. It no longer excluded zero effect.",
+    "That study also had an oddity. Its published figures did not quite match each other when the team tried to reconstruct them, and the mismatch could not be resolved. The two main studies may even share some participants, since both recruited in London over about 13 of the same months.",
+    "> Three studies can raise a warning. They cannot tell a regulator where to set a THC limit.",
+    "## Potency or frequency?",
+    "The biggest gap is one of cause. People who choose strong cannabis may also use it more often, start younger or differ in other ways. The results used here did not adjust for how often people used cannabis. The authors say plainly that they cannot separate the effect of strength from the effect of frequent use.",
+    "The definition of \"strong\" will also surprise anyone who shops in a legal market. One of the main studies drew the line at 10% THC. Much of the flower sold in North America is well above that, and vapes and concentrates go far higher. The review cannot say whether risk keeps climbing at those levels.",
+    "The third study inferred what teenagers had used from a question they answered at age 24. Memory and changing habits make that an uncertain guide.",
+    "## How strong is the evidence?",
+    "For a link between heavy or strong cannabis use and psychosis, this review adds modest support to earlier research that pointed the same way. For a precise estimate of what potency does by itself, the evidence is weak. All three studies are observational. They can show that two things occur together, not that one causes the other.",
+    "That is a reason for care in both directions. The uncertain range does not mean that strong cannabis is safe. And the doubling should not be quoted as an established effect of potency.",
+    "## A second review: breast cancer",
+    "Another systematic review, published on 31 December in Cancer Epidemiology, asked whether cannabis use raises the risk of breast cancer. Of 311 records, only four studies qualified. None followed individual users over time.",
+    "Two were ecological studies, which compare whole populations. They found higher rates where cannabis use was higher, but such comparisons cannot show that the people with cancer were the ones using cannabis. The other two used genetic data to look for a causal link and gave mixed results.",
+    "The authors found serious weaknesses in both kinds of study. They concluded that the evidence is not enough to establish a causal link, or to say that more use means more risk. They call for long-term studies that record what people use and how much.",
+    "## What it means for policy and products",
+    "Potency caps are under discussion in several places. In Germany, as we reported on 18 December, a health finance commission suggested examining a 15% THC threshold, above which medical flower would face tighter prescribing rules. Supporters of caps often cite the psychosis research. This review suggests they have a plausible concern and a thin set of numbers.",
+    "For companies, the practical lesson is about labels and staff training. Clear THC information lets customers choose weaker products, and the review found no clear signal at low potency. People with a personal or family history of psychosis have good reason to talk to a doctor before using THC at all.",
+    "## What to watch",
+    "The most useful next study would follow users over time, measure the THC they actually consume and record how often they use it. Legal markets, which log every sale and test every batch, are well placed to supply that data. Until someone uses it that way, reviews like this one will keep returning to the same few papers."
+  ],
+  "sources": [
+    {
+      "name": "Frontiers in Psychiatry: network meta-analysis of cannabis potency and psychosis",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1999843/full"
+    },
+    {
+      "name": "Cancer Epidemiology: cannabis use and breast cancer risk, systematic review (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262836/"
+    },
+    {
+      "name": "MetaFlora News: Germany's proposed 15% THC limit",
+      "url": "https://news.metaflora.xyz/2026/12/18/germany-finanzkommission-gesundheit-15-percent-thc-limit-medical-cannabis-flower/"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "3",
+    "label": "studies met the bar out of 1,279 records"
+  },
+  "banner": {
+    "title": "Strong Cannabis: Thin Evidence",
+    "highlight": [
+      "STRONG",
+      "EVIDENCE"
+    ],
+    "sub": "Review ties high potency to psychosis, with wide margins",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "3 of 1,279 records usable"
+      },
+      {
+        "icon": "chart",
+        "text": "About 2x odds vs no use"
+      },
+      {
+        "icon": "doc",
+        "text": "Frequency not separated"
+      }
+    ],
+    "corner": [
+      "POTENCY",
+      "PSYCHOSIS",
+      "REVIEW",
+      "RISK"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Mental health",
+    "Product safety",
+    "Germany"
+  ],
+  "image_prompt": "Premium product still life: two identical glass jars side by side, one holding pale sparse cannabis flower and the other densely packed frosty cannabis flower, with a round magnifying glass leaning in front, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "Two jars of cannabis flower, one sparse and one densely frosted, behind a magnifying glass",
+  "breaking": false
+}

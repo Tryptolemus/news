@@ -1,0 +1,101 @@
+{
+  "id": "cannabis-research-ntrx-07-cb2-alzheimers-phase-1-40-adults-safety-no-high-neurotherapia-january-2027",
+  "edition": "2027-01-02-am",
+  "rank": 7,
+  "published": "2027-01-02T06:15:08+02:00",
+  "cat": "Science",
+  "headline": "Alzheimer's: cannabinoid-type drug passes first safety test",
+  "dek": "NTRX-07 targets the CB2 receptor and avoids the one behind a high. A 40-person trial reports no serious side effects, but it did not test for benefit.",
+  "key_points": [
+    "A phase 1 trial of NTRX-07 in 40 healthy adults reported no serious adverse events at single doses up to 4 mg/kg.",
+    "The lab-made drug activates CB2 receptors and showed no sign of causing a cannabis-like high.",
+    "Four of 12 people on the two highest doses had short-lived effects such as lightheadedness, and dosing stopped short of the planned maximum.",
+    "A later 28-day trial in 48 patients has finished, but its effects on memory have not been established."
+  ],
+  "body": [
+    "An experimental Alzheimer's drug that works through the body's cannabinoid system has published its first human safety results. NTRX-07, an oral drug from the Ohio company NeuroTherapia, was well tolerated in 40 healthy adults, according to a paper in the journal Alzheimer's & Dementia: Translational Research & Clinical Interventions.",
+    "The authors say it is the first selective CB2 drug tested in humans as a treatment for Alzheimer's. This was a safety study in healthy volunteers. It does not show that the drug slows the disease or improves memory.",
+    "## Not cannabis, but the same system",
+    "NTRX-07 is made in a laboratory and does not come from the plant. The link to cannabis is the receptor it acts on. The body has two main cannabinoid receptors. CB1 is common in the brain and produces the high that comes with THC. CB2 is found mostly in the immune system.",
+    "In a healthy brain there is little CB2. In brains affected by Alzheimer's, its level rises on microglia, the immune cells that clear waste and can also drive inflammation. In animal studies, switching on CB2 calmed that inflammation and helped clear amyloid, the protein that builds up in the disease.",
+    "The idea is to get that effect without the high. In laboratory tests, NTRX-07 showed no measurable activity at CB1 at the concentrations used.",
+    "## How the trial worked",
+    "The study took place at one clinic in Tustin, California, between October 2019 and July 2020. The volunteers were 18 to 60 years old. They were split into five groups of eight. In each group six people received the drug and two received a placebo, and neither they nor the researchers knew who got which.",
+    "Each person took a single oral dose. The lowest was 0.3 mg per kilogram of body weight and the highest was 4 mg/kg. Anyone who had used cannabis in the previous 12 months was excluded.",
+    "The drug reached its peak in the blood within one to two hours. Its half-life, the time for the level to fall by half, ranged from about 1.4 to 11.8 hours depending on the dose.",
+    "## What the researchers saw",
+    "There were no deaths, no serious adverse events and no dropouts. Heart tracings, vital signs and blood tests showed no significant changes. A questionnaire designed to pick up drug-like feelings found no significant difference between the drug and the placebo.",
+    "The highest doses did cause some effects. Two of the six people on 4 mg/kg felt lightheaded, one of them moderately. Two of the six on 3.5 mg/kg had mild symptoms. One had lightheadedness with tightness in the chest and forehead and a numb tongue, and the other felt a spreading warmth. All began within 30 minutes and passed without treatment.",
+    "Because of this the team did not go on to the next planned dose of 6 mg/kg. The original design had allowed for up to 8 mg/kg. The researchers see 2 mg/kg, which caused no drug-related effects, as a sensible basis for later trials.",
+    "> The useful finding is narrow but real: a drug can reach the cannabinoid system without producing a high.",
+    "## Why the paper matters now",
+    "The data are more than six years old, and the program has moved on. The registry entry for a second trial shows it was completed in March 2026. It gave 48 people with mild cognitive impairment or mild to moderate Alzheimer's either 90 mg a day or a placebo for 28 days.",
+    "NeuroTherapia presented results from that trial at a conference in London in July 2026. The company said the drug was safe and that brain scans and spinal fluid tests pointed toward less inflammation. It described those measures as exploratory and said they need confirming in a larger study. We found no published paper with cognitive results.",
+    "Publishing the first trial still has value. Independent scientists can now check how doses were chosen and what happened at the top of the range.",
+    "## How strong is the evidence?",
+    "For safety after one dose, it is early and limited. Only six people received each dose, so a side effect that affects one person in 50 could easily have been missed. The volunteers were aged 60 or under and healthy, unlike most people with Alzheimer's.",
+    "The study also did not measure whether the drug reached its target in the human brain. The authors acknowledge that this remains an inference. Three of them are employees and shareholders of the company that owns the drug, which is common in early trials but worth knowing.",
+    "On whether the drug helps people with Alzheimer's, this paper offers no evidence either way.",
+    "## What it means for cannabis and dementia",
+    "Research on cannabinoids in dementia has mostly looked at symptoms such as agitation, using THC or CBD. NTRX-07 aims at something different: the inflammation thought to contribute to the disease itself. That is a more ambitious goal, and a less proven one.",
+    "It would be a mistake to read this as support for using cannabis products to prevent or treat Alzheimer's. Most cannabis products contain THC or CBD, which act differently from a selective CB2 drug. Nobody has shown that they slow the disease.",
+    "## What to watch",
+    "The next step is a larger controlled trial lasting months, with memory and daily function as main measures. The company has said it plans to continue development but has not announced a start date that we could find. Full publication of the 28-day results would be the clearest sign of whether the early brain signals hold up."
+  ],
+  "sources": [
+    {
+      "name": "Alzheimer's & Dementia: TRCI: safety and pharmacokinetics of NTRX-07 (open access)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13917696/"
+    },
+    {
+      "name": "ClinicalTrials.gov: NCT07058688, phase 2a trial",
+      "url": "https://clinicaltrials.gov/study/NCT07058688"
+    },
+    {
+      "name": "NeuroTherapia via BioSpace: phase 2a data at AAIC 2026",
+      "url": "https://www.biospace.com/press-releases/neurotherapia-to-present-phase-2a-alzheimers-disease-clinical-data-at-the-aaic-2026-conference-in-london-uk"
+    }
+  ],
+  "visual": {
+    "motif": "molecule",
+    "big": "40",
+    "label": "healthy adults in the first human trial"
+  },
+  "banner": {
+    "title": "Alzheimer's Drug: Safety First",
+    "highlight": [
+      "ALZHEIMER'S",
+      "SAFETY"
+    ],
+    "sub": "CB2 drug NTRX-07 showed no sign of a high in 40 adults",
+    "divider": "Science desk",
+    "points": [
+      {
+        "icon": "flask",
+        "text": "Phase 1, healthy adults"
+      },
+      {
+        "icon": "shield",
+        "text": "No serious side effects"
+      },
+      {
+        "icon": "doc",
+        "text": "Benefit not yet tested"
+      }
+    ],
+    "corner": [
+      "CB2",
+      "BRAIN",
+      "TRIAL",
+      "RESEARCH"
+    ]
+  },
+  "watch": [],
+  "tags": [
+    "Research",
+    "Alzheimer's disease"
+  ],
+  "image_prompt": "Premium product still life: a clear glass anatomical brain model glowing softly from within beside two plain white capsules and a small glass laboratory vial, dark polished surface, soft studio light with a faint violet edge glow, subject in the right half, dark empty negative space on the left, no text, no logos, no people",
+  "image_alt": "A clear glass brain model beside two white capsules and a laboratory vial",
+  "breaking": false
+}
